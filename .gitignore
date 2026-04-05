@@ -1,0 +1,13 @@
+.DS_Store
+# Temporary files
+*.tmp
+*.log
+# macOS specific
+.AppleDouble
+.LSOverride
+Icon
+Network Trash Folder
+Temporary Items
+.Trashes
+# Large external projects (can be removed from ignore later if needed)
+# external/

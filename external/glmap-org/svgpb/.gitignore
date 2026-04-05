@@ -1,0 +1,11 @@
+project.xcworkspace
+*.pbxuser
+*.perspectivev3
+xcshareddata
+xcuserdata
+*.mode1v3
+.DS_Store
+*.pb.cc
+*.pb.h
+libs/build
+libs/download

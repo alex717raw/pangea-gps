@@ -1,0 +1,4 @@
+interface:
+  display_name: "Safe App Reverse Engineering"
+  short_description: "Read-only app stack and runtime research"
+  default_prompt: "Use $safe-app-reverse-engineering to inspect an installed app on this Mac and produce an evidence-backed stack matrix without modifying anything."

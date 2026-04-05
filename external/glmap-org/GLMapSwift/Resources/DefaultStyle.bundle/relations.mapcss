@@ -1,0 +1,214 @@
+
+line|z9-[route=ferry] {
+    dashes: 6, 6;
+    dashes-width: eval( zlinear(9, 1px,1pt,2pt ));
+    dashes-color: @color_ferry_route;
+    z-index: 2;
+    details-enabled: true;
+}
+
+relation[type=route] {
+    relation[route=ferry] {
+        line|z9- {
+            dashes: 6, 6;
+            dashes-width: eval( zlinear(9, 1px,1pt,2pt ));
+            dashes-color: @color_ferry_route;
+            z-index: 2;
+            details-enabled: true;
+        }
+    }
+}
+
+@if Style == Outdoor
+relation[type=route] {
+//    outline-width: 5pt;
+//    outline-color: pink;
+
+@if SubStyle == Hike
+    relation[route=hiking],
+    relation[route=foot] {
+        line|z9-12 {
+            layer: 6;
+            relation[network=lwn] {
+                width: eval( zlinear(9, 1px,1pt,2pt,3pt,4pt ));
+                color: #0000ff80; // blue
+                z-index: 1;
+                details-enabled: true;
+            }
+            relation[network=rwn] {
+                width: eval( zlinear(9, 1pt,2pt,3pt,4pt ));
+                color: #ab28ff; // violet
+                z-index: 2;
+                details-enabled: true;
+            }
+            relation[network=iwn],
+            relation[network=nwn] {
+                width: eval( zlinear(9, 2pt,3pt,3pt,4pt ));
+                color: #df0000aa; // red
+                z-index: 3;
+                details-enabled: true;
+            }
+            
+            relation[colour=yellow] {
+                color: #FFB233;
+            }
+            relation[colour=green] {
+                color: #228B22;
+            }
+            relation[colour=black] {
+                color: #3F5F5F;
+            }
+            relation[colour=brown] {
+                color: #8B4513;
+            }
+            relation[colour=blue] {
+                color: #2050FF;
+            }
+            relation[colour=red] {
+                color: #df0000;
+            }
+        }
+        line|z13-16 {
+            outline-width: eval( zlinear(13, 5pt,7pt,9pt,11pt ));
+            outline-color: #00000000; // if there is no valid network tag, outline is sensless
+            relation[network=lwn] {
+                outline-color: #0000ff50;
+                details-enabled: true;
+            }
+            relation[network=rwn] {
+                outline-color: #ab28ff50;
+                details-enabled: true;
+            }
+            relation[network=iwn],
+            relation[network=nwn] {
+                outline-color: #df000050;
+                details-enabled: true;
+            }
+            relation[colour=yellow] {
+                outline-color: #FFB233A0;
+            }
+            relation[colour=green] {
+                outline-color: #228B2280;
+            }
+            relation[colour=black] {
+                outline-color: #3F5F5F90;
+            }
+            relation[colour=brown] {
+                outline-color: #8B451390;
+            }
+            relation[colour=blue] {
+                outline-color: #2050FF60;
+            }
+            relation[colour=red] {
+                outline-color: #df000050;
+            }
+        }
+    }
+@endif
+@if SubStyle == Bike
+    relation[route=bicycle] {
+        line|z9-12 {
+            layer: 6;
+            relation[network=lcn] {
+                width: eval( zlinear(9, 1px,1pt,2pt,3pt,4pt ));
+                color: #0000ff80; // blue
+                z-index: 1;
+                details-enabled: true;
+            }
+            relation[network=rcn] {
+                width: eval( zlinear(9, 1pt,2pt,3pt,4pt ));
+                color: #ab28ff; // violet
+                z-index: 2;
+                details-enabled: true;
+            }
+            relation[network=icn],
+            relation[network=ncn] {
+                width: eval( zlinear(9, 2pt,3pt,3pt,4pt ));
+                color: #df0000aa; // red
+                z-index: 3;
+                details-enabled: true;
+            }
+            relation[colour=yellow] {
+                color: #FFB233;
+            }
+            relation[colour=green] {
+                color: #228B22;
+            }
+            relation[colour=black] {
+                color: #3F5F5F;
+            }
+            relation[colour=brown] {
+                color: #8B4513;
+            }
+            relation[colour=blue] {
+                color: #2050FF;
+            }
+            relation[colour=red] {
+                color: #df0000;
+            }
+        }
+        line|z13-16 {
+            outline-width: eval( zlinear(13, 5pt,7pt,9pt,11pt ));
+            outline-color: #00000000; // if there is no valid network tag, outline is sensless
+            relation[network=lcn] {
+                outline-color: #0000ff50;
+                details-enabled: true;
+            }
+            relation[network=rcn] {
+                outline-color: #ab28ff50;
+                details-enabled: true;
+            }
+            relation[network=icn],
+            relation[network=ncn] {
+                outline-color: #df000050;
+                details-enabled: true;
+            }
+            relation[colour=yellow] {
+                outline-color: #FFB233A0;
+            }
+            relation[colour=green] {
+                outline-color: #228B2280;
+            }
+            relation[colour=black] {
+                outline-color: #3F5F5F90;
+            }
+            relation[colour=brown] {
+                outline-color: #8B451390;
+            }
+            relation[colour=blue] {
+                outline-color: #2050FF60;
+            }
+            relation[colour=red] {
+                outline-color: #df000050;
+            }
+        }
+    }
+@endif
+
+@if SubStyle != Car
+    relation[route=subway] {
+        // Draw metro lines with their relation colour when available.
+        line|z11- {
+            layer: 6;
+            width: 2pt;
+            color: eval(any(colorTransform(relationTag('colour')), blue));
+            linecap: round;
+        }
+    }
+@endif
+
+}
+@endif
+
+@if SelectedRelations
+    @SelectedRelations {
+        line|z9-12 {
+            outline-width: eval( zlinear(9, 4pt,5pt,5pt,6pt ));
+            outline-color: #ff000050;
+        }
+        line|z13- {
+            width: eval( zlinear(9, 2pt,3pt,3pt,4pt ));
+            color: #ff0000aa; // red
+        }
+    }
+@endif

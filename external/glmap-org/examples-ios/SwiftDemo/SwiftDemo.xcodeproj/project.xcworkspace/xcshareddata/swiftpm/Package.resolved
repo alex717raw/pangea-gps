@@ -1,0 +1,15 @@
+{
+  "originHash" : "6ab9c7c44a4f111fcb1ecd65feff9ac62fef8670b5444df219b636966ca6b062",
+  "pins" : [
+    {
+      "identity" : "glmapswift",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/GLMap/GLMapSwift",
+      "state" : {
+        "revision" : "16bf7d9f1047ea6cc282b296c91b9051658cf58d",
+        "version" : "1.13.0"
+      }
+    }
+  ],
+  "version" : 3
+}
