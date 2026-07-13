@@ -11,3 +11,43 @@ Temporary Items
 .Trashes
 # Large external projects (can be removed from ignore later if needed)
 # external/
+
+# Protected legacy nested-repository metadata and historical archive
+research/
+
+# Local environments
+.env
+.env.*
+!.env.example
+
+# Large geodata and map packages
+*.pbf
+*.osm
+*.osm.gz
+*.osm.bz2
+*.mbtiles
+*.pmtiles
+*.gpkg
+*.geopackage
+*.geojsonl
+*.tif
+*.tiff
+*.geotiff
+*.grib
+*.grib2
+*.nc
+*.h5
+*.hdf5
+
+# App/build artifacts and caches
+build/
+dist/
+.dart_tool/
+.gradle/
+DerivedData/
+node_modules/
+.cache/
+tmp/
+
+# Machine-specific Android SDK location
+local.properties

@@ -1,0 +1,10 @@
+/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/world-geodata/north-america-geodata/usa-weather-radar.md
+/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/world-geodata/north-america-geodata/usa-wildfire.md
+/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/world-geodata/se-asia-geodata/README.md
+/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/world-geodata/se-asia-geodata/indonesia-geodata.md
+/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/world-geodata/se-asia-geodata/malaysia-geodata.md
+/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/world-geodata/south-america-geodata/README.md
+/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/world-geodata/south-america-geodata/argentina-geodata.md
+/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/world-geodata/south-america-geodata/bolivia-peru-altiplano.md
+/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/world-geodata/south-america-geodata/chile-patagonia-geodata.md
+/Users/admin/Desktop/Coding/Pangea GPS/reference-library/stack-documentation/index.md

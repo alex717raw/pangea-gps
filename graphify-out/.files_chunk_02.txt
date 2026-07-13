@@ -1,0 +1,22 @@
+/Users/admin/Desktop/Coding/Pangea GPS/5-app-skeleton-and-architecture/index.md
+/Users/admin/Desktop/Coding/Pangea GPS/6-agent-execution/index.md
+/Users/admin/Desktop/Coding/Pangea GPS/7-hardening-release/index.md
+/Users/admin/Desktop/Coding/Pangea GPS/reference-library/index.md
+/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/index.md
+/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/competitor-analysis/product-market/camping-apps-competitors.md
+/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/competitor-analysis/product-market/index.md
+/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/competitor-analysis/product-market/Анализ конкурентов Pangea.md
+/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/competitor-analysis/product-market/Документация конкурентов.md
+/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/competitor-analysis/technical-stacks/competitor-tech-analysis.md
+/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/competitor-analysis/technical-stacks/gaiagps-tech.md
+/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/competitor-analysis/technical-stacks/goat-maps-deep-research-report.md
+/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/competitor-analysis/technical-stacks/goat-maps-stack-matrix.md
+/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/competitor-analysis/technical-stacks/gps-tracks-engineering-review.md
+/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/competitor-analysis/technical-stacks/guru-maps-stack-matrix.md
+/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/competitor-analysis/technical-stacks/index.md
+/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/competitor-analysis/technical-stacks/onxoffroad-tech.md
+/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/competitor-analysis/technical-stacks/osmand-tech.md
+/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/competitor-analysis/technical-stacks/rainviewer.md
+/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/competitor-analysis/technical-stacks/topo-maps-plus-engineering-review.md
+/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/domain-data-catalog/border-logistics/README.md
+/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/domain-data-catalog/border-logistics/border-wait-times.md

@@ -1,0 +1,25 @@
+/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/competitor-analysis/product-market/Документация конкурентов.md
+/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/competitor-analysis/technical-stacks/competitor-tech-analysis.md
+/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/competitor-analysis/technical-stacks/gaiagps-tech.md
+/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/competitor-analysis/technical-stacks/goat-maps-deep-research-report.md
+/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/competitor-analysis/technical-stacks/goat-maps-stack-matrix.md
+/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/competitor-analysis/technical-stacks/gps-tracks-engineering-review.md
+/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/competitor-analysis/technical-stacks/guru-maps-stack-matrix.md
+/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/competitor-analysis/technical-stacks/index.md
+/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/competitor-analysis/technical-stacks/onxoffroad-tech.md
+/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/competitor-analysis/technical-stacks/osmand-tech.md
+/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/competitor-analysis/technical-stacks/rainviewer.md
+/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/competitor-analysis/technical-stacks/topo-maps-plus-engineering-review.md
+/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/domain-data-catalog/border-logistics/README.md
+/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/domain-data-catalog/border-logistics/border-wait-times.md
+/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/domain-data-catalog/border-logistics/carnet-de-passages.md
+/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/domain-data-catalog/border-logistics/crowdsourced-borders.md
+/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/domain-data-catalog/border-logistics/visa-requirements-api.md
+/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/domain-data-catalog/camping-sites/README.md
+/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/domain-data-catalog/camping-sites/ioverlander-park4night-limitations.md
+/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/domain-data-catalog/camping-sites/osm-camping-tags.md
+/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/domain-data-catalog/camping-sites/ugc-campsite-architecture.md
+/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/domain-data-catalog/camping-sites/us-public-lands.md
+/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/domain-data-catalog/specific-poi/README.md
+/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/domain-data-catalog/specific-poi/mechanics-4x4-ugc.md
+/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/domain-data-catalog/specific-poi/potable-water-osm.md

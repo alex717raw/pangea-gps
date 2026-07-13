@@ -1,0 +1,932 @@
+{
+  "/Users/admin/Desktop/Coding/Pangea GPS/.claude/settings.local.json": {
+    "mtime": 1783790246.046613,
+    "ast_hash": "b292cb274da9aa138b095dc75f788b31",
+    "semantic_hash": "b292cb274da9aa138b095dc75f788b31"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/generate_json.py": {
+    "mtime": 1783881858.3318484,
+    "ast_hash": "b34b9470f577bd87bd06965725eb3b5a",
+    "semantic_hash": "b34b9470f577bd87bd06965725eb3b5a"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/0-agent-operating-layer/artifact-roles/agent-entry-map.md": {
+    "mtime": 1783769840.0734565,
+    "ast_hash": "074f7c2c19ae4b8401641b9b82e6697b",
+    "semantic_hash": "074f7c2c19ae4b8401641b9b82e6697b"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/0-agent-operating-layer/gates/okf-conformance-check.md": {
+    "mtime": 1783771470.0754535,
+    "ast_hash": "edc802a3ee4362fd28ecfd015e5f7572",
+    "semantic_hash": "edc802a3ee4362fd28ecfd015e5f7572"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/0-agent-operating-layer/index.md": {
+    "mtime": 1783921816.0076575,
+    "ast_hash": "9028025941d885a81fca12b6c125de1d",
+    "semantic_hash": "9028025941d885a81fca12b6c125de1d"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/0-agent-operating-layer/research-governance/index.md": {
+    "mtime": 1783891854.9885268,
+    "ast_hash": "303c4e665180de29f570fdd2f51d45ce",
+    "semantic_hash": "303c4e665180de29f570fdd2f51d45ce"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/0-agent-operating-layer/research-governance/research-policy.md": {
+    "mtime": 1783892020.0278378,
+    "ast_hash": "1bd7a21d4e28afd7c9667d8c3ac57d29",
+    "semantic_hash": "1bd7a21d4e28afd7c9667d8c3ac57d29"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/0-agent-operating-layer/research-governance/research-process/README.md": {
+    "mtime": 1783771381.4152076,
+    "ast_hash": "458566220bd157bc07eb239c1e26599e",
+    "semantic_hash": "458566220bd157bc07eb239c1e26599e"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/0-agent-operating-layer/research-governance/research-process/technology-card-template.md": {
+    "mtime": 1783771381.4157734,
+    "ast_hash": "7d4cb1b342f5e897f68109f3f7313ef2",
+    "semantic_hash": "7d4cb1b342f5e897f68109f3f7313ef2"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/0-agent-operating-layer/research-governance/research-resource-policy.md": {
+    "mtime": 1783771278.2274618,
+    "ast_hash": "48fd49f3de509a1371dfe4642d961de4",
+    "semantic_hash": "48fd49f3de509a1371dfe4642d961de4"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/1-product-doctrine/company-values.md": {
+    "mtime": 1783776513.4295344,
+    "ast_hash": "dc95d9ed96295554fdfa7bf7d8e108e8",
+    "semantic_hash": "dc95d9ed96295554fdfa7bf7d8e108e8"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/1-product-doctrine/foundations.md": {
+    "mtime": 1783893587.5909944,
+    "ast_hash": "4860a136b692e12794023e29be14def7",
+    "semantic_hash": "4860a136b692e12794023e29be14def7"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/1-product-doctrine/index.md": {
+    "mtime": 1783776464.1113906,
+    "ast_hash": "688132edb6e95c5e19412d5cc75ddffa",
+    "semantic_hash": "688132edb6e95c5e19412d5cc75ddffa"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/2-product-scope-and-execution/capability-map.md": {
+    "mtime": 1783896795.8988183,
+    "ast_hash": "8c2710363218773f6dbe12450e9a8621",
+    "semantic_hash": "8c2710363218773f6dbe12450e9a8621"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/2-product-scope-and-execution/index.md": {
+    "mtime": 1783895896.3310845,
+    "ast_hash": "5a639b1cdd4c8092d1179845a6866f86",
+    "semantic_hash": "5a639b1cdd4c8092d1179845a6866f86"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/2-product-scope-and-execution/offline-search-and-coordinate-input-v2.md": {
+    "mtime": 1783895896.3305006,
+    "ast_hash": "00b02408136c71aa53fe7490894c1b79",
+    "semantic_hash": "00b02408136c71aa53fe7490894c1b79"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/3-ux-and-behavior/index.md": {
+    "mtime": 1783769776.4505684,
+    "ast_hash": "ae896a6bfe841037d2c60e6c53d7ed8e",
+    "semantic_hash": "ae896a6bfe841037d2c60e6c53d7ed8e"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/4-design-to-code-contract/index.md": {
+    "mtime": 1783769776.4507287,
+    "ast_hash": "e624a71f879f7d7060441cd97161c1dd",
+    "semantic_hash": "e624a71f879f7d7060441cd97161c1dd"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/5-app-skeleton-and-architecture/architecture-contract.md": {
+    "mtime": 1783955337.6382294,
+    "ast_hash": "e5b09915c69cea97fa53dda41bc3970a",
+    "semantic_hash": "e5b09915c69cea97fa53dda41bc3970a"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/5-app-skeleton-and-architecture/index.md": {
+    "mtime": 1783898369.9694703,
+    "ast_hash": "042e1e8a2cd56ca5433e3640ab3cfab4",
+    "semantic_hash": "042e1e8a2cd56ca5433e3640ab3cfab4"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/6-agent-execution/index.md": {
+    "mtime": 1783950696.4538217,
+    "ast_hash": "b895efd1038b5f5571ecb53aa2de1158",
+    "semantic_hash": "b895efd1038b5f5571ecb53aa2de1158"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/7-hardening-release/index.md": {
+    "mtime": 1783769776.451201,
+    "ast_hash": "88eec2e64dcd821e29d1f1d40f26e60e",
+    "semantic_hash": "88eec2e64dcd821e29d1f1d40f26e60e"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/AGENTS.md": {
+    "mtime": 1783956344.6941907,
+    "ast_hash": "3c99258f4cca6e9401bddd0903fcc643",
+    "semantic_hash": "3c99258f4cca6e9401bddd0903fcc643"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/index.md": {
+    "mtime": 1783921819.0758276,
+    "ast_hash": "b441409c7c99962f9b90cb75a53a9fb6",
+    "semantic_hash": "b441409c7c99962f9b90cb75a53a9fb6"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/log.md": {
+    "mtime": 1783956372.8779407,
+    "ast_hash": "ae32f70247f4b93fce9a87e822140bbf",
+    "semantic_hash": "ae32f70247f4b93fce9a87e822140bbf"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/profile.md": {
+    "mtime": 1783777346.6454594,
+    "ast_hash": "15483efac9d451baa66b4370e6423f75",
+    "semantic_hash": "15483efac9d451baa66b4370e6423f75"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/competitor-analysis/product-market/camping-apps-competitors.md": {
+    "mtime": 1783777190.9779282,
+    "ast_hash": "e1f33558fb576649df4c530af298de6a",
+    "semantic_hash": "e1f33558fb576649df4c530af298de6a"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/competitor-analysis/product-market/index.md": {
+    "mtime": 1783777190.97749,
+    "ast_hash": "bc30970c84d1691edd38c3b1faca9c77",
+    "semantic_hash": "bc30970c84d1691edd38c3b1faca9c77"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/competitor-analysis/product-market/\u0410\u043d\u0430\u043b\u0438\u0437 \u043a\u043e\u043d\u043a\u0443\u0440\u0435\u043d\u0442\u043e\u0432 Pangea.md": {
+    "mtime": 1783777190.9791603,
+    "ast_hash": "53128dfd95ec373926f920c13f931565",
+    "semantic_hash": "53128dfd95ec373926f920c13f931565"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/competitor-analysis/product-market/\u0414\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u0430\u0446\u0438\u044f \u043a\u043e\u043d\u043a\u0443\u0440\u0435\u043d\u0442\u043e\u0432.md": {
+    "mtime": 1783818730.9912033,
+    "ast_hash": "96dc2eaf93ef2bf81389df0ee1a9e255",
+    "semantic_hash": "96dc2eaf93ef2bf81389df0ee1a9e255"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/competitor-analysis/technical-stacks/competitor-tech-analysis.md": {
+    "mtime": 1783777190.9760208,
+    "ast_hash": "f3be53364083c09d1d03c00831c7f485",
+    "semantic_hash": "f3be53364083c09d1d03c00831c7f485"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/competitor-analysis/technical-stacks/gaiagps-tech.md": {
+    "mtime": 1783777190.969622,
+    "ast_hash": "5664f306a5c6b6eae64ad98a1a905862",
+    "semantic_hash": "5664f306a5c6b6eae64ad98a1a905862"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/competitor-analysis/technical-stacks/goat-maps-deep-research-report.md": {
+    "mtime": 1783777190.9691873,
+    "ast_hash": "3013800f638615c9ba711c11b7c48e5c",
+    "semantic_hash": "3013800f638615c9ba711c11b7c48e5c"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/competitor-analysis/technical-stacks/goat-maps-stack-matrix.md": {
+    "mtime": 1783777190.9707606,
+    "ast_hash": "cd94793e699663d0d685c0dcdb94127c",
+    "semantic_hash": "cd94793e699663d0d685c0dcdb94127c"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/competitor-analysis/technical-stacks/gps-tracks-engineering-review.md": {
+    "mtime": 1783777190.9735546,
+    "ast_hash": "889af49fb1eb82787b8af1e47736f99a",
+    "semantic_hash": "889af49fb1eb82787b8af1e47736f99a"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/competitor-analysis/technical-stacks/guru-maps-stack-matrix.md": {
+    "mtime": 1783777190.9745162,
+    "ast_hash": "73248409a74d5964bd76f5ac2b7944ec",
+    "semantic_hash": "73248409a74d5964bd76f5ac2b7944ec"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/competitor-analysis/technical-stacks/index.md": {
+    "mtime": 1783818405.7257435,
+    "ast_hash": "a362925f56428fd0768d1208fc6412c6",
+    "semantic_hash": "a362925f56428fd0768d1208fc6412c6"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/competitor-analysis/technical-stacks/onxoffroad-tech.md": {
+    "mtime": 1783777190.9765828,
+    "ast_hash": "7dceda3416086214a626e39212920cca",
+    "semantic_hash": "7dceda3416086214a626e39212920cca"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/competitor-analysis/technical-stacks/osmand-tech.md": {
+    "mtime": 1783777190.9712012,
+    "ast_hash": "f82b747cd4eedfcc11a32e43b90187b7",
+    "semantic_hash": "f82b747cd4eedfcc11a32e43b90187b7"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/competitor-analysis/technical-stacks/rainviewer.md": {
+    "mtime": 1783777190.9763281,
+    "ast_hash": "b68eb7d0cffffb6e37baefb7d00ad3da",
+    "semantic_hash": "b68eb7d0cffffb6e37baefb7d00ad3da"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/competitor-analysis/technical-stacks/topo-maps-plus-engineering-review.md": {
+    "mtime": 1783777190.9724557,
+    "ast_hash": "02967f8383b8107ada0e180e0244e1a8",
+    "semantic_hash": "02967f8383b8107ada0e180e0244e1a8"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/domain-data-catalog/border-logistics/README.md": {
+    "mtime": 1783777190.9648197,
+    "ast_hash": "532f38752b92553c14ffcc0401f6c5c0",
+    "semantic_hash": "532f38752b92553c14ffcc0401f6c5c0"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/domain-data-catalog/border-logistics/border-wait-times.md": {
+    "mtime": 1783818388.6827497,
+    "ast_hash": "6be3ac99cba314a3c263f5ba784eb63e",
+    "semantic_hash": "6be3ac99cba314a3c263f5ba784eb63e"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/domain-data-catalog/border-logistics/carnet-de-passages.md": {
+    "mtime": 1783777190.965618,
+    "ast_hash": "5b900040d566977dfead70101f4dc7c6",
+    "semantic_hash": "5b900040d566977dfead70101f4dc7c6"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/domain-data-catalog/border-logistics/crowdsourced-borders.md": {
+    "mtime": 1783777190.9652793,
+    "ast_hash": "fc5d577946fe82b1ff09fed60c074c9a",
+    "semantic_hash": "fc5d577946fe82b1ff09fed60c074c9a"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/domain-data-catalog/border-logistics/visa-requirements-api.md": {
+    "mtime": 1783777190.9660003,
+    "ast_hash": "5d555b739a8be787716269d03b87a4a9",
+    "semantic_hash": "5d555b739a8be787716269d03b87a4a9"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/domain-data-catalog/camping-sites/README.md": {
+    "mtime": 1783777190.9640455,
+    "ast_hash": "f75ac979b3c17cbc6750b7db7384751d",
+    "semantic_hash": "f75ac979b3c17cbc6750b7db7384751d"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/domain-data-catalog/camping-sites/ioverlander-park4night-limitations.md": {
+    "mtime": 1783777190.9630387,
+    "ast_hash": "09da36ef3526dd6440ab2e8ad88372e9",
+    "semantic_hash": "09da36ef3526dd6440ab2e8ad88372e9"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/domain-data-catalog/camping-sites/osm-camping-tags.md": {
+    "mtime": 1783777190.9643674,
+    "ast_hash": "bafc82a4ea5505f857e8fec89bb24655",
+    "semantic_hash": "bafc82a4ea5505f857e8fec89bb24655"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/domain-data-catalog/camping-sites/ugc-campsite-architecture.md": {
+    "mtime": 1783777190.963619,
+    "ast_hash": "a63d723255994e164b5fb71a20880a03",
+    "semantic_hash": "a63d723255994e164b5fb71a20880a03"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/domain-data-catalog/camping-sites/us-public-lands.md": {
+    "mtime": 1783777190.96268,
+    "ast_hash": "399b560c5b55aedf36a16e303002cdcc",
+    "semantic_hash": "399b560c5b55aedf36a16e303002cdcc"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/domain-data-catalog/specific-poi/README.md": {
+    "mtime": 1783777190.961221,
+    "ast_hash": "5ca57fafee72d77df95e2d4230048249",
+    "semantic_hash": "5ca57fafee72d77df95e2d4230048249"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/domain-data-catalog/specific-poi/mechanics-4x4-ugc.md": {
+    "mtime": 1783777190.9605377,
+    "ast_hash": "5c3d0436736cdbe70d8309852693a9c2",
+    "semantic_hash": "5c3d0436736cdbe70d8309852693a9c2"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/domain-data-catalog/specific-poi/potable-water-osm.md": {
+    "mtime": 1783777190.961949,
+    "ast_hash": "b9ecb9434d865785cc663fd81ada19a9",
+    "semantic_hash": "b9ecb9434d865785cc663fd81ada19a9"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/domain-data-catalog/specific-poi/propane-lpg-refills.md": {
+    "mtime": 1783777190.9623196,
+    "ast_hash": "03f01b75a62dd1d541e339c44d86bf40",
+    "semantic_hash": "03f01b75a62dd1d541e339c44d86bf40"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/domain-data-catalog/specific-poi/rv-dump-stations.md": {
+    "mtime": 1783777190.9616463,
+    "ast_hash": "ed059c859083b4bf7acdb2baf998b589",
+    "semantic_hash": "ed059c859083b4bf7acdb2baf998b589"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/index.md": {
+    "mtime": 1783891854.9887705,
+    "ast_hash": "49fb2412e872b7843f76089ced87c7d2",
+    "semantic_hash": "49fb2412e872b7843f76089ced87c7d2"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/market-and-strategy/market/index.md": {
+    "mtime": 1783771470.0772073,
+    "ast_hash": "254d663d45c6ec4dc6d898831b46609d",
+    "semantic_hash": "254d663d45c6ec4dc6d898831b46609d"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/market-and-strategy/market/overlanding-market-report.md": {
+    "mtime": 1783777190.9679255,
+    "ast_hash": "555029f4143ea54f0a53721a3a52f55f",
+    "semantic_hash": "555029f4143ea54f0a53721a3a52f55f"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/market-and-strategy/product-strategy/index.md": {
+    "mtime": 1783771470.077024,
+    "ast_hash": "f7ab911ad052d338c1e850126cabc489",
+    "semantic_hash": "f7ab911ad052d338c1e850126cabc489"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/market-and-strategy/product-strategy/technology-map.md": {
+    "mtime": 1783893587.5921614,
+    "ast_hash": "860a0a2f8ced8eac8d2416380e6e39e2",
+    "semantic_hash": "860a0a2f8ced8eac8d2416380e6e39e2"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/technology-options/ai-geo/adventure-scoring.md": {
+    "mtime": 1783777190.9842327,
+    "ast_hash": "1be1104dd3922109b684520b6c404fe6",
+    "semantic_hash": "1be1104dd3922109b684520b6c404fe6"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/technology-options/ai-geo/offline-ai-routing.md": {
+    "mtime": 1783777190.9846792,
+    "ast_hash": "880fe77dae48cf0a1b7b93b104ebb587",
+    "semantic_hash": "880fe77dae48cf0a1b7b93b104ebb587"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/technology-options/ai-geo/routing-engines.md": {
+    "mtime": 1783818388.685127,
+    "ast_hash": "1ff6be437705e1fd574739e95cacce81",
+    "semantic_hash": "1ff6be437705e1fd574739e95cacce81"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/technology-options/ai-geo/sun-moon-navigation.md": {
+    "mtime": 1783777190.9838588,
+    "ast_hash": "ae15dc68fa3ae63f3ea66788c481943d",
+    "semantic_hash": "ae15dc68fa3ae63f3ea66788c481943d"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/technology-options/ai-satellite-routing/README.md": {
+    "mtime": 1783777190.9966633,
+    "ast_hash": "ee288e27b9869fc59f7f8327b679708b",
+    "semantic_hash": "ee288e27b9869fc59f7f8327b679708b"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/technology-options/ai-satellite-routing/map-with-ai-rapid.md": {
+    "mtime": 1783777190.9957187,
+    "ast_hash": "e0016f972f3fe143a38137281748a791",
+    "semantic_hash": "e0016f972f3fe143a38137281748a791"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/technology-options/ai-satellite-routing/neural-networks-offroad.md": {
+    "mtime": 1783777190.9961104,
+    "ast_hash": "142b2a28c7252ef7f9ca98b163d11db9",
+    "semantic_hash": "142b2a28c7252ef7f9ca98b163d11db9"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/technology-options/ai-satellite-routing/sar-desert-navigation.md": {
+    "mtime": 1783777190.9970589,
+    "ast_hash": "b3fa0f6a0cf4cb6d4363e73959c6c8fc",
+    "semantic_hash": "b3fa0f6a0cf4cb6d4363e73959c6c8fc"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/technology-options/ai-satellite-routing/surface-classification-hdx.md": {
+    "mtime": 1783818388.682061,
+    "ast_hash": "77a09d6dce2cff85ae3ff7be4fd5d18d",
+    "semantic_hash": "77a09d6dce2cff85ae3ff7be4fd5d18d"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/technology-options/cartography/README.md": {
+    "mtime": 1783891854.9909978,
+    "ast_hash": "aa464511f38162c341781285c72a4edc",
+    "semantic_hash": "aa464511f38162c341781285c72a4edc"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/technology-options/cartography/mapbox.md": {
+    "mtime": 1783893680.5436947,
+    "ast_hash": "30f27326d5920c266bb49ee3e31e3f54",
+    "semantic_hash": "30f27326d5920c266bb49ee3e31e3f54"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/technology-options/cartography/maplibre.md": {
+    "mtime": 1783818388.6823847,
+    "ast_hash": "769bded8a95a87eabca4eb7658e74c25",
+    "semantic_hash": "769bded8a95a87eabca4eb7658e74c25"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/technology-options/cartography/maptiler-stadia-commercial.md": {
+    "mtime": 1783891854.9916785,
+    "ast_hash": "2b0ebb6c948f5cdcdd0785043569a07d",
+    "semantic_hash": "2b0ebb6c948f5cdcdd0785043569a07d"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/technology-options/cartography/protomaps-offline-formats.md": {
+    "mtime": 1783777190.9978943,
+    "ast_hash": "b1f231e7c1aac965d240cf33657db047",
+    "semantic_hash": "b1f231e7c1aac965d240cf33657db047"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/technology-options/offgrid-comms/README.md": {
+    "mtime": 1783777190.99206,
+    "ast_hash": "80ac6807bd605c27e02ef1b0ad5a6b83",
+    "semantic_hash": "80ac6807bd605c27e02ef1b0ad5a6b83"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/technology-options/offgrid-comms/meshtastic-lora.md": {
+    "mtime": 1783777190.9924533,
+    "ast_hash": "62bb4885e0e86fbd11562eaa7724e533",
+    "semantic_hash": "62bb4885e0e86fbd11562eaa7724e533"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/technology-options/predictive-routing/README.md": {
+    "mtime": 1783777190.9833515,
+    "ast_hash": "4b6d6af7852afd17deba77d85eb90d2f",
+    "semantic_hash": "4b6d6af7852afd17deba77d85eb90d2f"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/technology-options/predictive-routing/predictive-routing-architecture.md": {
+    "mtime": 1783777190.9823344,
+    "ast_hash": "5da6480c63bf9595521b3f5aafdcb58f",
+    "semantic_hash": "5da6480c63bf9595521b3f5aafdcb58f"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/technology-options/routing-navigation/README.md": {
+    "mtime": 1783847056.8158166,
+    "ast_hash": "2901c703e7acdbdb3e7b8b8ebe742078",
+    "semantic_hash": "2901c703e7acdbdb3e7b8b8ebe742078"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/technology-options/routing-navigation/here-traffic-api.md": {
+    "mtime": 1783847056.8153017,
+    "ast_hash": "025a675cac90ac0f5b006466c78fd3a8",
+    "semantic_hash": "025a675cac90ac0f5b006466c78fd3a8"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/technology-options/routing-navigation/tomtom-traffic-api.md": {
+    "mtime": 1783847056.8151248,
+    "ast_hash": "92d89ab4e4636f5b7bdae25154fbc6ac",
+    "semantic_hash": "92d89ab4e4636f5b7bdae25154fbc6ac"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/technology-options/routing-strategy/README.md": {
+    "mtime": 1783891854.989242,
+    "ast_hash": "0137b3299d80272955c66610565a0338",
+    "semantic_hash": "0137b3299d80272955c66610565a0338"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/technology-options/routing-strategy/overlanding-routing-nuances.md": {
+    "mtime": 1783891854.989758,
+    "ast_hash": "d928415b2cd251480c8325d624b3de07",
+    "semantic_hash": "d928415b2cd251480c8325d624b3de07"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/technology-options/satellite-comms/README.md": {
+    "mtime": 1783777190.9860938,
+    "ast_hash": "bfe96253293bbbae66321e17fb8beebb",
+    "semantic_hash": "bfe96253293bbbae66321e17fb8beebb"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/technology-options/satellite-comms/android15-ios18-satellite.md": {
+    "mtime": 1783891854.9921286,
+    "ast_hash": "0f718764ec1a0ec8c1f06f1e2387b0e3",
+    "semantic_hash": "0f718764ec1a0ec8c1f06f1e2387b0e3"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/technology-options/satellite-comms/garmin-inreach-ipc.md": {
+    "mtime": 1783777190.9878182,
+    "ast_hash": "fa74ad2b821340ca0e012ffcb3a14dbe",
+    "semantic_hash": "fa74ad2b821340ca0e012ffcb3a14dbe"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/technology-options/satellite-comms/starlink-local-grpc.md": {
+    "mtime": 1783777190.987285,
+    "ast_hash": "45f8b9df37f9dd3cc35aef81d6091c6f",
+    "semantic_hash": "45f8b9df37f9dd3cc35aef81d6091c6f"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/technology-options/source-evaluation/api-source-evaluation.md": {
+    "mtime": 1783893680.5432322,
+    "ast_hash": "b07876784fbb77f75939ab2464e111c4",
+    "semantic_hash": "b07876784fbb77f75939ab2464e111c4"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/technology-options/vehicle-routing-dimensions/README.md": {
+    "mtime": 1783777190.9887538,
+    "ast_hash": "3b4dd4ba73694b490a86ae0b8901a3b9",
+    "semantic_hash": "3b4dd4ba73694b490a86ae0b8901a3b9"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/technology-options/vehicle-routing-dimensions/canopy-clearance.md": {
+    "mtime": 1783777190.9896915,
+    "ast_hash": "67c2f79d8c6317fb2cb24a2e64adf271",
+    "semantic_hash": "67c2f79d8c6317fb2cb24a2e64adf271"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/technology-options/vehicle-routing-dimensions/graphhopper-custom-models.md": {
+    "mtime": 1783777190.9882355,
+    "ast_hash": "28ab083f786c3ffdadfca938bd03e5f6",
+    "semantic_hash": "28ab083f786c3ffdadfca938bd03e5f6"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/technology-options/vehicle-routing-dimensions/osm-dimension-tags.md": {
+    "mtime": 1783777190.9892197,
+    "ast_hash": "fac19618668be2db79c9d2d3a2d1ad8d",
+    "semantic_hash": "fac19618668be2db79c9d2d3a2d1ad8d"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/technology-options/vehicle-telemetry/README.md": {
+    "mtime": 1783777190.9803872,
+    "ast_hash": "500df49b713cbfe68eca0bdc7298c04e",
+    "semantic_hash": "500df49b713cbfe68eca0bdc7298c04e"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/technology-options/vehicle-telemetry/ble-tpms-sensors.md": {
+    "mtime": 1783777190.9799967,
+    "ast_hash": "f041363bd592e8ef75158e4f7b7df8d5",
+    "semantic_hash": "f041363bd592e8ef75158e4f7b7df8d5"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/technology-options/vehicle-telemetry/imu-pitch-roll.md": {
+    "mtime": 1783777190.9814847,
+    "ast_hash": "d7b37270885650475590c89c987d7bc5",
+    "semantic_hash": "d7b37270885650475590c89c987d7bc5"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/technology-options/vehicle-telemetry/obd2-elm327-integration.md": {
+    "mtime": 1783777190.9809186,
+    "ast_hash": "580562429abb42f2380fae85d49105a1",
+    "semantic_hash": "580562429abb42f2380fae85d49105a1"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/technology-options/weather/README.md": {
+    "mtime": 1783777190.99327,
+    "ast_hash": "aaec7af8235fe21a1b8516bd61d73d55",
+    "semantic_hash": "aaec7af8235fe21a1b8516bd61d73d55"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/world-geodata/africa-geodata/README.md": {
+    "mtime": 1783777191.0096688,
+    "ast_hash": "550cc61f5dded627a954ece362a92422",
+    "semantic_hash": "550cc61f5dded627a954ece362a92422"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/world-geodata/africa-geodata/central-africa-geodata.md": {
+    "mtime": 1783777191.0094306,
+    "ast_hash": "bf2d14678b0713f7a5c28af83e5f9201",
+    "semantic_hash": "bf2d14678b0713f7a5c28af83e5f9201"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/world-geodata/africa-geodata/east-africa-geodata.md": {
+    "mtime": 1783777191.0083227,
+    "ast_hash": "c84b9a065146579ba1850ed81543092e",
+    "semantic_hash": "c84b9a065146579ba1850ed81543092e"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/world-geodata/africa-geodata/north-africa-geodata.md": {
+    "mtime": 1783777191.0099232,
+    "ast_hash": "306667d94638277842336b320908e7c3",
+    "semantic_hash": "306667d94638277842336b320908e7c3"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/world-geodata/africa-geodata/southern-africa-geodata.md": {
+    "mtime": 1783777191.0086663,
+    "ast_hash": "4a85b022ef37690303c32e6da74ec288",
+    "semantic_hash": "4a85b022ef37690303c32e6da74ec288"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/world-geodata/africa-geodata/west-africa-geodata.md": {
+    "mtime": 1783777191.0102625,
+    "ast_hash": "288d2a58637d87a2f4fb39753378d9e2",
+    "semantic_hash": "288d2a58637d87a2f4fb39753378d9e2"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/world-geodata/australia-geodata/README.md": {
+    "mtime": 1783777191.0191345,
+    "ast_hash": "b7963610569c266f408fa744e1b8685a",
+    "semantic_hash": "b7963610569c266f408fa744e1b8685a"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/world-geodata/australia-geodata/australia-outback-geodata.md": {
+    "mtime": 1783777191.018763,
+    "ast_hash": "fe3bf574d69c5b3e9b2c5a1fdf28209b",
+    "semantic_hash": "fe3bf574d69c5b3e9b2c5a1fdf28209b"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/world-geodata/central-america-geodata/README.md": {
+    "mtime": 1783777191.0178912,
+    "ast_hash": "d781609f1a93306b5944b45d0f65c62f",
+    "semantic_hash": "d781609f1a93306b5944b45d0f65c62f"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/world-geodata/central-america-geodata/central-america-geodata.md": {
+    "mtime": 1783777191.0170686,
+    "ast_hash": "43851695e5152610102b139754dfc8be",
+    "semantic_hash": "43851695e5152610102b139754dfc8be"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/world-geodata/central-america-geodata/mexico-geodata.md": {
+    "mtime": 1783777191.0175369,
+    "ast_hash": "33225c4fad6bde59a2173483e361520e",
+    "semantic_hash": "33225c4fad6bde59a2173483e361520e"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/world-geodata/central-america-geodata/panama-darien-gap.md": {
+    "mtime": 1783777191.0183222,
+    "ast_hash": "27e5ce8ff39bf2e6f52517555da703b7",
+    "semantic_hash": "27e5ce8ff39bf2e6f52517555da703b7"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/world-geodata/central-asia-geodata/README.md": {
+    "mtime": 1783777191.0237288,
+    "ast_hash": "bf6b9534fec64e52549f2436feed6c99",
+    "semantic_hash": "bf6b9534fec64e52549f2436feed6c99"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/world-geodata/central-asia-geodata/kazakhstan-geodata.md": {
+    "mtime": 1783818388.6833751,
+    "ast_hash": "5ede56fbf36405ca06b486ecdc63d3f8",
+    "semantic_hash": "5ede56fbf36405ca06b486ecdc63d3f8"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/world-geodata/central-asia-geodata/kyrgyzstan-geodata.md": {
+    "mtime": 1783777191.0239816,
+    "ast_hash": "eec14bb19d156ad905ead0274afb4c03",
+    "semantic_hash": "eec14bb19d156ad905ead0274afb4c03"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/world-geodata/central-asia-geodata/mongolia-steppe-geodata.md": {
+    "mtime": 1783777191.0234706,
+    "ast_hash": "fc6c8f0a8241e576ec0c3fd2ab3922f7",
+    "semantic_hash": "fc6c8f0a8241e576ec0c3fd2ab3922f7"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/world-geodata/central-asia-geodata/tajikistan-pamir-highway.md": {
+    "mtime": 1783777191.0243473,
+    "ast_hash": "e9afc3a978a1ac04813ce8ca3937f2cf",
+    "semantic_hash": "e9afc3a978a1ac04813ce8ca3937f2cf"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/world-geodata/europe-geodata/README.md": {
+    "mtime": 1783777191.0139143,
+    "ast_hash": "6027c8b5c5af50b7df049eeb1b279ecd",
+    "semantic_hash": "6027c8b5c5af50b7df049eeb1b279ecd"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/world-geodata/europe-geodata/alpine-huts.md": {
+    "mtime": 1783777191.0128663,
+    "ast_hash": "b941bd14d9ed3be1f0c36fd4e79e7998",
+    "semantic_hash": "b941bd14d9ed3be1f0c36fd4e79e7998"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/world-geodata/europe-geodata/balkans-geodata.md": {
+    "mtime": 1783777191.0124123,
+    "ast_hash": "2d053ed1ab4a0378970c5fd95e5ac3a0",
+    "semantic_hash": "2d053ed1ab4a0378970c5fd95e5ac3a0"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/world-geodata/europe-geodata/bulgaria-geodata.md": {
+    "mtime": 1783777191.0143476,
+    "ast_hash": "5d9cc43a2886dedb34ad9df07bb875f9",
+    "semantic_hash": "5d9cc43a2886dedb34ad9df07bb875f9"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/world-geodata/europe-geodata/caucasus-geodata.md": {
+    "mtime": 1783777191.0148604,
+    "ast_hash": "b3110017eb2db9dbffc015472d2592a5",
+    "semantic_hash": "b3110017eb2db9dbffc015472d2592a5"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/world-geodata/europe-geodata/efas-flood-data.md": {
+    "mtime": 1783777191.0151448,
+    "ast_hash": "892a1531ea8351c35a045f1d63d97ee4",
+    "semantic_hash": "892a1531ea8351c35a045f1d63d97ee4"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/world-geodata/europe-geodata/eu-avalanche-services.md": {
+    "mtime": 1783777191.0132797,
+    "ast_hash": "3e412cae0a95792c9716635a82067742",
+    "semantic_hash": "3e412cae0a95792c9716635a82067742"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/world-geodata/europe-geodata/iceland-roads.md": {
+    "mtime": 1783777191.0121164,
+    "ast_hash": "a7e9526480fb4bc538e431700ceba0a3",
+    "semantic_hash": "a7e9526480fb4bc538e431700ceba0a3"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/world-geodata/europe-geodata/nordic-geodata.md": {
+    "mtime": 1783777191.0135415,
+    "ast_hash": "6fd1b942366bc9f2ed4408b2f4a05486",
+    "semantic_hash": "6fd1b942366bc9f2ed4408b2f4a05486"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/world-geodata/europe-geodata/romania-geodata.md": {
+    "mtime": 1783777191.0164483,
+    "ast_hash": "4ea6efbd52da4431cf8d0954edc9cc63",
+    "semantic_hash": "4ea6efbd52da4431cf8d0954edc9cc63"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/world-geodata/europe-geodata/turkey-geodata.md": {
+    "mtime": 1783777191.0157576,
+    "ast_hash": "0582c5612997b1bbb38692e777c5e608",
+    "semantic_hash": "0582c5612997b1bbb38692e777c5e608"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/world-geodata/global-geodata/README.md": {
+    "mtime": 1783777191.0212173,
+    "ast_hash": "d0e1d1f8b9a1485d0e996c45c10ccf9b",
+    "semantic_hash": "d0e1d1f8b9a1485d0e996c45c10ccf9b"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/world-geodata/global-geodata/air-quality-data.md": {
+    "mtime": 1783777191.0227065,
+    "ast_hash": "d4ed04eaca8770b6327af6b514c55617",
+    "semantic_hash": "d4ed04eaca8770b6327af6b514c55617"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/world-geodata/global-geodata/cellular-coverage.md": {
+    "mtime": 1783777191.0216994,
+    "ast_hash": "1611ad5477e3053b07dcad4a089b901a",
+    "semantic_hash": "1611ad5477e3053b07dcad4a089b901a"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/world-geodata/global-geodata/elevation-dem-data.md": {
+    "mtime": 1783777191.0207956,
+    "ast_hash": "74754535599880ce1a59064f14b5989f",
+    "semantic_hash": "74754535599880ce1a59064f14b5989f"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/world-geodata/global-geodata/global-weather-radar.md": {
+    "mtime": 1783777191.0220332,
+    "ast_hash": "c2054da22e32d952967bdf1052702ad6",
+    "semantic_hash": "c2054da22e32d952967bdf1052702ad6"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/world-geodata/global-geodata/light-pollution-data.md": {
+    "mtime": 1783777191.0214205,
+    "ast_hash": "430c148712607127262fcf96323ed8f9",
+    "semantic_hash": "430c148712607127262fcf96323ed8f9"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/world-geodata/global-geodata/offline-map-data.md": {
+    "mtime": 1783777191.0200555,
+    "ast_hash": "47cef6e0e09e8193e73f2df2d1d28ed1",
+    "semantic_hash": "47cef6e0e09e8193e73f2df2d1d28ed1"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/world-geodata/global-geodata/open-meteo.md": {
+    "mtime": 1783777191.0230699,
+    "ast_hash": "a7bd01ca2cc9d4f14301b0c968c10e32",
+    "semantic_hash": "a7bd01ca2cc9d4f14301b0c968c10e32"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/world-geodata/global-geodata/openstreetmap.md": {
+    "mtime": 1783777191.019716,
+    "ast_hash": "72e06f1ad95949c86e717445dfd2b783",
+    "semantic_hash": "72e06f1ad95949c86e717445dfd2b783"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/world-geodata/global-geodata/other-weather-apis.md": {
+    "mtime": 1783777191.0224733,
+    "ast_hash": "f98c3c0581a55b5454f1dbf5dd42c81d",
+    "semantic_hash": "f98c3c0581a55b5454f1dbf5dd42c81d"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/world-geodata/global-geodata/satellite-imagery.md": {
+    "mtime": 1783777191.0210173,
+    "ast_hash": "eb61a21e9e5b06a1d3c27cf2a76ed389",
+    "semantic_hash": "eb61a21e9e5b06a1d3c27cf2a76ed389"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/world-geodata/global-geodata/tides-coastal-data.md": {
+    "mtime": 1783777191.020307,
+    "ast_hash": "39ebb99a60c22a81095285e0da30374a",
+    "semantic_hash": "39ebb99a60c22a81095285e0da30374a"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/world-geodata/middle-east-geodata/README.md": {
+    "mtime": 1783777191.0253446,
+    "ast_hash": "d31f63f7702d1898a868f2c8ee1dc65a",
+    "semantic_hash": "d31f63f7702d1898a868f2c8ee1dc65a"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/world-geodata/middle-east-geodata/oman-geodata.md": {
+    "mtime": 1783777191.0255969,
+    "ast_hash": "21b0434013f4e1a0c3fecfc35db41396",
+    "semantic_hash": "21b0434013f4e1a0c3fecfc35db41396"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/world-geodata/middle-east-geodata/uae-geodata.md": {
+    "mtime": 1783777191.0251105,
+    "ast_hash": "9563847538cdf7fb666ed1c0f222812b",
+    "semantic_hash": "9563847538cdf7fb666ed1c0f222812b"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/world-geodata/new-zealand-geodata/README.md": {
+    "mtime": 1783777191.0007188,
+    "ast_hash": "67128b4b1ce1a34c5350c4d3ee87d9e9",
+    "semantic_hash": "67128b4b1ce1a34c5350c4d3ee87d9e9"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/world-geodata/new-zealand-geodata/new-zealand-geodata.md": {
+    "mtime": 1783777191.0014398,
+    "ast_hash": "d0bf17ccd992a788d4bd2f64e17a5fda",
+    "semantic_hash": "d0bf17ccd992a788d4bd2f64e17a5fda"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/world-geodata/north-america-geodata/README.md": {
+    "mtime": 1783777191.0048678,
+    "ast_hash": "0bd121eb823475a1d238a99665a6045f",
+    "semantic_hash": "0bd121eb823475a1d238a99665a6045f"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/world-geodata/north-america-geodata/canada-geodata.md": {
+    "mtime": 1783777191.006346,
+    "ast_hash": "97b90b18c14b2a08ed0d026042cef05a",
+    "semantic_hash": "97b90b18c14b2a08ed0d026042cef05a"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/world-geodata/north-america-geodata/usa-avalanche-forecast.md": {
+    "mtime": 1783777191.005962,
+    "ast_hash": "f3973b0a1c8215af244bb57934df2ee1",
+    "semantic_hash": "f3973b0a1c8215af244bb57934df2ee1"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/world-geodata/north-america-geodata/usa-blm-recreation.md": {
+    "mtime": 1783777191.006753,
+    "ast_hash": "3456648a9326cf0079bfb492d40ef14d",
+    "semantic_hash": "3456648a9326cf0079bfb492d40ef14d"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/world-geodata/north-america-geodata/usa-geodata.md": {
+    "mtime": 1783777191.004436,
+    "ast_hash": "179ed951bfc8477caf133e910dfc7713",
+    "semantic_hash": "179ed951bfc8477caf133e910dfc7713"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/world-geodata/north-america-geodata/usa-land-ownership.md": {
+    "mtime": 1783777191.0055356,
+    "ast_hash": "769a35f5051172ccdd8824c4dadc959c",
+    "semantic_hash": "769a35f5051172ccdd8824c4dadc959c"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/world-geodata/north-america-geodata/usa-mvum-roads.md": {
+    "mtime": 1783818388.6844656,
+    "ast_hash": "6fcf739ff7defb0edc2e3e7cdcba4d7e",
+    "semantic_hash": "6fcf739ff7defb0edc2e3e7cdcba4d7e"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/world-geodata/north-america-geodata/usa-road-closures.md": {
+    "mtime": 1783777191.003532,
+    "ast_hash": "74935276c04dff3b2bd235186041045a",
+    "semantic_hash": "74935276c04dff3b2bd235186041045a"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/world-geodata/north-america-geodata/usa-snowpack-data.md": {
+    "mtime": 1783777191.0051544,
+    "ast_hash": "788126b2f29ecba695115705013007d3",
+    "semantic_hash": "788126b2f29ecba695115705013007d3"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/world-geodata/north-america-geodata/usa-stream-gauge.md": {
+    "mtime": 1783777191.0021148,
+    "ast_hash": "519a32eff7c18530ba2947839e9f098e",
+    "semantic_hash": "519a32eff7c18530ba2947839e9f098e"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/world-geodata/north-america-geodata/usa-weather-radar.md": {
+    "mtime": 1783777191.002548,
+    "ast_hash": "ef424c6c47c5750da9380c07ccce49e9",
+    "semantic_hash": "ef424c6c47c5750da9380c07ccce49e9"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/world-geodata/north-america-geodata/usa-wildfire.md": {
+    "mtime": 1783777191.004002,
+    "ast_hash": "fa7ba845ff7f60fbe23e074d36a0fecf",
+    "semantic_hash": "fa7ba845ff7f60fbe23e074d36a0fecf"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/world-geodata/se-asia-geodata/README.md": {
+    "mtime": 1783777191.0073838,
+    "ast_hash": "3cd9786d444693e4b337b970633ab048",
+    "semantic_hash": "3cd9786d444693e4b337b970633ab048"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/world-geodata/se-asia-geodata/indonesia-geodata.md": {
+    "mtime": 1783777191.0077114,
+    "ast_hash": "fcb52fc84e16095560b95031788edba3",
+    "semantic_hash": "fcb52fc84e16095560b95031788edba3"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/world-geodata/se-asia-geodata/malaysia-geodata.md": {
+    "mtime": 1783777191.0071416,
+    "ast_hash": "6b9f261b535970c2817c813120ba4faf",
+    "semantic_hash": "6b9f261b535970c2817c813120ba4faf"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/world-geodata/south-america-geodata/README.md": {
+    "mtime": 1783777191.0110116,
+    "ast_hash": "eddf24167b6fa049fc7744d6b1b99dcd",
+    "semantic_hash": "eddf24167b6fa049fc7744d6b1b99dcd"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/world-geodata/south-america-geodata/argentina-geodata.md": {
+    "mtime": 1783777191.0116115,
+    "ast_hash": "0b89ea5b9e6d5155b840f8dde1a96dd9",
+    "semantic_hash": "0b89ea5b9e6d5155b840f8dde1a96dd9"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/world-geodata/south-america-geodata/bolivia-peru-altiplano.md": {
+    "mtime": 1783777191.0106297,
+    "ast_hash": "0c598f39f899d225bae51ba7dce7f2cb",
+    "semantic_hash": "0c598f39f899d225bae51ba7dce7f2cb"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/external-reference/world-geodata/south-america-geodata/chile-patagonia-geodata.md": {
+    "mtime": 1783818388.6847327,
+    "ast_hash": "3e604dd308c03c3721e6896b769411c3",
+    "semantic_hash": "3e604dd308c03c3721e6896b769411c3"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/index.md": {
+    "mtime": 1783777259.0434132,
+    "ast_hash": "4dc06f14c8209cb8110a9dac5f46602a",
+    "semantic_hash": "4dc06f14c8209cb8110a9dac5f46602a"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/stack-documentation/index.md": {
+    "mtime": 1783921797.0659392,
+    "ast_hash": "952babf4f41d10696c1fd98cb90177d0",
+    "semantic_hash": "952babf4f41d10696c1fd98cb90177d0"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/2-product-scope-and-execution/technical-hypotheses.md": {
+    "mtime": 1783955320.2811158,
+    "ast_hash": "cd38993c864ff619e5d969ceeb2dfcc2",
+    "semantic_hash": "cd38993c864ff619e5d969ceeb2dfcc2"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/graphify-out/memory/query_20260712_211602_\u0438\u0442\u043e\u0433\u043e\u0432\u043e\u0435_\u0430\u0440\u0445\u0438\u0442\u0435\u043a\u0442\u0443\u0440\u043d\u043e\u0435_\u0440\u0435\u0448\u0435\u043d\u0438\u0435_pangea_gps_\u0434\u043b\u044f_trac.md": {
+    "mtime": 1783890962.8715231,
+    "ast_hash": "6dbde0f087cd433b4c4471e643e81245",
+    "semantic_hash": "6dbde0f087cd433b4c4471e643e81245"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/gpsbox/build.gradle.kts": {
+    "mtime": 1783954803.4768386,
+    "ast_hash": "3b51b4fd220fecb63931bcff6a4fde37",
+    "semantic_hash": "3b51b4fd220fecb63931bcff6a4fde37"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/gpsbox/coordinates/build.gradle.kts": {
+    "mtime": 1783954119.0316567,
+    "ast_hash": "2e6e9f05278b64ed8748e44e68f0857b",
+    "semantic_hash": "2e6e9f05278b64ed8748e44e68f0857b"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/gpsbox/coordinates/src/commonMain/kotlin/org/pangeagps/coordinates/CanonicalCoordinateFormatter.kt": {
+    "mtime": 1783919647.3647969,
+    "ast_hash": "5886cb00dcf591b5540093e2bcb20cd3",
+    "semantic_hash": "5886cb00dcf591b5540093e2bcb20cd3"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/gpsbox/coordinates/src/commonMain/kotlin/org/pangeagps/coordinates/CoordinateComponentScanner.kt": {
+    "mtime": 1783953617.6397443,
+    "ast_hash": "44ab64f11768c701f49803e4ebebea15",
+    "semantic_hash": "44ab64f11768c701f49803e4ebebea15"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/gpsbox/coordinates/src/commonMain/kotlin/org/pangeagps/coordinates/CoordinateInputParser.kt": {
+    "mtime": 1783953639.067857,
+    "ast_hash": "eb013c848ae47a629a18af116849431f",
+    "semantic_hash": "eb013c848ae47a629a18af116849431f"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/gpsbox/coordinates/src/commonMain/kotlin/org/pangeagps/coordinates/CoordinateParseModel.kt": {
+    "mtime": 1783954856.113318,
+    "ast_hash": "623c9b3e7daac64e0e5bf58eb16d5dc2",
+    "semantic_hash": "623c9b3e7daac64e0e5bf58eb16d5dc2"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/gpsbox/coordinates/src/commonMain/kotlin/org/pangeagps/coordinates/CoordinateTextNormalizer.kt": {
+    "mtime": 1783953664.42302,
+    "ast_hash": "1350dfbd877ba79044afcf40a3bfdf5f",
+    "semantic_hash": "1350dfbd877ba79044afcf40a3bfdf5f"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/gpsbox/coordinates/src/commonMain/kotlin/org/pangeagps/coordinates/GeoUriParser.kt": {
+    "mtime": 1783953575.2279522,
+    "ast_hash": "892edf1b5a65b3e14a65e6d9035eef9e",
+    "semantic_hash": "892edf1b5a65b3e14a65e6d9035eef9e"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/gpsbox/coordinates/src/commonTest/kotlin/org/pangeagps/coordinates/CanonicalCoordinateFormatterTest.kt": {
+    "mtime": 1783920387.1854048,
+    "ast_hash": "c9a61d5d1da1af3d83b673ef27a62a2a",
+    "semantic_hash": "c9a61d5d1da1af3d83b673ef27a62a2a"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/gpsbox/coordinates/src/commonTest/kotlin/org/pangeagps/coordinates/CoordinateInputParserTest.kt": {
+    "mtime": 1783953735.2633133,
+    "ast_hash": "711c0609657465beccf417531cf64dcc",
+    "semantic_hash": "711c0609657465beccf417531cf64dcc"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/gpsbox/foundation/build.gradle.kts": {
+    "mtime": 1783954891.9197025,
+    "ast_hash": "9a7ca23c4d01558601d1ef6327009a66",
+    "semantic_hash": "9a7ca23c4d01558601d1ef6327009a66"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/gpsbox/foundation/src/commonMain/kotlin/org/pangeagps/foundation/Coordinate.kt": {
+    "mtime": 1783919586.4880412,
+    "ast_hash": "67aaa3589ee2a1ecffe0b917182caae7",
+    "semantic_hash": "67aaa3589ee2a1ecffe0b917182caae7"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/gpsbox/foundation/src/commonMain/kotlin/org/pangeagps/foundation/Units.kt": {
+    "mtime": 1783953492.506437,
+    "ast_hash": "02e50edabb29276fdd3d9b21fa5e4584",
+    "semantic_hash": "02e50edabb29276fdd3d9b21fa5e4584"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/gpsbox/foundation/src/commonTest/kotlin/org/pangeagps/foundation/CoordinateTest.kt": {
+    "mtime": 1783920252.0001101,
+    "ast_hash": "49cd784700d9d9828483c52c63ec2233",
+    "semantic_hash": "49cd784700d9d9828483c52c63ec2233"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/gpsbox/foundation/src/commonTest/kotlin/org/pangeagps/foundation/UnitsTest.kt": {
+    "mtime": 1783953760.0381873,
+    "ast_hash": "1438497246c23182450867de36128669",
+    "semantic_hash": "1438497246c23182450867de36128669"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/gpsbox/gradlew": {
+    "mtime": 1783920774.0821412,
+    "ast_hash": "45bf2667b1fbec0e07e42808dc662b6b",
+    "semantic_hash": "45bf2667b1fbec0e07e42808dc662b6b"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/gpsbox/settings.gradle.kts": {
+    "mtime": 1783954105.3619857,
+    "ast_hash": "a0dcf6d14c774a4d2fbc69767c74939b",
+    "semantic_hash": "a0dcf6d14c774a4d2fbc69767c74939b"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/6-agent-execution/execution-2026-07-13-architecture-audit-and-core-foundation.md": {
+    "mtime": 1783956278.8403919,
+    "ast_hash": "879a0dbc3d05e896b7ef08eff41dfb57",
+    "semantic_hash": "879a0dbc3d05e896b7ef08eff41dfb57"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/stack-documentation/gpsbox-core-modules.md": {
+    "mtime": 1783956333.1491299,
+    "ast_hash": "29dd53518563c46209aef613763db294",
+    "semantic_hash": "29dd53518563c46209aef613763db294"
+  },
+  "/Users/admin/Desktop/Coding/Pangea GPS/6-agent-execution/audit-evidence-2026-07-13.md": {
+    "mtime": 1783955426.4488401,
+    "ast_hash": "f84b7a04fe0e58c1a410374930411720",
+    "semantic_hash": "f84b7a04fe0e58c1a410374930411720"
+  }
+}

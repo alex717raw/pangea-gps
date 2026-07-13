@@ -1,0 +1,392 @@
+{
+  "nodes": [
+    {
+      "id": "product_market_документация_конкурентов_overview",
+      "label": "Competitor Documentation",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/competitor-analysis/product-market/Документация конкурентов.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "technical_stacks_competitor_tech_analysis_matrix",
+      "label": "Competitor Tech Stack Matrix",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/competitor-analysis/technical-stacks/competitor-tech-analysis.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "technical_stacks_gaiagps_tech_gaiagps",
+      "label": "Gaia GPS Technical Stack",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/competitor-analysis/technical-stacks/gaiagps-tech.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "technical_stacks_goat_maps_deep_research_report_goat_maps",
+      "label": "Goat Maps Research Report",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/competitor-analysis/technical-stacks/goat-maps-deep-research-report.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "technical_stacks_goat_maps_stack_matrix_matrix",
+      "label": "Goat Maps Stack Matrix",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/competitor-analysis/technical-stacks/goat-maps-stack-matrix.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "technical_stacks_gps_tracks_engineering_review_gps_tracks",
+      "label": "GPS Tracks Engineering Review",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/competitor-analysis/technical-stacks/gps-tracks-engineering-review.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "technical_stacks_guru_maps_stack_matrix_matrix",
+      "label": "Guru Maps Stack Matrix",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/competitor-analysis/technical-stacks/guru-maps-stack-matrix.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "technical_stacks_index_overview",
+      "label": "Technical Stacks Index",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/competitor-analysis/technical-stacks/index.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "technical_stacks_onxoffroad_tech_onxoffroad",
+      "label": "onX Offroad Tech Stack",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/competitor-analysis/technical-stacks/onxoffroad-tech.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "technical_stacks_osmand_tech_osmand",
+      "label": "OsmAnd Tech Stack",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/competitor-analysis/technical-stacks/osmand-tech.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "technical_stacks_rainviewer_rainviewer",
+      "label": "RainViewer App Analysis",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/competitor-analysis/technical-stacks/rainviewer.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "technical_stacks_rainviewer_weather_radar_api",
+      "label": "Weather Radar API (Discontinued)",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/competitor-analysis/technical-stacks/rainviewer.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "technical_stacks_topo_maps_plus_engineering_review_topo_maps_plus",
+      "label": "Topo Maps+ Engineering Review",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/competitor-analysis/technical-stacks/topo-maps-plus-engineering-review.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "technical_stacks_topo_maps_plus_engineering_review_gpmapview",
+      "label": "GPMapView Renderer",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/competitor-analysis/technical-stacks/topo-maps-plus-engineering-review.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "technical_stacks_topo_maps_plus_engineering_review_gptiles",
+      "label": "GPTiles SQLite Format",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/competitor-analysis/technical-stacks/topo-maps-plus-engineering-review.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "border_logistics_readme_index",
+      "label": "Border Logistics & Bureaucracy",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/domain-data-catalog/border-logistics/README.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "border_logistics_border_wait_times_wait_times",
+      "label": "Border Wait Times",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/domain-data-catalog/border-logistics/border-wait-times.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "border_logistics_carnet_de_passages_cpd",
+      "label": "Carnet de Passages en Douane (CPD)",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/domain-data-catalog/border-logistics/carnet-de-passages.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "border_logistics_crowdsourced_borders_ugc_borders",
+      "label": "Crowdsourced Borders (UGC)",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/domain-data-catalog/border-logistics/crowdsourced-borders.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "border_logistics_visa_requirements_api_visa_apis",
+      "label": "Visa Requirements APIs",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/domain-data-catalog/border-logistics/visa-requirements-api.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "camping_sites_readme_index",
+      "label": "Camping Sites Index",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/domain-data-catalog/camping-sites/README.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "camping_sites_ioverlander_park4night_limitations_limitations",
+      "label": "iOverlander & Park4Night Limitations",
+      "file_type": "rationale",
+      "source_file": "reference-library/external-reference/domain-data-catalog/camping-sites/ioverlander-park4night-limitations.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "camping_sites_osm_camping_tags_osm_camping",
+      "label": "OSM Camping Tags",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/domain-data-catalog/camping-sites/osm-camping-tags.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "camping_sites_ugc_campsite_architecture_architecture",
+      "label": "UGC Campsite Architecture",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/domain-data-catalog/camping-sites/ugc-campsite-architecture.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "camping_sites_ugc_campsite_architecture_1_tap_ai",
+      "label": "1-Tap AI Creation",
+      "file_type": "rationale",
+      "source_file": "reference-library/external-reference/domain-data-catalog/camping-sites/ugc-campsite-architecture.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "camping_sites_us_public_lands_usfs_blm",
+      "label": "US Public Lands (BLM & USFS)",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/domain-data-catalog/camping-sites/us-public-lands.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "specific_poi_readme_index",
+      "label": "Specific POI Index",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/domain-data-catalog/specific-poi/README.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "specific_poi_mechanics_4x4_ugc_mechanics",
+      "label": "4x4 Mechanics UGC",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/domain-data-catalog/specific-poi/mechanics-4x4-ugc.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "specific_poi_potable_water_osm_potable_water",
+      "label": "Potable Water via OSM",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/domain-data-catalog/specific-poi/potable-water-osm.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": "project_owner",
+      "contributor": "project_team"
+    }
+  ],
+  "edges": [
+    {
+      "source": "technical_stacks_rainviewer_rainviewer",
+      "target": "technical_stacks_rainviewer_weather_radar_api",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "reference-library/external-reference/competitor-analysis/technical-stacks/rainviewer.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "camping_sites_ugc_campsite_architecture_1_tap_ai",
+      "target": "camping_sites_ugc_campsite_architecture_architecture",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "reference-library/external-reference/domain-data-catalog/camping-sites/ugc-campsite-architecture.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "camping_sites_ioverlander_park4night_limitations_limitations",
+      "target": "camping_sites_ugc_campsite_architecture_architecture",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "reference-library/external-reference/domain-data-catalog/camping-sites/ioverlander-park4night-limitations.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "border_logistics_crowdsourced_borders_ugc_borders",
+      "target": "camping_sites_ugc_campsite_architecture_architecture",
+      "relation": "semantically_similar_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "reference-library/external-reference/domain-data-catalog/border-logistics/crowdsourced-borders.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "border_logistics_carnet_de_passages_cpd",
+      "target": "border_logistics_readme_index",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "reference-library/external-reference/domain-data-catalog/border-logistics/carnet-de-passages.md",
+      "source_location": null,
+      "weight": 1.0
+    }
+  ],
+  "hyperedges": [
+    {
+      "id": "ugc_domains",
+      "label": "User Generated Content Domains",
+      "nodes": [
+        "border_logistics_crowdsourced_borders_ugc_borders",
+        "camping_sites_ugc_campsite_architecture_architecture",
+        "specific_poi_mechanics_4x4_ugc_mechanics"
+      ],
+      "relation": "participate_in",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "reference-library/external-reference/domain-data-catalog/camping-sites/ugc-campsite-architecture.md"
+    }
+  ],
+  "input_tokens": 15000,
+  "output_tokens": 2000
+}

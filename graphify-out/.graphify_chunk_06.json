@@ -1,0 +1,307 @@
+{
+  "nodes": [
+    {
+      "id": "australia_geodata_readme_australia_geodata",
+      "label": "Australia Geodata",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/world-geodata/australia-geodata/README.md"
+    },
+    {
+      "id": "australia_geodata_readme_asdi",
+      "label": "ASDI",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/world-geodata/australia-geodata/README.md"
+    },
+    {
+      "id": "australia_geodata_australia_outback_geodata_digital_atlas",
+      "label": "Digital Atlas of Australia",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/world-geodata/australia-geodata/australia-outback-geodata.md"
+    },
+    {
+      "id": "australia_geodata_australia_outback_geodata_national_freight",
+      "label": "National Freight Data Hub",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/world-geodata/australia-geodata/australia-outback-geodata.md"
+    },
+    {
+      "id": "australia_geodata_australia_outback_geodata_hema_maps",
+      "label": "Hema Maps",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/world-geodata/australia-geodata/australia-outback-geodata.md"
+    },
+    {
+      "id": "central_america_geodata_readme_mesoamerica",
+      "label": "Mesoamerica Geodata",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/world-geodata/central-america-geodata/README.md"
+    },
+    {
+      "id": "central_america_geodata_central_america_geodata_ca4",
+      "label": "CA-4 Agreement",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/world-geodata/central-america-geodata/central-america-geodata.md"
+    },
+    {
+      "id": "central_america_geodata_mexico_geodata_inegi",
+      "label": "INEGI",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/world-geodata/central-america-geodata/mexico-geodata.md"
+    },
+    {
+      "id": "central_america_geodata_mexico_geodata_cuotas",
+      "label": "Cuota Roads",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/world-geodata/central-america-geodata/mexico-geodata.md"
+    },
+    {
+      "id": "central_america_geodata_panama_darien_gap_darien_gap",
+      "label": "Darien Gap",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/world-geodata/central-america-geodata/panama-darien-gap.md"
+    },
+    {
+      "id": "central_america_geodata_panama_darien_gap_ro_ro",
+      "label": "Ro-Ro Shipping",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/world-geodata/central-america-geodata/panama-darien-gap.md"
+    },
+    {
+      "id": "central_asia_geodata_readme_central_asia",
+      "label": "Central Asia Geodata",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/world-geodata/central-asia-geodata/README.md"
+    },
+    {
+      "id": "central_asia_geodata_kazakhstan_geodata_egov",
+      "label": "eGov Kazakhstan",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/world-geodata/central-asia-geodata/kazakhstan-geodata.md"
+    },
+    {
+      "id": "central_asia_geodata_kazakhstan_geodata_qazavtojol",
+      "label": "QazAvtoJol",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/world-geodata/central-asia-geodata/kazakhstan-geodata.md"
+    },
+    {
+      "id": "central_asia_geodata_kyrgyzstan_geodata_tunduk",
+      "label": "Tunduk System",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/world-geodata/central-asia-geodata/kyrgyzstan-geodata.md"
+    },
+    {
+      "id": "central_asia_geodata_mongolia_steppe_geodata_alagac",
+      "label": "ALAGaC Mongolia",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/world-geodata/central-asia-geodata/mongolia-steppe-geodata.md"
+    },
+    {
+      "id": "central_asia_geodata_tajikistan_pamir_highway_pamir_highway",
+      "label": "Pamir Highway (M41)",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/world-geodata/central-asia-geodata/tajikistan-pamir-highway.md"
+    },
+    {
+      "id": "central_asia_geodata_tajikistan_pamir_highway_gbao",
+      "label": "GBAO Permit",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/world-geodata/central-asia-geodata/tajikistan-pamir-highway.md"
+    },
+    {
+      "id": "europe_geodata_readme_inspire",
+      "label": "INSPIRE Directive",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/world-geodata/europe-geodata/README.md"
+    },
+    {
+      "id": "europe_geodata_readme_datex_ii",
+      "label": "DATEX II",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/world-geodata/europe-geodata/README.md"
+    },
+    {
+      "id": "europe_geodata_readme_copernicus",
+      "label": "Copernicus",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/world-geodata/europe-geodata/README.md"
+    },
+    {
+      "id": "europe_geodata_alpine_huts_refuges_info",
+      "label": "Refuges.info",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/world-geodata/europe-geodata/alpine-huts.md"
+    },
+    {
+      "id": "europe_geodata_balkans_geodata_balkans",
+      "label": "Balkans Geodata",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/world-geodata/europe-geodata/balkans-geodata.md"
+    },
+    {
+      "id": "europe_geodata_bulgaria_geodata_lima",
+      "label": "LIMA Bulgaria",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/world-geodata/europe-geodata/bulgaria-geodata.md"
+    },
+    {
+      "id": "europe_geodata_caucasus_geodata_georgia_nsdi",
+      "label": "Georgia NSDI",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/world-geodata/europe-geodata/caucasus-geodata.md"
+    },
+    {
+      "id": "europe_geodata_caucasus_geodata_jvari_pass",
+      "label": "Jvari Pass",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/world-geodata/europe-geodata/caucasus-geodata.md"
+    },
+    {
+      "id": "europe_geodata_efas_flood_data_efas",
+      "label": "EFAS",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/world-geodata/europe-geodata/efas-flood-data.md"
+    },
+    {
+      "id": "europe_geodata_eu_avalanche_services_eaws",
+      "label": "EAWS",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/world-geodata/europe-geodata/eu-avalanche-services.md"
+    },
+    {
+      "id": "europe_geodata_iceland_roads_vegagerdin",
+      "label": "Vegagerdin",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/world-geodata/europe-geodata/iceland-roads.md"
+    },
+    {
+      "id": "europe_geodata_nordic_geodata_kartverket",
+      "label": "Kartverket",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/world-geodata/europe-geodata/nordic-geodata.md"
+    },
+    {
+      "id": "europe_geodata_romania_geodata_ancpi",
+      "label": "ANCPI Romania",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/world-geodata/europe-geodata/romania-geodata.md"
+    },
+    {
+      "id": "europe_geodata_turkey_geodata_afad",
+      "label": "AFAD Seismic Data",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/world-geodata/europe-geodata/turkey-geodata.md"
+    },
+    {
+      "id": "global_geodata_readme_global_geodata",
+      "label": "Global Geodata",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/world-geodata/global-geodata/README.md"
+    },
+    {
+      "id": "global_geodata_air_quality_data_epa_airnow",
+      "label": "EPA AirNow",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/world-geodata/global-geodata/air-quality-data.md"
+    },
+    {
+      "id": "global_geodata_cellular_coverage_opencellid",
+      "label": "OpenCelliD",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/world-geodata/global-geodata/cellular-coverage.md"
+    }
+  ],
+  "edges": [
+    {
+      "source": "australia_geodata_australia_outback_geodata_digital_atlas",
+      "target": "australia_geodata_readme_asdi",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "reference-library/external-reference/world-geodata/australia-geodata/australia-outback-geodata.md"
+    },
+    {
+      "source": "australia_geodata_australia_outback_geodata_national_freight",
+      "target": "australia_geodata_readme_australia_geodata",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "reference-library/external-reference/world-geodata/australia-geodata/australia-outback-geodata.md"
+    },
+    {
+      "source": "central_america_geodata_central_america_geodata_ca4",
+      "target": "central_america_geodata_readme_mesoamerica",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "reference-library/external-reference/world-geodata/central-america-geodata/central-america-geodata.md"
+    },
+    {
+      "source": "central_america_geodata_mexico_geodata_inegi",
+      "target": "central_america_geodata_readme_mesoamerica",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "reference-library/external-reference/world-geodata/central-america-geodata/mexico-geodata.md"
+    },
+    {
+      "source": "central_america_geodata_panama_darien_gap_darien_gap",
+      "target": "central_america_geodata_readme_mesoamerica",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "reference-library/external-reference/world-geodata/central-america-geodata/panama-darien-gap.md"
+    },
+    {
+      "source": "central_asia_geodata_kazakhstan_geodata_egov",
+      "target": "central_asia_geodata_readme_central_asia",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "reference-library/external-reference/world-geodata/central-asia-geodata/kazakhstan-geodata.md"
+    },
+    {
+      "source": "central_asia_geodata_kyrgyzstan_geodata_tunduk",
+      "target": "central_asia_geodata_readme_central_asia",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "reference-library/external-reference/world-geodata/central-asia-geodata/kyrgyzstan-geodata.md"
+    },
+    {
+      "source": "central_asia_geodata_tajikistan_pamir_highway_pamir_highway",
+      "target": "central_asia_geodata_readme_central_asia",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "reference-library/external-reference/world-geodata/central-asia-geodata/tajikistan-pamir-highway.md"
+    },
+    {
+      "source": "europe_geodata_efas_flood_data_efas",
+      "target": "europe_geodata_readme_copernicus",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "reference-library/external-reference/world-geodata/europe-geodata/efas-flood-data.md"
+    },
+    {
+      "source": "europe_geodata_iceland_roads_vegagerdin",
+      "target": "europe_geodata_readme_datex_ii",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "reference-library/external-reference/world-geodata/europe-geodata/iceland-roads.md"
+    },
+    {
+      "source": "global_geodata_air_quality_data_epa_airnow",
+      "target": "global_geodata_readme_global_geodata",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "reference-library/external-reference/world-geodata/global-geodata/air-quality-data.md"
+    }
+  ],
+  "hyperedges": [],
+  "input_tokens": 12000,
+  "output_tokens": 1000
+}

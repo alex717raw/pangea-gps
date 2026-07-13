@@ -1,0 +1,1063 @@
+{
+  "communities": {
+    "0": [
+      "coordinates_coordinateinputparsertest",
+      "coordinates_coordinateinputparsertest_coordinateinputparsertest",
+      "coordinates_coordinateinputparsertest_coordinateinputparsertest_assertcoordinate",
+      "coordinates_coordinateinputparsertest_coordinateinputparsertest_bothaxesoutofrange",
+      "coordinates_coordinateinputparsertest_coordinateinputparsertest_boundaryvaluesparse",
+      "coordinates_coordinateinputparsertest_coordinateinputparsertest_compactformswithoutseparators",
+      "coordinates_coordinateinputparsertest_coordinateinputparsertest_coordinateinsideexplanatorytext",
+      "coordinates_coordinateinputparsertest_coordinateinputparsertest_decimalcommaacceptedwhenaxesseparationisunambiguous",
+      "coordinates_coordinateinputparsertest_coordinateinputparsertest_declaredlongitudelatitudeorderisappliedexplicitly",
+      "coordinates_coordinateinputparsertest_coordinateinputparsertest_degreesdecimalminutes",
+      "coordinates_coordinateinputparsertest_coordinateinputparsertest_degreesminutesseconds",
+      "coordinates_coordinateinputparsertest_coordinateinputparsertest_degreesonlywithhemispheres",
+      "coordinates_coordinateinputparsertest_coordinateinputparsertest_duplicatementionsofsamecoordinatecollapse",
+      "coordinates_coordinateinputparsertest_coordinateinputparsertest_emptyandblankinput",
+      "coordinates_coordinateinputparsertest_coordinateinputparsertest_explicitplusconflictswithsouthandwest",
+      "coordinates_coordinateinputparsertest_coordinateinputparsertest_exponentnotationisnotacoordinate",
+      "coordinates_coordinateinputparsertest_coordinateinputparsertest_failed",
+      "coordinates_coordinateinputparsertest_coordinateinputparsertest_fractionaldegreeswithminutesaremalformed",
+      "coordinates_coordinateinputparsertest_coordinateinputparsertest_geouribasic",
+      "coordinates_coordinateinputparsertest_coordinateinputparsertest_geouridigitcountsfollowrfc5870",
+      "coordinates_coordinateinputparsertest_coordinateinputparsertest_geourinonfinitenumbersarerejected",
+      "coordinates_coordinateinputparsertest_coordinateinputparsertest_geouriparametergrammarisenforced",
+      "coordinates_coordinateinputparsertest_coordinateinputparsertest_geouriparameterorderisenforced",
+      "coordinates_coordinateinputparsertest_coordinateinputparsertest_geourirangeerrors",
+      "coordinates_coordinateinputparsertest_coordinateinputparsertest_geourischemeandparametersarecaseinsensitive",
+      "coordinates_coordinateinputparsertest_coordinateinputparsertest_geouristrictnumbergrammar",
+      "coordinates_coordinateinputparsertest_coordinateinputparsertest_geouritrailingsentencepunctuationistolerated",
+      "coordinates_coordinateinputparsertest_coordinateinputparsertest_geouriunknowncrsisnotinterpreted",
+      "coordinates_coordinateinputparsertest_coordinateinputparsertest_geouriwithaltitudeanduncertainty",
+      "coordinates_coordinateinputparsertest_coordinateinputparsertest_geouriwithtrailingtextisfoundviatextscan",
+      "coordinates_coordinateinputparsertest_coordinateinputparsertest_hemisphereaxisconflict",
+      "coordinates_coordinateinputparsertest_coordinateinputparsertest_hemispherelettersdefineaxesinanyorder",
+      "coordinates_coordinateinputparsertest_coordinateinputparsertest_hemispherelettersprefixandsuffix",
+      "coordinates_coordinateinputparsertest_coordinateinputparsertest_highprecisioninputsurvives",
+      "coordinates_coordinateinputparsertest_coordinateinputparsertest_integercommapairusescanonicalassumption",
+      "coordinates_coordinateinputparsertest_coordinateinputparsertest_invalidpairinsidetextisnotreportedasrangeerror",
+      "coordinates_coordinateinputparsertest_coordinateinputparsertest_junkinputyieldsnocoordinate",
+      "coordinates_coordinateinputparsertest_coordinateinputparsertest_latitudeoutofrangewithexplicithemisphere",
+      "coordinates_coordinateinputparsertest_coordinateinputparsertest_longitude181isnotwrappedtominus179",
+      "coordinates_coordinateinputparsertest_coordinateinputparsertest_minutesandsecondsoutofrange",
+      "coordinates_coordinateinputparsertest_coordinateinputparsertest_mixedformatsreportthericherformat",
+      "coordinates_coordinateinputparsertest_coordinateinputparsertest_multiplecoordinatesintextrequirechoice",
+      "coordinates_coordinateinputparsertest_coordinateinputparsertest_needschoice",
+      "coordinates_coordinateinputparsertest_coordinateinputparsertest_negativezeroinputnormalizes",
+      "coordinates_coordinateinputparsertest_coordinateinputparsertest_newlineseparatedpairparses",
+      "coordinates_coordinateinputparsertest_coordinateinputparsertest_ninetydegreeswithnonzerominutesisoutofrange",
+      "coordinates_coordinateinputparsertest_coordinateinputparsertest_numericrangewithspaceddashisnotacoordinatepair",
+      "coordinates_coordinateinputparsertest_coordinateinputparsertest_onemarkedcomponentfixestheother",
+      "coordinates_coordinateinputparsertest_coordinateinputparsertest_parsed",
+      "coordinates_coordinateinputparsertest_coordinateinputparsertest_signandhemisphereconflict",
+      "coordinates_coordinateinputparsertest_coordinateinputparsertest_signeddecimaldegreespair",
+      "coordinates_coordinateinputparsertest_coordinateinputparsertest_spacedlettertighttonextnumberisitsprefix",
+      "coordinates_coordinateinputparsertest_coordinateinputparsertest_swapcandidateinsidetextisofferednotapplied",
+      "coordinates_coordinateinputparsertest_coordinateinputparsertest_swappedaxesareneverappliedsilently",
+      "coordinates_coordinateinputparsertest_coordinateinputparsertest_swappedaxescandidateunderdeclaredlongitudelatitude",
+      "coordinates_coordinateinputparsertest_coordinateinputparsertest_tightcommachainisrefused",
+      "coordinates_coordinateinputparsertest_coordinateinputparsertest_typographicequivalentsarenormalized",
+      "coordinates_coordinateinputparsertest_coordinateinputparsertest_unmarkedminutesafterdegreesign"
+    ],
+    "1": [
+      "comparable",
+      "double",
+      "foundation_coordinate_coordinate_hashcode",
+      "foundation_units",
+      "foundation_units_accuracyradius",
+      "foundation_units_accuracyradius_compareto",
+      "foundation_units_accuracyradius_hashcode",
+      "foundation_units_accuracyradius_tostring",
+      "foundation_units_altitude",
+      "foundation_units_altitude_compareto",
+      "foundation_units_altitude_hashcode",
+      "foundation_units_altitude_tostring",
+      "foundation_units_bearing",
+      "foundation_units_bearing_hashcode",
+      "foundation_units_bearing_tostring",
+      "foundation_units_distance",
+      "foundation_units_distance_compareto",
+      "foundation_units_distance_hashcode",
+      "foundation_units_distance_plus",
+      "foundation_units_distance_tostring",
+      "foundation_units_normalizezero",
+      "foundation_units_of",
+      "foundation_units_ofkilometers",
+      "foundation_units_ofkilometersperhour",
+      "foundation_units_speed",
+      "foundation_units_speed_compareto",
+      "foundation_units_speed_hashcode",
+      "foundation_units_speed_tostring",
+      "foundation_unitstest",
+      "foundation_unitstest_unitstest",
+      "foundation_unitstest_unitstest_accuracyradiusvalidates",
+      "foundation_unitstest_unitstest_altitudeallowsnegativebutrequiresfinite",
+      "foundation_unitstest_unitstest_bearingfactorynormalizesanyfiniteangle",
+      "foundation_unitstest_unitstest_bearingrequiresnormalizedrange",
+      "foundation_unitstest_unitstest_distancevalidatesandconverts",
+      "foundation_unitstest_unitstest_equalsandhashcodearevaluebased",
+      "foundation_unitstest_unitstest_negativezeroisnormalizedeverywhere",
+      "foundation_unitstest_unitstest_speedvalidatesandconverts",
+      "int"
+    ],
+    "2": [
+      "coordinates_coordinateinputparser",
+      "coordinates_coordinateinputparser_coordinateinputparser",
+      "coordinates_coordinateinputparser_coordinateinputparser_parse",
+      "coordinates_coordinateinputparser_coordinateinputparser_scanfreetext",
+      "coordinates_coordinateparsemodel",
+      "coordinates_coordinateparsemodel_coordinateambiguityreason",
+      "coordinates_coordinateparsemodel_coordinateparseerror",
+      "coordinates_coordinateparsemodel_coordinateparseresult",
+      "coordinates_coordinateparsemodel_emptyinput",
+      "coordinates_coordinateparsemodel_failed",
+      "coordinates_coordinateparsemodel_hemisphereaxisconflict",
+      "coordinates_coordinateparsemodel_latitudeoutofrange",
+      "coordinates_coordinateparsemodel_longitudeoutofrange",
+      "coordinates_coordinateparsemodel_malformedgeouri",
+      "coordinates_coordinateparsemodel_malformedinput",
+      "coordinates_coordinateparsemodel_minutesoutofrange",
+      "coordinates_coordinateparsemodel_needsuserchoice",
+      "coordinates_coordinateparsemodel_nocoordinatefound",
+      "coordinates_coordinateparsemodel_parsed",
+      "coordinates_coordinateparsemodel_parsedcoordinate",
+      "coordinates_coordinateparsemodel_parsedcoordinate_hashcode",
+      "coordinates_coordinateparsemodel_parsedcoordinate_tostring",
+      "coordinates_coordinateparsemodel_secondsoutofrange",
+      "coordinates_coordinateparsemodel_signandhemisphereconflict",
+      "coordinates_coordinateparsemodel_unsupportedcoordinatesystem",
+      "coordinates_coordinatetextnormalizer",
+      "coordinates_coordinatetextnormalizer_coordinatetextnormalizer",
+      "coordinates_coordinatetextnormalizer_coordinatetextnormalizer_normalize",
+      "coordinates_geouriparser",
+      "coordinates_geouriparser_geouriparser",
+      "coordinates_geouriparser_geouriparser_fail",
+      "coordinates_geouriparser_geouriparser_islabeltext",
+      "coordinates_geouriparser_geouriparser_isvalidparametervalue",
+      "coordinates_geouriparser_geouriparser_parse",
+      "coordinates_geouriparser_geouriparser_parsestrictnumber",
+      "coordinates_geouriparser_geouriparser_parsetoken",
+      "coordinates_geouriparser_geouriparser_startswithscheme",
+      "foundation_coordinate_coordinate_tostring",
+      "string"
+    ],
+    "3": [
+      "char",
+      "coordinates_coordinatecomponentscanner",
+      "coordinates_coordinatecomponentscanner_axis",
+      "coordinates_coordinatecomponentscanner_axisoutcome",
+      "coordinates_coordinatecomponentscanner_axisvalue",
+      "coordinates_coordinatecomponentscanner_cleanparseoutcome",
+      "coordinates_coordinatecomponentscanner_coordinatecomponentscanner",
+      "coordinates_coordinatecomponentscanner_coordinatecomponentscanner_assemble",
+      "coordinates_coordinatecomponentscanner_coordinatecomponentscanner_axisof",
+      "coordinates_coordinatecomponentscanner_coordinatecomponentscanner_buildbydeclaredorder",
+      "coordinates_coordinatecomponentscanner_coordinatecomponentscanner_buildexplicit",
+      "coordinates_coordinatecomponentscanner_coordinatecomponentscanner_consumeseparators",
+      "coordinates_coordinatecomponentscanner_coordinatecomponentscanner_detailrank",
+      "coordinates_coordinatecomponentscanner_coordinatecomponentscanner_ishemisphereat",
+      "coordinates_coordinatecomponentscanner_coordinatecomponentscanner_ishemisphereletter",
+      "coordinates_coordinatecomponentscanner_coordinatecomponentscanner_numbertodouble",
+      "coordinates_coordinatecomponentscanner_coordinatecomponentscanner_parsecleanpair",
+      "coordinates_coordinatecomponentscanner_coordinatecomponentscanner_readcomponent",
+      "coordinates_coordinatecomponentscanner_coordinatecomponentscanner_readnumber",
+      "coordinates_coordinatecomponentscanner_coordinatecomponentscanner_scanpair",
+      "coordinates_coordinatecomponentscanner_coordinatecomponentscanner_skipspaces",
+      "coordinates_coordinatecomponentscanner_coordinatecomponentscanner_toaxisvalue",
+      "coordinates_coordinatecomponentscanner_cursor",
+      "coordinates_coordinatecomponentscanner_cursor_peek",
+      "coordinates_coordinatecomponentscanner_cursor_peekat",
+      "coordinates_coordinatecomponentscanner_decimalseparatormode",
+      "coordinates_coordinatecomponentscanner_error",
+      "coordinates_coordinatecomponentscanner_rawaxiscomponent",
+      "coordinates_coordinatecomponentscanner_scannednumber",
+      "coordinates_coordinatecomponentscanner_semantic",
+      "coordinates_coordinatecomponentscanner_structural",
+      "coordinates_coordinatecomponentscanner_success",
+      "coordinates_coordinatecomponentscanner_swapcandidate",
+      "coordinates_coordinatecomponentscanner_value",
+      "coordinates_coordinateparsemodel_axisorder",
+      "coordinates_coordinateparsemodel_coordinatesourceformat",
+      "coordinates_geouriparser_geouriparser_ishexdigit",
+      "list"
+    ],
+    "4": [
+      "coordinates_canonicalcoordinateformattertest",
+      "coordinates_canonicalcoordinateformattertest_canonicalcoordinateformattertest",
+      "coordinates_canonicalcoordinateformattertest_canonicalcoordinateformattertest_boundaries90and180",
+      "coordinates_canonicalcoordinateformattertest_canonicalcoordinateformattertest_canonicalalphabetonly",
+      "coordinates_canonicalcoordinateformattertest_canonicalcoordinateformattertest_carryatupperboundstaysinrange",
+      "coordinates_canonicalcoordinateformattertest_canonicalcoordinateformattertest_dd",
+      "coordinates_canonicalcoordinateformattertest_canonicalcoordinateformattertest_ddm",
+      "coordinates_canonicalcoordinateformattertest_canonicalcoordinateformattertest_digitcountsarefixed",
+      "coordinates_canonicalcoordinateformattertest_canonicalcoordinateformattertest_dms",
+      "coordinates_canonicalcoordinateformattertest_canonicalcoordinateformattertest_eachformatroundsindependentlyfromrawvalue",
+      "coordinates_canonicalcoordinateformattertest_canonicalcoordinateformattertest_formatterroundtripswithparser",
+      "coordinates_canonicalcoordinateformattertest_canonicalcoordinateformattertest_hemispherelettersfollowsign",
+      "coordinates_canonicalcoordinateformattertest_canonicalcoordinateformattertest_latitudealwaysbeforelongitude",
+      "coordinates_canonicalcoordinateformattertest_canonicalcoordinateformattertest_magnituderoundingtozerousespositivehemisphere",
+      "coordinates_canonicalcoordinateformattertest_canonicalcoordinateformattertest_minutescarryintodegrees",
+      "coordinates_canonicalcoordinateformattertest_canonicalcoordinateformattertest_negativezeroinputisnotdisplayedassouthorwest",
+      "coordinates_canonicalcoordinateformattertest_canonicalcoordinateformattertest_outofmodelvaluesarerejected",
+      "coordinates_canonicalcoordinateformattertest_canonicalcoordinateformattertest_secondscarryintominutesanddegrees",
+      "coordinates_canonicalcoordinateformattertest_canonicalcoordinateformattertest_specificationexamples",
+      "coordinates_canonicalcoordinateformattertest_canonicalcoordinateformattertest_zeroisnorthandeast",
+      "coordinates_coordinateinputparsertest_coordinateinputparsertest_geourinegativezeroequalszero",
+      "coordinates_coordinateinputparsertest_coordinateinputparsertest_southzeroiszero",
+      "foundation_coordinate_coordinate",
+      "foundation_coordinatetest",
+      "foundation_coordinatetest_coordinatetest",
+      "foundation_coordinatetest_coordinatetest_acceptsfullvalidrange",
+      "foundation_coordinatetest_coordinatetest_boundaryvaluesareinclusive",
+      "foundation_coordinatetest_coordinatetest_createornullmirrorsvalidation",
+      "foundation_coordinatetest_coordinatetest_equalityandhashcodefollowvalues",
+      "foundation_coordinatetest_coordinatetest_longitude180andminus180aredistinctstoredvalues",
+      "foundation_coordinatetest_coordinatetest_normalizesnegativezero",
+      "foundation_coordinatetest_coordinatetest_rejectsinfinity",
+      "foundation_coordinatetest_coordinatetest_rejectsnan",
+      "foundation_coordinatetest_coordinatetest_rejectsoutofrange",
+      "foundation_coordinatetest_coordinatetest_validationhelpersmatchmodel"
+    ],
+    "5": [
+      "0-agent-operating-layer_index",
+      "0-agent-operating-layer_research-governance_index",
+      "0-agent-operating-layer_research-governance_research-policy",
+      "1-product-doctrine_foundations",
+      "1-product-doctrine_index",
+      "2-product-scope-and-execution_capability-map",
+      "2-product-scope-and-execution_index",
+      "2-product-scope-and-execution_offline-search-and-coordinate-input-v2",
+      "2-product-scope-and-execution_technical-hypotheses",
+      "3-ux-and-behavior_index",
+      "4-design-to-code-contract_index",
+      "5-app-skeleton-and-architecture_architecture-contract",
+      "5-app-skeleton-and-architecture_index",
+      "6-agent-execution_audit-evidence-2026-07-13",
+      "6-agent-execution_execution-2026-07-13-architecture-audit-and-core-foundation",
+      "6-agent-execution_index",
+      "Kotlin Multiplatform",
+      "_AGENTS",
+      "_index",
+      "_log",
+      "gpsbox_coordinates",
+      "gpsbox_foundation"
+    ],
+    "6": [
+      "any",
+      "boolean",
+      "coordinates_canonicalcoordinateformatter_formatlatitude",
+      "coordinates_coordinateparsemodel_parsedcoordinate_equals",
+      "foundation_coordinate",
+      "foundation_coordinate_coordinate_equals",
+      "foundation_coordinate_createornull",
+      "foundation_coordinate_isvalidlatitude",
+      "foundation_coordinate_isvalidlongitude",
+      "foundation_units_accuracyradius_equals",
+      "foundation_units_altitude_equals",
+      "foundation_units_bearing_equals",
+      "foundation_units_distance_equals",
+      "foundation_units_speed_equals"
+    ],
+    "7": [
+      "coordinates_canonicalcoordinateformatter",
+      "coordinates_canonicalcoordinateformatter_canonicalcoordinateformat",
+      "coordinates_canonicalcoordinateformatter_canonicalcoordinateformatter",
+      "coordinates_canonicalcoordinateformatter_canonicalcoordinateformatter_format",
+      "coordinates_canonicalcoordinateformatter_canonicalcoordinateformatter_formataxis",
+      "coordinates_canonicalcoordinateformatter_canonicalcoordinateformatter_formatlatitude",
+      "coordinates_canonicalcoordinateformatter_canonicalcoordinateformatter_formatlongitude",
+      "coordinates_canonicalcoordinateformatter_canonicalcoordinateformatter_pad",
+      "coordinates_canonicalcoordinateformatter_canonicalcoordinateformatter_roundhalfup",
+      "long"
+    ],
+    "8": [
+      "africa_geodata_central_africa_geodata",
+      "africa_geodata_east_africa_geodata",
+      "africa_geodata_esri_geoportal",
+      "africa_geodata_hdx",
+      "africa_geodata_north_africa_geodata",
+      "africa_geodata_readme",
+      "africa_geodata_southern_africa_geodata",
+      "africa_geodata_west_africa_geodata"
+    ],
+    "9": [
+      "ai-geo_adventure-scoring_doc",
+      "ai-geo_adventure-scoring_score",
+      "ai-geo_sun-moon-navigation_doc",
+      "ai-geo_sun-moon-navigation_suncalc",
+      "predictive-routing_predictive-routing-architecture_daylight_stops",
+      "predictive-routing_predictive-routing-architecture_doc",
+      "predictive-routing_predictive-routing-architecture_weather_eta"
+    ],
+    "10": [
+      "global_geodata_elevation_dem_data_copernicus",
+      "global_geodata_elevation_dem_data_document",
+      "global_geodata_elevation_dem_data_mapzen",
+      "global_geodata_elevation_dem_data_usgs_epqs",
+      "north_america_geodata_usa_mvum_roads_document",
+      "north_america_geodata_usa_mvum_roads_mvum"
+    ],
+    "11": [
+      "vehicle_telemetry_ble_tpms_sensors",
+      "vehicle_telemetry_imu_pitch_roll",
+      "vehicle_telemetry_obd2_elm327_integration",
+      "vehicle_telemetry_readme",
+      "vehicle_telemetry_sensor_fusion"
+    ],
+    "12": [
+      "border_logistics_crowdsourced_borders_ugc_borders",
+      "camping_sites_ioverlander_park4night_limitations_limitations",
+      "camping_sites_ugc_campsite_architecture_1_tap_ai",
+      "camping_sites_ugc_campsite_architecture_architecture"
+    ],
+    "13": [
+      "cartography_mapbox_doc",
+      "cartography_mapbox_maps_sdk",
+      "cartography_maplibre_doc",
+      "cartography_maplibre_native"
+    ],
+    "14": [
+      "central_america_geodata_central_america_geodata_ca4",
+      "central_america_geodata_mexico_geodata_inegi",
+      "central_america_geodata_panama_darien_gap_darien_gap",
+      "central_america_geodata_readme_mesoamerica"
+    ],
+    "15": [
+      "central_asia_geodata_kazakhstan_geodata_egov",
+      "central_asia_geodata_kyrgyzstan_geodata_tunduk",
+      "central_asia_geodata_readme_central_asia",
+      "central_asia_geodata_tajikistan_pamir_highway_pamir_highway"
+    ],
+    "16": [
+      "coordinates_coordinatecomponentscanner_parsecleanpair",
+      "coordinates_coordinateinputparser_parse",
+      "coordinates_coordinatetextnormalizer_normalize",
+      "coordinates_geouriparser_parsetoken"
+    ],
+    "17": [
+      "north_america_geodata_usa_land_ownership_document",
+      "north_america_geodata_usa_land_ownership_pad_us",
+      "north_america_geodata_usa_land_ownership_regrid",
+      "north_america_geodata_usa_land_ownership_reportall"
+    ],
+    "18": [
+      "south-america-geodata_argentina_geodata",
+      "south-america-geodata_bolivia_peru_altiplano",
+      "south-america-geodata_chile_patagonia_geodata",
+      "south-america-geodata_readme"
+    ],
+    "19": [
+      "generate_json",
+      "generate_json_add_edge",
+      "generate_json_add_node"
+    ],
+    "20": [
+      "global_geodata_openstreetmap_document",
+      "global_geodata_openstreetmap_odbl",
+      "global_geodata_openstreetmap_osm"
+    ],
+    "21": [
+      "north-america-geodata_usa_wildfire",
+      "north-america-geodata_usa_wildfire_irwin",
+      "north-america-geodata_usa_wildfire_nifc_open_data"
+    ],
+    "22": [
+      "reference-library_index",
+      "stack-documentation_gpsbox_core_modules",
+      "stack-documentation_index"
+    ],
+    "23": [
+      "se-asia-geodata_indonesia_geodata",
+      "se-asia-geodata_malaysia_geodata",
+      "se-asia-geodata_readme"
+    ],
+    "24": [
+      "agents_agent_entry_map",
+      "artifact_roles_agent_entry_map_role"
+    ],
+    "25": [
+      "ai-geo_offline-ai-routing_doc",
+      "ai-geo_offline-ai-routing_edge_llm"
+    ],
+    "26": [
+      "ai-geo_routing-engines_doc",
+      "ai-geo_routing-engines_graphhopper"
+    ],
+    "27": [
+      "ai-satellite-routing_map-with-ai-rapid_doc",
+      "ai-satellite-routing_map-with-ai-rapid_meta"
+    ],
+    "28": [
+      "australia_geodata_australia_outback_geodata_digital_atlas",
+      "australia_geodata_readme_asdi"
+    ],
+    "29": [
+      "australia_geodata_australia_outback_geodata_national_freight",
+      "australia_geodata_readme_australia_geodata"
+    ],
+    "30": [
+      "border_logistics_carnet_de_passages_cpd",
+      "border_logistics_readme_index"
+    ],
+    "31": [
+      "cartography_protomaps-offline-formats_doc",
+      "cartography_protomaps-offline-formats_pmtiles"
+    ],
+    "32": [
+      "europe_geodata_efas_flood_data_efas",
+      "europe_geodata_readme_copernicus"
+    ],
+    "33": [
+      "europe_geodata_iceland_roads_vegagerdin",
+      "europe_geodata_readme_datex_ii"
+    ],
+    "34": [
+      "gates_okf_conformance_check",
+      "profile_okf_profile"
+    ],
+    "35": [
+      "global_geodata_air_quality_data_epa_airnow",
+      "global_geodata_readme_global_geodata"
+    ],
+    "36": [
+      "market_overlanding-market-report_doc",
+      "market_overlanding-market-report_tam"
+    ],
+    "37": [
+      "offgrid-comms_meshtastic-lora_doc",
+      "offgrid-comms_meshtastic-lora_meshtastic"
+    ],
+    "38": [
+      "product-strategy_technology-map_doc",
+      "product-strategy_technology-map_p0"
+    ],
+    "39": [
+      "routing_strategy_overlanding_routing_nuances",
+      "routing_strategy_vet_fences"
+    ],
+    "40": [
+      "se-asia-geodata_indonesia_geodata_one_map_policy",
+      "se-asia-geodata_readme_one_map_policy"
+    ],
+    "41": [
+      "se-asia-geodata_malaysia_geodata_mygdi",
+      "se-asia-geodata_readme_mygdi"
+    ],
+    "42": [
+      "specific-poi_propane-lpg-refills_autogas",
+      "specific-poi_propane-lpg-refills_doc"
+    ],
+    "43": [
+      "specific-poi_rv-dump-stations_doc",
+      "specific-poi_rv-dump-stations_osm"
+    ],
+    "44": [
+      "stack-documentation_gpsbox_core_modules_coordinates",
+      "stack-documentation_gpsbox_core_modules_foundation"
+    ],
+    "45": [
+      "technical_stacks_rainviewer_rainviewer",
+      "technical_stacks_rainviewer_weather_radar_api"
+    ],
+    "46": [
+      "weather_open_meteo",
+      "weather_readme"
+    ],
+    "47": [
+      "agents_stop_conditions"
+    ],
+    "48": [
+      "ai-satellite-routing_neural-networks-offroad_doc"
+    ],
+    "49": [
+      "ai-satellite-routing_readme_doc"
+    ],
+    "50": [
+      "ai-satellite-routing_sar-desert-navigation_doc"
+    ],
+    "51": [
+      "ai-satellite-routing_surface-classification-hdx_doc"
+    ],
+    "52": [
+      "australia_geodata_australia_outback_geodata_hema_maps"
+    ],
+    "53": [
+      "border_logistics_border_wait_times_wait_times"
+    ],
+    "54": [
+      "border_logistics_visa_requirements_api_visa_apis"
+    ],
+    "55": [
+      "camping_sites_osm_camping_tags_osm_camping"
+    ],
+    "56": [
+      "camping_sites_readme_index"
+    ],
+    "57": [
+      "camping_sites_us_public_lands_usfs_blm"
+    ],
+    "58": [
+      "cartography_maptiler-stadia-commercial_doc"
+    ],
+    "59": [
+      "cartography_readme_doc"
+    ],
+    "60": [
+      "central_america_geodata_mexico_geodata_cuotas"
+    ],
+    "61": [
+      "central_america_geodata_panama_darien_gap_ro_ro"
+    ],
+    "62": [
+      "central_asia_geodata_kazakhstan_geodata_qazavtojol"
+    ],
+    "63": [
+      "central_asia_geodata_mongolia_steppe_geodata_alagac"
+    ],
+    "64": [
+      "central_asia_geodata_tajikistan_pamir_highway_gbao"
+    ],
+    "65": [
+      "coordinates_build_gradle"
+    ],
+    "66": [
+      "europe_geodata_alpine_huts_refuges_info"
+    ],
+    "67": [
+      "europe_geodata_balkans_geodata_balkans"
+    ],
+    "68": [
+      "europe_geodata_bulgaria_geodata_lima"
+    ],
+    "69": [
+      "europe_geodata_caucasus_geodata_georgia_nsdi"
+    ],
+    "70": [
+      "europe_geodata_caucasus_geodata_jvari_pass"
+    ],
+    "71": [
+      "europe_geodata_eu_avalanche_services_eaws"
+    ],
+    "72": [
+      "europe_geodata_nordic_geodata_kartverket"
+    ],
+    "73": [
+      "europe_geodata_readme_inspire"
+    ],
+    "74": [
+      "europe_geodata_romania_geodata_ancpi"
+    ],
+    "75": [
+      "europe_geodata_turkey_geodata_afad"
+    ],
+    "76": [
+      "external-reference_index_doc"
+    ],
+    "77": [
+      "foundation_build_gradle"
+    ],
+    "78": [
+      "global_geodata_cellular_coverage_opencellid"
+    ],
+    "79": [
+      "global_geodata_global_weather_radar_document"
+    ],
+    "80": [
+      "global_geodata_light_pollution_data_document"
+    ],
+    "81": [
+      "global_geodata_offline_map_data_document"
+    ],
+    "82": [
+      "global_geodata_open_meteo_document"
+    ],
+    "83": [
+      "global_geodata_other_weather_apis_document"
+    ],
+    "84": [
+      "global_geodata_satellite_imagery_document"
+    ],
+    "85": [
+      "global_geodata_tides_coastal_data_document"
+    ],
+    "86": [
+      "gpsbox_build_checkdependencyboundaries"
+    ],
+    "87": [
+      "gpsbox_build_checkforbiddenimports"
+    ],
+    "88": [
+      "gpsbox_build_gradle"
+    ],
+    "89": [
+      "gpsbox_settings_gradle"
+    ],
+    "90": [
+      "index_repository_map"
+    ],
+    "91": [
+      "log_owner_decision_register"
+    ],
+    "92": [
+      "market_index_doc"
+    ],
+    "93": [
+      "middle_east_geodata_oman_geodata_document"
+    ],
+    "94": [
+      "middle_east_geodata_readme_document"
+    ],
+    "95": [
+      "middle_east_geodata_uae_geodata_document"
+    ],
+    "96": [
+      "new_zealand_geodata_new_zealand_geodata_document"
+    ],
+    "97": [
+      "new_zealand_geodata_readme_document"
+    ],
+    "98": [
+      "north_america_geodata_canada_geodata_document"
+    ],
+    "99": [
+      "north_america_geodata_readme_document"
+    ],
+    "100": [
+      "north_america_geodata_usa_avalanche_forecast_document"
+    ],
+    "101": [
+      "north_america_geodata_usa_blm_recreation_document"
+    ],
+    "102": [
+      "north_america_geodata_usa_geodata_document"
+    ],
+    "103": [
+      "north_america_geodata_usa_road_closures_document"
+    ],
+    "104": [
+      "north_america_geodata_usa_snowpack_data_document"
+    ],
+    "105": [
+      "north_america_geodata_usa_stream_gauge_document"
+    ],
+    "106": [
+      "north_america_geodata_usa_weather_radar_document"
+    ],
+    "107": [
+      "offgrid-comms_readme_doc"
+    ],
+    "108": [
+      "predictive-routing_readme_doc"
+    ],
+    "109": [
+      "product-strategy_index_doc"
+    ],
+    "110": [
+      "product_market_документация_конкурентов_overview"
+    ],
+    "111": [
+      "reference-library_stack-documentation_index"
+    ],
+    "112": [
+      "routing_navigation_here_traffic_api"
+    ],
+    "113": [
+      "routing_navigation_readme"
+    ],
+    "114": [
+      "routing_navigation_tomtom_traffic_api"
+    ],
+    "115": [
+      "routing_strategy_readme"
+    ],
+    "116": [
+      "satellite_comms_android15_ios18_satellite"
+    ],
+    "117": [
+      "satellite_comms_garmin_inreach_ipc"
+    ],
+    "118": [
+      "satellite_comms_readme"
+    ],
+    "119": [
+      "satellite_comms_starlink_local_grpc"
+    ],
+    "120": [
+      "se-asia-geodata_indonesia_geodata_geoportal_2_0"
+    ],
+    "121": [
+      "se-asia-geodata_malaysia_geodata_hutanwatch"
+    ],
+    "122": [
+      "source_evaluation_api_source_evaluation"
+    ],
+    "123": [
+      "south-america-geodata_argentina_geodata_dnv"
+    ],
+    "124": [
+      "south-america-geodata_bolivia_peru_altiplano_abc"
+    ],
+    "125": [
+      "south-america-geodata_chile_patagonia_geodata_minvu"
+    ],
+    "126": [
+      "south-america-geodata_chile_patagonia_geodata_mop"
+    ],
+    "127": [
+      "specific_poi_mechanics_4x4_ugc_mechanics"
+    ],
+    "128": [
+      "specific_poi_potable_water_osm_potable_water"
+    ],
+    "129": [
+      "specific_poi_readme_index"
+    ],
+    "130": [
+      "stack-documentation_gpsbox_core_modules_coordinateinputparser"
+    ],
+    "131": [
+      "technical_stacks_competitor_tech_analysis_matrix"
+    ],
+    "132": [
+      "technical_stacks_gaiagps_tech_gaiagps"
+    ],
+    "133": [
+      "technical_stacks_goat_maps_deep_research_report_goat_maps"
+    ],
+    "134": [
+      "technical_stacks_goat_maps_stack_matrix_matrix"
+    ],
+    "135": [
+      "technical_stacks_gps_tracks_engineering_review_gps_tracks"
+    ],
+    "136": [
+      "technical_stacks_guru_maps_stack_matrix_matrix"
+    ],
+    "137": [
+      "technical_stacks_index_overview"
+    ],
+    "138": [
+      "technical_stacks_onxoffroad_tech_onxoffroad"
+    ],
+    "139": [
+      "technical_stacks_osmand_tech_osmand"
+    ],
+    "140": [
+      "technical_stacks_topo_maps_plus_engineering_review_gpmapview"
+    ],
+    "141": [
+      "technical_stacks_topo_maps_plus_engineering_review_gptiles"
+    ],
+    "142": [
+      "technical_stacks_topo_maps_plus_engineering_review_topo_maps_plus"
+    ],
+    "143": [
+      "vehicle_routing_dimensions_canopy_clearance"
+    ],
+    "144": [
+      "vehicle_routing_dimensions_graphhopper_custom_models"
+    ],
+    "145": [
+      "vehicle_routing_dimensions_osm_dimension_tags"
+    ],
+    "146": [
+      "vehicle_routing_dimensions_readme"
+    ]
+  },
+  "cohesion": {
+    "0": 0.08832425892316999,
+    "1": 0.11336032388663968,
+    "2": 0.0931174089068826,
+    "3": 0.155049786628734,
+    "4": 0.13277310924369748,
+    "5": 0.11688311688311688,
+    "6": 0.24175824175824176,
+    "7": 0.4666666666666667,
+    "8": 0.25,
+    "9": 0.2857142857142857,
+    "10": 0.3333333333333333,
+    "11": 0.4,
+    "12": 0.5,
+    "13": 0.5,
+    "14": 0.5,
+    "15": 0.5,
+    "16": 0.5,
+    "17": 0.5,
+    "18": 0.5,
+    "19": 0.6666666666666666,
+    "20": 0.6666666666666666,
+    "21": 0.6666666666666666,
+    "22": 0.6666666666666666,
+    "23": 0.6666666666666666,
+    "24": 1.0,
+    "25": 1.0,
+    "26": 1.0,
+    "27": 1.0,
+    "28": 1.0,
+    "29": 1.0,
+    "30": 1.0,
+    "31": 1.0,
+    "32": 1.0,
+    "33": 1.0,
+    "34": 1.0,
+    "35": 1.0,
+    "36": 1.0,
+    "37": 1.0,
+    "38": 1.0,
+    "39": 1.0,
+    "40": 1.0,
+    "41": 1.0,
+    "42": 1.0,
+    "43": 1.0,
+    "44": 1.0,
+    "45": 1.0,
+    "46": 1.0,
+    "47": 1.0,
+    "48": 1.0,
+    "49": 1.0,
+    "50": 1.0,
+    "51": 1.0,
+    "52": 1.0,
+    "53": 1.0,
+    "54": 1.0,
+    "55": 1.0,
+    "56": 1.0,
+    "57": 1.0,
+    "58": 1.0,
+    "59": 1.0,
+    "60": 1.0,
+    "61": 1.0,
+    "62": 1.0,
+    "63": 1.0,
+    "64": 1.0,
+    "65": 1.0,
+    "66": 1.0,
+    "67": 1.0,
+    "68": 1.0,
+    "69": 1.0,
+    "70": 1.0,
+    "71": 1.0,
+    "72": 1.0,
+    "73": 1.0,
+    "74": 1.0,
+    "75": 1.0,
+    "76": 1.0,
+    "77": 1.0,
+    "78": 1.0,
+    "79": 1.0,
+    "80": 1.0,
+    "81": 1.0,
+    "82": 1.0,
+    "83": 1.0,
+    "84": 1.0,
+    "85": 1.0,
+    "86": 1.0,
+    "87": 1.0,
+    "88": 1.0,
+    "89": 1.0,
+    "90": 1.0,
+    "91": 1.0,
+    "92": 1.0,
+    "93": 1.0,
+    "94": 1.0,
+    "95": 1.0,
+    "96": 1.0,
+    "97": 1.0,
+    "98": 1.0,
+    "99": 1.0,
+    "100": 1.0,
+    "101": 1.0,
+    "102": 1.0,
+    "103": 1.0,
+    "104": 1.0,
+    "105": 1.0,
+    "106": 1.0,
+    "107": 1.0,
+    "108": 1.0,
+    "109": 1.0,
+    "110": 1.0,
+    "111": 1.0,
+    "112": 1.0,
+    "113": 1.0,
+    "114": 1.0,
+    "115": 1.0,
+    "116": 1.0,
+    "117": 1.0,
+    "118": 1.0,
+    "119": 1.0,
+    "120": 1.0,
+    "121": 1.0,
+    "122": 1.0,
+    "123": 1.0,
+    "124": 1.0,
+    "125": 1.0,
+    "126": 1.0,
+    "127": 1.0,
+    "128": 1.0,
+    "129": 1.0,
+    "130": 1.0,
+    "131": 1.0,
+    "132": 1.0,
+    "133": 1.0,
+    "134": 1.0,
+    "135": 1.0,
+    "136": 1.0,
+    "137": 1.0,
+    "138": 1.0,
+    "139": 1.0,
+    "140": 1.0,
+    "141": 1.0,
+    "142": 1.0,
+    "143": 1.0,
+    "144": 1.0,
+    "145": 1.0,
+    "146": 1.0
+  },
+  "gods": [
+    {
+      "id": "coordinates_coordinateinputparsertest_coordinateinputparsertest",
+      "label": "CoordinateInputParserTest",
+      "degree": 59
+    },
+    {
+      "id": "foundation_coordinate_coordinate",
+      "label": "Coordinate",
+      "degree": 38
+    },
+    {
+      "id": "coordinates_canonicalcoordinateformattertest_canonicalcoordinateformattertest",
+      "label": "CanonicalCoordinateFormatterTest",
+      "degree": 19
+    },
+    {
+      "id": "coordinates_coordinatecomponentscanner_coordinatecomponentscanner",
+      "label": "CoordinateComponentScanner",
+      "degree": 16
+    },
+    {
+      "id": "foundation_units_distance",
+      "label": "Distance",
+      "degree": 14
+    },
+    {
+      "id": "coordinates_coordinateparsemodel_coordinateparseerror",
+      "label": "CoordinateParseError",
+      "degree": 13
+    },
+    {
+      "id": "foundation_units_altitude",
+      "label": "Altitude",
+      "degree": 13
+    },
+    {
+      "id": "foundation_units_speed",
+      "label": "Speed",
+      "degree": 13
+    },
+    {
+      "id": "foundation_units_accuracyradius",
+      "label": "AccuracyRadius",
+      "degree": 13
+    },
+    {
+      "id": "foundation_coordinatetest_coordinatetest",
+      "label": "CoordinateTest",
+      "degree": 11
+    }
+  ],
+  "surprises": [
+    {
+      "source": "Agent Entry Map Role",
+      "target": "Agent Entry Map",
+      "source_files": [
+        "0-agent-operating-layer/artifact-roles/agent-entry-map.md",
+        "AGENTS.md"
+      ],
+      "confidence": "INFERRED",
+      "relation": "conceptually_related_to",
+      "why": "inferred connection - not explicitly stated in source; connects across different repos/directories"
+    },
+    {
+      "source": "OKF Conformance Check",
+      "target": "OKF Profile",
+      "source_files": [
+        "0-agent-operating-layer/gates/okf-conformance-check.md",
+        "profile.md"
+      ],
+      "confidence": "INFERRED",
+      "relation": "conceptually_related_to",
+      "why": "inferred connection - not explicitly stated in source; connects across different repos/directories"
+    },
+    {
+      "source": "One Map Policy (Kebijakan Satu Peta)",
+      "target": "One Map Policy",
+      "source_files": [
+        "reference-library/external-reference/world-geodata/se-asia-geodata/indonesia-geodata.md",
+        "reference-library/external-reference/world-geodata/se-asia-geodata/README.md"
+      ],
+      "confidence": "INFERRED",
+      "relation": "semantically_similar_to",
+      "why": "inferred connection - not explicitly stated in source; semantically similar concepts with no structural link"
+    },
+    {
+      "source": "MyGDI (Malaysia Geospatial Data Infrastructure)",
+      "target": "MyGDI",
+      "source_files": [
+        "reference-library/external-reference/world-geodata/se-asia-geodata/malaysia-geodata.md",
+        "reference-library/external-reference/world-geodata/se-asia-geodata/README.md"
+      ],
+      "confidence": "INFERRED",
+      "relation": "semantically_similar_to",
+      "why": "inferred connection - not explicitly stated in source; semantically similar concepts with no structural link"
+    },
+    {
+      "source": "MapLibre Native",
+      "target": "Mapbox Maps SDK",
+      "source_files": [
+        "reference-library/external-reference/cartography/maplibre.md",
+        "reference-library/external-reference/cartography/mapbox.md"
+      ],
+      "confidence": "INFERRED",
+      "relation": "semantically_similar_to",
+      "why": "inferred connection - not explicitly stated in source; semantically similar concepts with no structural link"
+    }
+  ],
+  "questions": [
+    {
+      "type": "bridge_node",
+      "question": "Why does `Coordinate` connect `Community 4` to `Community 0`, `Community 1`, `Community 2`, `Community 3`, `Community 6`, `Community 7`?",
+      "why": "High betweenness centrality (0.070) - this node is a cross-community bridge."
+    },
+    {
+      "type": "bridge_node",
+      "question": "Why does `CoordinateInputParserTest` connect `Community 0` to `Community 4`?",
+      "why": "High betweenness centrality (0.030) - this node is a cross-community bridge."
+    },
+    {
+      "type": "bridge_node",
+      "question": "Why does `ParsedCoordinate` connect `Community 2` to `Community 0`, `Community 3`, `Community 6`?",
+      "why": "High betweenness centrality (0.017) - this node is a cross-community bridge."
+    },
+    {
+      "type": "verify_inferred",
+      "question": "Are the 15 inferred relationships involving `Coordinate` (e.g. with `.buildByDeclaredOrder()` and `.buildExplicit()`) actually correct?",
+      "why": "`Coordinate` has 15 INFERRED edges - model-reasoned connections that need verification."
+    },
+    {
+      "type": "isolated_nodes",
+      "question": "What connects `CoordinateAmbiguityReason`, `USA Wildfire Geodata`, `IRWIN (Integrated Reporting of Wildfire Information)` to the rest of the system?",
+      "why": "173 weakly-connected nodes found - possible documentation gaps or missing edges."
+    },
+    {
+      "type": "low_cohesion",
+      "question": "Should `Community 0` be split into smaller, more focused modules?",
+      "why": "Cohesion score 0.08832425892316999 - nodes in this community are weakly interconnected."
+    },
+    {
+      "type": "low_cohesion",
+      "question": "Should `Community 1` be split into smaller, more focused modules?",
+      "why": "Cohesion score 0.11336032388663968 - nodes in this community are weakly interconnected."
+    }
+  ]
+}

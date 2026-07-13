@@ -1,0 +1,15 @@
+# Граница живого графа Pangea GPS. Синхронизирована с .aiexclude.
+7-hardening-release/archive/**
+research/**
+external/**
+0-agent-operating-layer/skills/**
+5-app-skeleton-and-architecture/architecture-contract copy.md
+**/*.png
+**/*.jpg
+**/*.jpeg
+**/*.svg
+**/*.gif
+**/*.webp
+**/*.ico
+**/*.bmp
+**/*.heic

@@ -1,0 +1,3149 @@
+{
+  "nodes": [
+    {
+      "id": "north-america-geodata_usa_wildfire",
+      "label": "USA Wildfire Geodata",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/world-geodata/north-america-geodata/usa-wildfire.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-07-07T23:25:00Z",
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "north-america-geodata_usa_wildfire_nifc_open_data",
+      "label": "NIFC Open Data",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/world-geodata/north-america-geodata/usa-wildfire.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-07-07T23:25:00Z",
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "north-america-geodata_usa_wildfire_irwin",
+      "label": "IRWIN (Integrated Reporting of Wildfire Information)",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/world-geodata/north-america-geodata/usa-wildfire.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-07-07T23:25:00Z",
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "se-asia-geodata_readme",
+      "label": "SE Asia Geodata",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/world-geodata/se-asia-geodata/README.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-07-08T00:00:00Z",
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "se-asia-geodata_readme_one_map_policy",
+      "label": "One Map Policy",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/world-geodata/se-asia-geodata/README.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-07-08T00:00:00Z",
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "se-asia-geodata_readme_mygdi",
+      "label": "MyGDI",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/world-geodata/se-asia-geodata/README.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-07-08T00:00:00Z",
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "se-asia-geodata_indonesia_geodata",
+      "label": "Indonesia Geodata",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/world-geodata/se-asia-geodata/indonesia-geodata.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-07-08T00:00:00Z",
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "se-asia-geodata_indonesia_geodata_one_map_policy",
+      "label": "One Map Policy (Kebijakan Satu Peta)",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/world-geodata/se-asia-geodata/indonesia-geodata.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-07-08T00:00:00Z",
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "se-asia-geodata_indonesia_geodata_geoportal_2_0",
+      "label": "Geoportal 2.0",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/world-geodata/se-asia-geodata/indonesia-geodata.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-07-08T00:00:00Z",
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "se-asia-geodata_malaysia_geodata",
+      "label": "Malaysia Geodata",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/world-geodata/se-asia-geodata/malaysia-geodata.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-07-08T00:00:00Z",
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "se-asia-geodata_malaysia_geodata_mygdi",
+      "label": "MyGDI (Malaysia Geospatial Data Infrastructure)",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/world-geodata/se-asia-geodata/malaysia-geodata.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-07-08T00:00:00Z",
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "se-asia-geodata_malaysia_geodata_hutanwatch",
+      "label": "Hutanwatch",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/world-geodata/se-asia-geodata/malaysia-geodata.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-07-08T00:00:00Z",
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "south-america-geodata_readme",
+      "label": "South America Geodata",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/world-geodata/south-america-geodata/README.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-07-08T00:00:00Z",
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "south-america-geodata_argentina_geodata",
+      "label": "Argentina Geodata",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/world-geodata/south-america-geodata/argentina-geodata.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-07-08T00:00:00Z",
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "south-america-geodata_argentina_geodata_dnv",
+      "label": "DNV (Dirección Nacional de Vialidad)",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/world-geodata/south-america-geodata/argentina-geodata.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-07-08T00:00:00Z",
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "south-america-geodata_bolivia_peru_altiplano",
+      "label": "Bolivia Peru Altiplano",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/world-geodata/south-america-geodata/bolivia-peru-altiplano.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-07-08T00:00:00Z",
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "south-america-geodata_bolivia_peru_altiplano_abc",
+      "label": "Administradora Boliviana de Carreteras (ABC)",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/world-geodata/south-america-geodata/bolivia-peru-altiplano.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-07-08T00:00:00Z",
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "south-america-geodata_chile_patagonia_geodata",
+      "label": "Chile Patagonia Geodata",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/world-geodata/south-america-geodata/chile-patagonia-geodata.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-07-08T00:00:00Z",
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "south-america-geodata_chile_patagonia_geodata_minvu",
+      "label": "Geoportal Minvu",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/world-geodata/south-america-geodata/chile-patagonia-geodata.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-07-08T00:00:00Z",
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "south-america-geodata_chile_patagonia_geodata_mop",
+      "label": "Ministerio de Obras Públicas (MOP)",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/world-geodata/south-america-geodata/chile-patagonia-geodata.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-07-08T00:00:00Z",
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "reference-library_index",
+      "label": "Reference Library Index",
+      "file_type": "document",
+      "source_file": "reference-library/index.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "stack-documentation_index",
+      "label": "Stack Documentation Index",
+      "file_type": "document",
+      "source_file": "reference-library/stack-documentation/index.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "stack-documentation_gpsbox_core_modules",
+      "label": "GPSBOX Core Modules",
+      "file_type": "document",
+      "source_file": "reference-library/stack-documentation/gpsbox-core-modules.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-07-13T00:00:00Z",
+      "author": "project_team",
+      "contributor": "project_team"
+    },
+    {
+      "id": "stack-documentation_gpsbox_core_modules_foundation",
+      "label": "foundation Module",
+      "file_type": "concept",
+      "source_file": "reference-library/stack-documentation/gpsbox-core-modules.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-07-13T00:00:00Z",
+      "author": "project_team",
+      "contributor": "project_team"
+    },
+    {
+      "id": "stack-documentation_gpsbox_core_modules_coordinates",
+      "label": "coordinates Module",
+      "file_type": "concept",
+      "source_file": "reference-library/stack-documentation/gpsbox-core-modules.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-07-13T00:00:00Z",
+      "author": "project_team",
+      "contributor": "project_team"
+    },
+    {
+      "id": "stack-documentation_gpsbox_core_modules_coordinateinputparser",
+      "label": "CoordinateInputParser",
+      "file_type": "concept",
+      "source_file": "reference-library/stack-documentation/gpsbox-core-modules.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-07-13T00:00:00Z",
+      "author": "project_team",
+      "contributor": "project_team"
+    },
+    {
+      "id": "specific-poi_propane-lpg-refills_doc",
+      "label": "propane-lpg-refills.md",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/specific-poi/propane-lpg-refills.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-07-07T00:00:00Z",
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "specific-poi_rv-dump-stations_doc",
+      "label": "rv-dump-stations.md",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/specific-poi/rv-dump-stations.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-07-07T00:00:00Z",
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "external-reference_index_doc",
+      "label": "index.md",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/index.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-07-07T00:00:00Z",
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "market_index_doc",
+      "label": "index.md",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/market/index.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-07-07T00:00:00Z",
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "market_overlanding-market-report_doc",
+      "label": "overlanding-market-report.md",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/market/overlanding-market-report.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-07-07T00:00:00Z",
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "product-strategy_index_doc",
+      "label": "index.md",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/product-strategy/index.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-07-07T00:00:00Z",
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "product-strategy_technology-map_doc",
+      "label": "technology-map.md",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/product-strategy/technology-map.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-07-07T00:00:00Z",
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "ai-geo_adventure-scoring_doc",
+      "label": "adventure-scoring.md",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/ai-geo/adventure-scoring.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-07-07T00:00:00Z",
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "ai-geo_offline-ai-routing_doc",
+      "label": "offline-ai-routing.md",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/ai-geo/offline-ai-routing.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-07-07T00:00:00Z",
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "ai-geo_routing-engines_doc",
+      "label": "routing-engines.md",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/ai-geo/routing-engines.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-07-07T00:00:00Z",
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "ai-geo_sun-moon-navigation_doc",
+      "label": "sun-moon-navigation.md",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/ai-geo/sun-moon-navigation.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-07-07T00:00:00Z",
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "ai-satellite-routing_readme_doc",
+      "label": "README.md",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/ai-satellite-routing/README.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-07-07T00:00:00Z",
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "ai-satellite-routing_map-with-ai-rapid_doc",
+      "label": "map-with-ai-rapid.md",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/ai-satellite-routing/map-with-ai-rapid.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-07-07T00:00:00Z",
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "ai-satellite-routing_neural-networks-offroad_doc",
+      "label": "neural-networks-offroad.md",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/ai-satellite-routing/neural-networks-offroad.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-07-07T00:00:00Z",
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "ai-satellite-routing_sar-desert-navigation_doc",
+      "label": "sar-desert-navigation.md",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/ai-satellite-routing/sar-desert-navigation.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-07-07T00:00:00Z",
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "ai-satellite-routing_surface-classification-hdx_doc",
+      "label": "surface-classification-hdx.md",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/ai-satellite-routing/surface-classification-hdx.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-07-07T00:00:00Z",
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "cartography_readme_doc",
+      "label": "README.md",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/cartography/README.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-07-07T00:00:00Z",
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "cartography_mapbox_doc",
+      "label": "mapbox.md",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/cartography/mapbox.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-07-07T00:00:00Z",
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "cartography_maplibre_doc",
+      "label": "maplibre.md",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/cartography/maplibre.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-07-07T00:00:00Z",
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "cartography_maptiler-stadia-commercial_doc",
+      "label": "maptiler-stadia-commercial.md",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/cartography/maptiler-stadia-commercial.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-07-07T00:00:00Z",
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "cartography_protomaps-offline-formats_doc",
+      "label": "protomaps-offline-formats.md",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/cartography/protomaps-offline-formats.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-07-07T00:00:00Z",
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "offgrid-comms_readme_doc",
+      "label": "README.md",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/offgrid-comms/README.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-07-07T00:00:00Z",
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "offgrid-comms_meshtastic-lora_doc",
+      "label": "meshtastic-lora.md",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/offgrid-comms/meshtastic-lora.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-07-07T00:00:00Z",
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "predictive-routing_readme_doc",
+      "label": "README.md",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/predictive-routing/README.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-07-07T00:00:00Z",
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "predictive-routing_predictive-routing-architecture_doc",
+      "label": "predictive-routing-architecture.md",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/predictive-routing/predictive-routing-architecture.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-07-07T00:00:00Z",
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "specific-poi_propane-lpg-refills_autogas",
+      "label": "Autogas vs Propane",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/specific-poi/propane-lpg-refills.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-07-07T00:00:00Z",
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "specific-poi_rv-dump-stations_osm",
+      "label": "OSM Dump Stations",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/specific-poi/rv-dump-stations.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-07-07T00:00:00Z",
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "market_overlanding-market-report_tam",
+      "label": "TAM",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/market/overlanding-market-report.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-07-07T00:00:00Z",
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "product-strategy_technology-map_p0",
+      "label": "P0 Technologies",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/product-strategy/technology-map.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-07-07T00:00:00Z",
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "ai-geo_adventure-scoring_score",
+      "label": "Adventure Route Score",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/ai-geo/adventure-scoring.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-07-07T00:00:00Z",
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "ai-geo_offline-ai-routing_edge_llm",
+      "label": "On-Device LLM",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/ai-geo/offline-ai-routing.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-07-07T00:00:00Z",
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "ai-geo_routing-engines_graphhopper",
+      "label": "GraphHopper",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/ai-geo/routing-engines.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-07-07T00:00:00Z",
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "ai-geo_sun-moon-navigation_suncalc",
+      "label": "SunCalc",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/ai-geo/sun-moon-navigation.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-07-07T00:00:00Z",
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "ai-satellite-routing_map-with-ai-rapid_meta",
+      "label": "Map With AI (Meta)",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/ai-satellite-routing/map-with-ai-rapid.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-07-07T00:00:00Z",
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "cartography_mapbox_maps_sdk",
+      "label": "Mapbox Maps SDK",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/cartography/mapbox.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-07-07T00:00:00Z",
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "cartography_maplibre_native",
+      "label": "MapLibre Native",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/cartography/maplibre.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-07-07T00:00:00Z",
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "cartography_protomaps-offline-formats_pmtiles",
+      "label": "PMTiles",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/cartography/protomaps-offline-formats.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-07-07T00:00:00Z",
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "offgrid-comms_meshtastic-lora_meshtastic",
+      "label": "Meshtastic",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/offgrid-comms/meshtastic-lora.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-07-07T00:00:00Z",
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "predictive-routing_predictive-routing-architecture_weather_eta",
+      "label": "Weather by ETA",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/predictive-routing/predictive-routing-architecture.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-07-07T00:00:00Z",
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "predictive-routing_predictive-routing-architecture_daylight_stops",
+      "label": "Daylight Stops",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/predictive-routing/predictive-routing-architecture.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-07-07T00:00:00Z",
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "routing_navigation_readme",
+      "label": "Routing Navigation",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/technology-options/routing-navigation/README.md"
+    },
+    {
+      "id": "routing_navigation_here_traffic_api",
+      "label": "HERE Traffic API",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/technology-options/routing-navigation/here-traffic-api.md"
+    },
+    {
+      "id": "routing_navigation_tomtom_traffic_api",
+      "label": "TomTom Traffic API",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/technology-options/routing-navigation/tomtom-traffic-api.md"
+    },
+    {
+      "id": "routing_strategy_readme",
+      "label": "Routing Strategy",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/technology-options/routing-strategy/README.md"
+    },
+    {
+      "id": "routing_strategy_overlanding_routing_nuances",
+      "label": "Overlanding Routing Nuances",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/technology-options/routing-strategy/overlanding-routing-nuances.md"
+    },
+    {
+      "id": "satellite_comms_readme",
+      "label": "Satellite Comms",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/technology-options/satellite-comms/README.md"
+    },
+    {
+      "id": "satellite_comms_android15_ios18_satellite",
+      "label": "Android 15 iOS 18 Satellite",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/technology-options/satellite-comms/android15-ios18-satellite.md"
+    },
+    {
+      "id": "satellite_comms_garmin_inreach_ipc",
+      "label": "Garmin inReach IPC",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/technology-options/satellite-comms/garmin-inreach-ipc.md"
+    },
+    {
+      "id": "satellite_comms_starlink_local_grpc",
+      "label": "Starlink Local GRPC",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/technology-options/satellite-comms/starlink-local-grpc.md"
+    },
+    {
+      "id": "source_evaluation_api_source_evaluation",
+      "label": "API Source Evaluation",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/technology-options/source-evaluation/api-source-evaluation.md"
+    },
+    {
+      "id": "vehicle_routing_dimensions_readme",
+      "label": "Vehicle Routing Dimensions",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/technology-options/vehicle-routing-dimensions/README.md"
+    },
+    {
+      "id": "vehicle_routing_dimensions_canopy_clearance",
+      "label": "Canopy Clearance",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/technology-options/vehicle-routing-dimensions/canopy-clearance.md"
+    },
+    {
+      "id": "vehicle_routing_dimensions_graphhopper_custom_models",
+      "label": "GraphHopper Custom Models",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/technology-options/vehicle-routing-dimensions/graphhopper-custom-models.md"
+    },
+    {
+      "id": "vehicle_routing_dimensions_osm_dimension_tags",
+      "label": "OSM Dimension Tags",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/technology-options/vehicle-routing-dimensions/osm-dimension-tags.md"
+    },
+    {
+      "id": "vehicle_telemetry_readme",
+      "label": "Vehicle Telemetry",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/technology-options/vehicle-telemetry/README.md"
+    },
+    {
+      "id": "vehicle_telemetry_ble_tpms_sensors",
+      "label": "BLE TPMS Sensors",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/technology-options/vehicle-telemetry/ble-tpms-sensors.md"
+    },
+    {
+      "id": "vehicle_telemetry_imu_pitch_roll",
+      "label": "IMU Pitch & Roll",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/technology-options/vehicle-telemetry/imu-pitch-roll.md"
+    },
+    {
+      "id": "vehicle_telemetry_obd2_elm327_integration",
+      "label": "OBD2 ELM327 Integration",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/technology-options/vehicle-telemetry/obd2-elm327-integration.md"
+    },
+    {
+      "id": "weather_readme",
+      "label": "Weather Overview",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/technology-options/weather/README.md"
+    },
+    {
+      "id": "africa_geodata_readme",
+      "label": "Africa Geodata",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/world-geodata/africa-geodata/README.md"
+    },
+    {
+      "id": "africa_geodata_central_africa_geodata",
+      "label": "Central Africa Geodata",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/world-geodata/africa-geodata/central-africa-geodata.md"
+    },
+    {
+      "id": "africa_geodata_east_africa_geodata",
+      "label": "East Africa Geodata",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/world-geodata/africa-geodata/east-africa-geodata.md"
+    },
+    {
+      "id": "africa_geodata_north_africa_geodata",
+      "label": "North Africa Geodata",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/world-geodata/africa-geodata/north-africa-geodata.md"
+    },
+    {
+      "id": "africa_geodata_southern_africa_geodata",
+      "label": "Southern Africa Geodata",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/world-geodata/africa-geodata/southern-africa-geodata.md"
+    },
+    {
+      "id": "africa_geodata_west_africa_geodata",
+      "label": "West Africa Geodata",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/world-geodata/africa-geodata/west-africa-geodata.md"
+    },
+    {
+      "id": "weather_open_meteo",
+      "label": "Open-Meteo",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/technology-options/weather/README.md"
+    },
+    {
+      "id": "africa_geodata_esri_geoportal",
+      "label": "Africa GeoPortal",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/world-geodata/africa-geodata/README.md"
+    },
+    {
+      "id": "africa_geodata_hdx",
+      "label": "Humanitarian Data Exchange",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/world-geodata/africa-geodata/README.md"
+    },
+    {
+      "id": "routing_strategy_vet_fences",
+      "label": "Veterinary Fences",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/technology-options/routing-strategy/overlanding-routing-nuances.md"
+    },
+    {
+      "id": "vehicle_telemetry_sensor_fusion",
+      "label": "Sensor Fusion",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/technology-options/vehicle-telemetry/imu-pitch-roll.md"
+    },
+    {
+      "id": "0-agent-operating-layer_index",
+      "label": "0-agent-operating-layer_index",
+      "type": "document",
+      "description": "Index for Level 0: Agent Operating Layer. Contains roles, rules, and research governance for agents.",
+      "source_file": "/Users/admin/Desktop/Coding/Pangea GPS/0-agent-operating-layer/index.md"
+    },
+    {
+      "id": "0-agent-operating-layer_research-governance_index",
+      "label": "0-agent-operating-layer_research-governance_index",
+      "type": "document",
+      "description": "Index for research governance, detailing open, approved, and rejected research hypotheses.",
+      "source_file": "/Users/admin/Desktop/Coding/Pangea GPS/0-agent-operating-layer/research-governance/index.md"
+    },
+    {
+      "id": "0-agent-operating-layer_research-governance_research-policy",
+      "label": "0-agent-operating-layer_research-governance_research-policy",
+      "type": "document",
+      "description": "Agent research policy. Defines rules for executing and documenting research, prohibiting hallucination and enforcing isolation of findings.",
+      "source_file": "/Users/admin/Desktop/Coding/Pangea GPS/0-agent-operating-layer/research-governance/research-policy.md"
+    },
+    {
+      "id": "1-product-doctrine_foundations",
+      "label": "1-product-doctrine_foundations",
+      "type": "document",
+      "description": "Product foundations for Pangea GPS: offline-first, rugged navigation, respect for users, data is not a commodity.",
+      "source_file": "/Users/admin/Desktop/Coding/Pangea GPS/1-product-doctrine/foundations.md"
+    },
+    {
+      "id": "1-product-doctrine_index",
+      "label": "1-product-doctrine_index",
+      "type": "document",
+      "description": "Index for Level 1: Product Doctrine. Contains mission, values, and economics.",
+      "source_file": "/Users/admin/Desktop/Coding/Pangea GPS/1-product-doctrine/index.md"
+    },
+    {
+      "id": "2-product-scope-and-execution_capability-map",
+      "label": "2-product-scope-and-execution_capability-map",
+      "type": "document",
+      "description": "Capability Map for GPSBOX MVP v1. Details functional scope like tracks, offline search, routing, and synchronization.",
+      "source_file": "/Users/admin/Desktop/Coding/Pangea GPS/2-product-scope-and-execution/capability-map.md"
+    },
+    {
+      "id": "2-product-scope-and-execution_index",
+      "label": "2-product-scope-and-execution_index",
+      "type": "document",
+      "description": "Index for Level 2: Product Scope and Execution. Covers product capabilities and prototypes.",
+      "source_file": "/Users/admin/Desktop/Coding/Pangea GPS/2-product-scope-and-execution/index.md"
+    },
+    {
+      "id": "2-product-scope-and-execution_offline-search-and-coordinate-input-v2",
+      "label": "2-product-scope-and-execution_offline-search-and-coordinate-input-v2",
+      "type": "document",
+      "description": "Contract for offline search and coordinate input. Specifies supported coordinate formats (DD, DDM, DMS) and RFC 5870 parsing.",
+      "source_file": "/Users/admin/Desktop/Coding/Pangea GPS/2-product-scope-and-execution/offline-search-and-coordinate-input-v2.md"
+    },
+    {
+      "id": "2-product-scope-and-execution_technical-hypotheses",
+      "label": "2-product-scope-and-execution_technical-hypotheses",
+      "type": "document",
+      "description": "Technical hypotheses and platform integration strategies for GPSBOX. Explores Kotlin Multiplatform stack and Mapbox vs MapLibre analysis.",
+      "source_file": "/Users/admin/Desktop/Coding/Pangea GPS/2-product-scope-and-execution/technical-hypotheses.md"
+    },
+    {
+      "id": "3-ux-and-behavior_index",
+      "label": "3-ux-and-behavior_index",
+      "type": "document",
+      "description": "Index for Level 3: UX and Behavior. Records missing UX contract.",
+      "source_file": "/Users/admin/Desktop/Coding/Pangea GPS/3-ux-and-behavior/index.md"
+    },
+    {
+      "id": "4-design-to-code-contract_index",
+      "label": "4-design-to-code-contract_index",
+      "type": "document",
+      "description": "Index for Level 4: Design-to-Code Contract. Records missing design source.",
+      "source_file": "/Users/admin/Desktop/Coding/Pangea GPS/4-design-to-code-contract/index.md"
+    },
+    {
+      "id": "5-app-skeleton-and-architecture_architecture-contract",
+      "label": "5-app-skeleton-and-architecture_architecture-contract",
+      "type": "document",
+      "description": "Architecture Contract for GPSBOX. Describes Ports and Adapters architecture over Kotlin Multiplatform, with Mapbox integration and SQLite local storage.",
+      "source_file": "/Users/admin/Desktop/Coding/Pangea GPS/5-app-skeleton-and-architecture/architecture-contract.md"
+    },
+    {
+      "id": "5-app-skeleton-and-architecture_index",
+      "label": "5-app-skeleton-and-architecture_index",
+      "type": "document",
+      "description": "Index for Level 5: App Skeleton and Architecture.",
+      "source_file": "/Users/admin/Desktop/Coding/Pangea GPS/5-app-skeleton-and-architecture/index.md"
+    },
+    {
+      "id": "6-agent-execution_audit-evidence-2026-07-13",
+      "label": "6-agent-execution_audit-evidence-2026-07-13",
+      "type": "document",
+      "description": "Audit evidence for the architecture contract (2026-07-13), including traceability matrix and source technology verifications.",
+      "source_file": "/Users/admin/Desktop/Coding/Pangea GPS/6-agent-execution/audit-evidence-2026-07-13.md"
+    },
+    {
+      "id": "6-agent-execution_execution-2026-07-13-architecture-audit-and-core-foundation",
+      "label": "6-agent-execution_execution-2026-07-13-architecture-audit-and-core-foundation",
+      "type": "document",
+      "description": "Execution package (2026-07-13) for auditing architecture and creating the foundation/coordinates KMP modules.",
+      "source_file": "/Users/admin/Desktop/Coding/Pangea GPS/6-agent-execution/execution-2026-07-13-architecture-audit-and-core-foundation.md"
+    },
+    {
+      "id": "6-agent-execution_index",
+      "label": "6-agent-execution_index",
+      "type": "document",
+      "description": "Index for Level 6: Agent Execution. Lists active execution packages.",
+      "source_file": "/Users/admin/Desktop/Coding/Pangea GPS/6-agent-execution/index.md"
+    },
+    {
+      "id": "_AGENTS",
+      "label": "_AGENTS",
+      "type": "document",
+      "description": "Agent Entry Map. Operational guidelines, start conditions, rules, and verification checks for coding agents.",
+      "source_file": "/Users/admin/Desktop/Coding/Pangea GPS/AGENTS.md"
+    },
+    {
+      "id": "_index",
+      "label": "_index",
+      "type": "document",
+      "description": "Root Index of Pangea GPS repository. Maps the Framework levels and documentation structure.",
+      "source_file": "/Users/admin/Desktop/Coding/Pangea GPS/index.md"
+    },
+    {
+      "id": "_log",
+      "label": "_log",
+      "type": "document",
+      "description": "Repository Log. Chronological registry of owner decisions and change history.",
+      "source_file": "/Users/admin/Desktop/Coding/Pangea GPS/log.md"
+    },
+    {
+      "id": "reference-library_stack-documentation_index",
+      "label": "reference-library_stack-documentation_index",
+      "type": "document",
+      "description": "Index for stable stack documentation describing the actually developed product.",
+      "source_file": "/Users/admin/Desktop/Coding/Pangea GPS/reference-library/stack-documentation/index.md"
+    },
+    {
+      "id": "gpsbox_foundation",
+      "label": "gpsbox_foundation",
+      "type": "code",
+      "description": "KMP module implementing foundation types like WGS 84 coordinates and typed units.",
+      "source_file": "/Users/admin/Desktop/Coding/Pangea GPS/5-app-skeleton-and-architecture/architecture-contract.md"
+    },
+    {
+      "id": "gpsbox_coordinates",
+      "label": "gpsbox_coordinates",
+      "type": "code",
+      "description": "KMP module implementing canonical coordinate formats and deterministic geo URI parsing.",
+      "source_file": "/Users/admin/Desktop/Coding/Pangea GPS/5-app-skeleton-and-architecture/architecture-contract.md"
+    },
+    {
+      "id": "Kotlin Multiplatform",
+      "label": "Kotlin Multiplatform",
+      "type": "concept",
+      "description": "Cross-platform core technology chosen for Pangea GPS.",
+      "source_file": "/Users/admin/Desktop/Coding/Pangea GPS/5-app-skeleton-and-architecture/architecture-contract.md"
+    },
+    {
+      "id": "product_market_документация_конкурентов_overview",
+      "label": "Competitor Documentation",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/competitor-analysis/product-market/Документация конкурентов.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "technical_stacks_competitor_tech_analysis_matrix",
+      "label": "Competitor Tech Stack Matrix",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/competitor-analysis/technical-stacks/competitor-tech-analysis.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "technical_stacks_gaiagps_tech_gaiagps",
+      "label": "Gaia GPS Technical Stack",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/competitor-analysis/technical-stacks/gaiagps-tech.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "technical_stacks_goat_maps_deep_research_report_goat_maps",
+      "label": "Goat Maps Research Report",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/competitor-analysis/technical-stacks/goat-maps-deep-research-report.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "technical_stacks_goat_maps_stack_matrix_matrix",
+      "label": "Goat Maps Stack Matrix",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/competitor-analysis/technical-stacks/goat-maps-stack-matrix.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "technical_stacks_gps_tracks_engineering_review_gps_tracks",
+      "label": "GPS Tracks Engineering Review",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/competitor-analysis/technical-stacks/gps-tracks-engineering-review.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "technical_stacks_guru_maps_stack_matrix_matrix",
+      "label": "Guru Maps Stack Matrix",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/competitor-analysis/technical-stacks/guru-maps-stack-matrix.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "technical_stacks_index_overview",
+      "label": "Technical Stacks Index",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/competitor-analysis/technical-stacks/index.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "technical_stacks_onxoffroad_tech_onxoffroad",
+      "label": "onX Offroad Tech Stack",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/competitor-analysis/technical-stacks/onxoffroad-tech.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "technical_stacks_osmand_tech_osmand",
+      "label": "OsmAnd Tech Stack",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/competitor-analysis/technical-stacks/osmand-tech.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "technical_stacks_rainviewer_rainviewer",
+      "label": "RainViewer App Analysis",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/competitor-analysis/technical-stacks/rainviewer.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "technical_stacks_rainviewer_weather_radar_api",
+      "label": "Weather Radar API (Discontinued)",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/competitor-analysis/technical-stacks/rainviewer.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "technical_stacks_topo_maps_plus_engineering_review_topo_maps_plus",
+      "label": "Topo Maps+ Engineering Review",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/competitor-analysis/technical-stacks/topo-maps-plus-engineering-review.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "technical_stacks_topo_maps_plus_engineering_review_gpmapview",
+      "label": "GPMapView Renderer",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/competitor-analysis/technical-stacks/topo-maps-plus-engineering-review.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "technical_stacks_topo_maps_plus_engineering_review_gptiles",
+      "label": "GPTiles SQLite Format",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/competitor-analysis/technical-stacks/topo-maps-plus-engineering-review.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "border_logistics_readme_index",
+      "label": "Border Logistics & Bureaucracy",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/domain-data-catalog/border-logistics/README.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "border_logistics_border_wait_times_wait_times",
+      "label": "Border Wait Times",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/domain-data-catalog/border-logistics/border-wait-times.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "border_logistics_carnet_de_passages_cpd",
+      "label": "Carnet de Passages en Douane (CPD)",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/domain-data-catalog/border-logistics/carnet-de-passages.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "border_logistics_crowdsourced_borders_ugc_borders",
+      "label": "Crowdsourced Borders (UGC)",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/domain-data-catalog/border-logistics/crowdsourced-borders.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "border_logistics_visa_requirements_api_visa_apis",
+      "label": "Visa Requirements APIs",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/domain-data-catalog/border-logistics/visa-requirements-api.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "camping_sites_readme_index",
+      "label": "Camping Sites Index",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/domain-data-catalog/camping-sites/README.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "camping_sites_ioverlander_park4night_limitations_limitations",
+      "label": "iOverlander & Park4Night Limitations",
+      "file_type": "rationale",
+      "source_file": "reference-library/external-reference/domain-data-catalog/camping-sites/ioverlander-park4night-limitations.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "camping_sites_osm_camping_tags_osm_camping",
+      "label": "OSM Camping Tags",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/domain-data-catalog/camping-sites/osm-camping-tags.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "camping_sites_ugc_campsite_architecture_architecture",
+      "label": "UGC Campsite Architecture",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/domain-data-catalog/camping-sites/ugc-campsite-architecture.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "camping_sites_ugc_campsite_architecture_1_tap_ai",
+      "label": "1-Tap AI Creation",
+      "file_type": "rationale",
+      "source_file": "reference-library/external-reference/domain-data-catalog/camping-sites/ugc-campsite-architecture.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "camping_sites_us_public_lands_usfs_blm",
+      "label": "US Public Lands (BLM & USFS)",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/domain-data-catalog/camping-sites/us-public-lands.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "specific_poi_readme_index",
+      "label": "Specific POI Index",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/domain-data-catalog/specific-poi/README.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "specific_poi_mechanics_4x4_ugc_mechanics",
+      "label": "4x4 Mechanics UGC",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/domain-data-catalog/specific-poi/mechanics-4x4-ugc.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "specific_poi_potable_water_osm_potable_water",
+      "label": "Potable Water via OSM",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/domain-data-catalog/specific-poi/potable-water-osm.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "agents_agent_entry_map",
+      "label": "Agent Entry Map",
+      "file_type": "document",
+      "source_file": "AGENTS.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-07-11T00:00:00Z",
+      "author": "human_user",
+      "contributor": "project_team"
+    },
+    {
+      "id": "agents_stop_conditions",
+      "label": "Stop Conditions",
+      "file_type": "concept",
+      "source_file": "AGENTS.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-07-11T00:00:00Z",
+      "author": "human_user",
+      "contributor": "project_team"
+    },
+    {
+      "id": "index_repository_map",
+      "label": "Repository Map",
+      "file_type": "document",
+      "source_file": "index.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "log_owner_decision_register",
+      "label": "Owner Decision Register",
+      "file_type": "document",
+      "source_file": "log.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "profile_okf_profile",
+      "label": "OKF Profile",
+      "file_type": "document",
+      "source_file": "profile.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-07-11T00:00:00Z",
+      "author": "human_user",
+      "contributor": "project_team"
+    },
+    {
+      "id": "gpsbox_build_checkdependencyboundaries",
+      "label": "checkDependencyBoundaries",
+      "file_type": "code",
+      "source_file": "gpsbox/build.gradle.kts",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "gpsbox_build_checkforbiddenimports",
+      "label": "checkForbiddenImports",
+      "file_type": "code",
+      "source_file": "gpsbox/build.gradle.kts",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "coordinates_canonicalcoordinateformatter",
+      "label": "CanonicalCoordinateFormatter",
+      "file_type": "code",
+      "source_file": "gpsbox/coordinates/src/commonMain/kotlin/org/pangeagps/coordinates/CanonicalCoordinateFormatter.kt",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "rationale": "Deterministic formatter for canonical strings DD/DDM/DMS. Implements invariant rounding rules without OS locale dependency."
+    },
+    {
+      "id": "coordinates_canonicalcoordinateformatter_formatlatitude",
+      "label": "formatLatitude",
+      "file_type": "code",
+      "source_file": "gpsbox/coordinates/src/commonMain/kotlin/org/pangeagps/coordinates/CanonicalCoordinateFormatter.kt",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "coordinates_coordinateinputparser",
+      "label": "CoordinateInputParser",
+      "file_type": "code",
+      "source_file": "gpsbox/coordinates/src/commonMain/kotlin/org/pangeagps/coordinates/CoordinateInputParser.kt",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "rationale": "Deterministic coordinate parser. No silent choices or axis swapping. Reads DD, DDM, DMS, and geo: URIs."
+    },
+    {
+      "id": "coordinates_coordinateinputparser_parse",
+      "label": "parse",
+      "file_type": "code",
+      "source_file": "gpsbox/coordinates/src/commonMain/kotlin/org/pangeagps/coordinates/CoordinateInputParser.kt",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "coordinates_coordinatecomponentscanner_parsecleanpair",
+      "label": "parseCleanPair",
+      "file_type": "code",
+      "source_file": "gpsbox/coordinates/src/commonMain/kotlin/org/pangeagps/coordinates/CoordinateComponentScanner.kt",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "coordinates_coordinatetextnormalizer_normalize",
+      "label": "normalize",
+      "file_type": "code",
+      "source_file": "gpsbox/coordinates/src/commonMain/kotlin/org/pangeagps/coordinates/CoordinateTextNormalizer.kt",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "coordinates_geouriparser_parsetoken",
+      "label": "parseToken",
+      "file_type": "code",
+      "source_file": "gpsbox/coordinates/src/commonMain/kotlin/org/pangeagps/coordinates/GeoUriParser.kt",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "foundation_coordinate",
+      "label": "Coordinate",
+      "file_type": "code",
+      "source_file": "gpsbox/foundation/src/commonMain/kotlin/org/pangeagps/foundation/Coordinate.kt",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "rationale": "Canonical geographical coordinate in WGS 84. Latitude first."
+    },
+    {
+      "id": "foundation_coordinate_isvalidlatitude",
+      "label": "isValidLatitude",
+      "file_type": "code",
+      "source_file": "gpsbox/foundation/src/commonMain/kotlin/org/pangeagps/foundation/Coordinate.kt",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "foundation_units",
+      "label": "Units",
+      "file_type": "code",
+      "source_file": "gpsbox/foundation/src/commonMain/kotlin/org/pangeagps/foundation/Units.kt",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "rationale": "Canonical units: meters, meters per second, degrees. Implemented as classes instead of value-classes for Objective-C/Swift export."
+    },
+    {
+      "id": "artifact_roles_agent_entry_map_role",
+      "label": "Agent Entry Map Role",
+      "file_type": "document",
+      "source_file": "0-agent-operating-layer/artifact-roles/agent-entry-map.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-07-10T00:00:00Z",
+      "author": "human_user",
+      "contributor": "ai_mentor_skill"
+    },
+    {
+      "id": "gates_okf_conformance_check",
+      "label": "OKF Conformance Check",
+      "file_type": "document",
+      "source_file": "0-agent-operating-layer/gates/okf-conformance-check.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-07-10T00:00:00Z",
+      "author": "human_user",
+      "contributor": "ai_mentor_skill"
+    },
+    {
+      "id": "australia_geodata_readme_australia_geodata",
+      "label": "Australia Geodata",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/world-geodata/australia-geodata/README.md"
+    },
+    {
+      "id": "australia_geodata_readme_asdi",
+      "label": "ASDI",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/world-geodata/australia-geodata/README.md"
+    },
+    {
+      "id": "australia_geodata_australia_outback_geodata_digital_atlas",
+      "label": "Digital Atlas of Australia",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/world-geodata/australia-geodata/australia-outback-geodata.md"
+    },
+    {
+      "id": "australia_geodata_australia_outback_geodata_national_freight",
+      "label": "National Freight Data Hub",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/world-geodata/australia-geodata/australia-outback-geodata.md"
+    },
+    {
+      "id": "australia_geodata_australia_outback_geodata_hema_maps",
+      "label": "Hema Maps",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/world-geodata/australia-geodata/australia-outback-geodata.md"
+    },
+    {
+      "id": "central_america_geodata_readme_mesoamerica",
+      "label": "Mesoamerica Geodata",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/world-geodata/central-america-geodata/README.md"
+    },
+    {
+      "id": "central_america_geodata_central_america_geodata_ca4",
+      "label": "CA-4 Agreement",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/world-geodata/central-america-geodata/central-america-geodata.md"
+    },
+    {
+      "id": "central_america_geodata_mexico_geodata_inegi",
+      "label": "INEGI",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/world-geodata/central-america-geodata/mexico-geodata.md"
+    },
+    {
+      "id": "central_america_geodata_mexico_geodata_cuotas",
+      "label": "Cuota Roads",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/world-geodata/central-america-geodata/mexico-geodata.md"
+    },
+    {
+      "id": "central_america_geodata_panama_darien_gap_darien_gap",
+      "label": "Darien Gap",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/world-geodata/central-america-geodata/panama-darien-gap.md"
+    },
+    {
+      "id": "central_america_geodata_panama_darien_gap_ro_ro",
+      "label": "Ro-Ro Shipping",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/world-geodata/central-america-geodata/panama-darien-gap.md"
+    },
+    {
+      "id": "central_asia_geodata_readme_central_asia",
+      "label": "Central Asia Geodata",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/world-geodata/central-asia-geodata/README.md"
+    },
+    {
+      "id": "central_asia_geodata_kazakhstan_geodata_egov",
+      "label": "eGov Kazakhstan",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/world-geodata/central-asia-geodata/kazakhstan-geodata.md"
+    },
+    {
+      "id": "central_asia_geodata_kazakhstan_geodata_qazavtojol",
+      "label": "QazAvtoJol",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/world-geodata/central-asia-geodata/kazakhstan-geodata.md"
+    },
+    {
+      "id": "central_asia_geodata_kyrgyzstan_geodata_tunduk",
+      "label": "Tunduk System",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/world-geodata/central-asia-geodata/kyrgyzstan-geodata.md"
+    },
+    {
+      "id": "central_asia_geodata_mongolia_steppe_geodata_alagac",
+      "label": "ALAGaC Mongolia",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/world-geodata/central-asia-geodata/mongolia-steppe-geodata.md"
+    },
+    {
+      "id": "central_asia_geodata_tajikistan_pamir_highway_pamir_highway",
+      "label": "Pamir Highway (M41)",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/world-geodata/central-asia-geodata/tajikistan-pamir-highway.md"
+    },
+    {
+      "id": "central_asia_geodata_tajikistan_pamir_highway_gbao",
+      "label": "GBAO Permit",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/world-geodata/central-asia-geodata/tajikistan-pamir-highway.md"
+    },
+    {
+      "id": "europe_geodata_readme_inspire",
+      "label": "INSPIRE Directive",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/world-geodata/europe-geodata/README.md"
+    },
+    {
+      "id": "europe_geodata_readme_datex_ii",
+      "label": "DATEX II",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/world-geodata/europe-geodata/README.md"
+    },
+    {
+      "id": "europe_geodata_readme_copernicus",
+      "label": "Copernicus",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/world-geodata/europe-geodata/README.md"
+    },
+    {
+      "id": "europe_geodata_alpine_huts_refuges_info",
+      "label": "Refuges.info",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/world-geodata/europe-geodata/alpine-huts.md"
+    },
+    {
+      "id": "europe_geodata_balkans_geodata_balkans",
+      "label": "Balkans Geodata",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/world-geodata/europe-geodata/balkans-geodata.md"
+    },
+    {
+      "id": "europe_geodata_bulgaria_geodata_lima",
+      "label": "LIMA Bulgaria",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/world-geodata/europe-geodata/bulgaria-geodata.md"
+    },
+    {
+      "id": "europe_geodata_caucasus_geodata_georgia_nsdi",
+      "label": "Georgia NSDI",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/world-geodata/europe-geodata/caucasus-geodata.md"
+    },
+    {
+      "id": "europe_geodata_caucasus_geodata_jvari_pass",
+      "label": "Jvari Pass",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/world-geodata/europe-geodata/caucasus-geodata.md"
+    },
+    {
+      "id": "europe_geodata_efas_flood_data_efas",
+      "label": "EFAS",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/world-geodata/europe-geodata/efas-flood-data.md"
+    },
+    {
+      "id": "europe_geodata_eu_avalanche_services_eaws",
+      "label": "EAWS",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/world-geodata/europe-geodata/eu-avalanche-services.md"
+    },
+    {
+      "id": "europe_geodata_iceland_roads_vegagerdin",
+      "label": "Vegagerdin",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/world-geodata/europe-geodata/iceland-roads.md"
+    },
+    {
+      "id": "europe_geodata_nordic_geodata_kartverket",
+      "label": "Kartverket",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/world-geodata/europe-geodata/nordic-geodata.md"
+    },
+    {
+      "id": "europe_geodata_romania_geodata_ancpi",
+      "label": "ANCPI Romania",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/world-geodata/europe-geodata/romania-geodata.md"
+    },
+    {
+      "id": "europe_geodata_turkey_geodata_afad",
+      "label": "AFAD Seismic Data",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/world-geodata/europe-geodata/turkey-geodata.md"
+    },
+    {
+      "id": "global_geodata_readme_global_geodata",
+      "label": "Global Geodata",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/world-geodata/global-geodata/README.md"
+    },
+    {
+      "id": "global_geodata_air_quality_data_epa_airnow",
+      "label": "EPA AirNow",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/world-geodata/global-geodata/air-quality-data.md"
+    },
+    {
+      "id": "global_geodata_cellular_coverage_opencellid",
+      "label": "OpenCelliD",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/world-geodata/global-geodata/cellular-coverage.md"
+    },
+    {
+      "id": "global_geodata_elevation_dem_data_mapzen",
+      "label": "Mapzen Terrain Tiles",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/world-geodata/global-geodata/elevation-dem-data.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-07-07T23:20:00Z",
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "global_geodata_elevation_dem_data_copernicus",
+      "label": "Copernicus DEM (GLO-30 / GLO-90)",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/world-geodata/global-geodata/elevation-dem-data.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-07-07T23:20:00Z",
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "global_geodata_elevation_dem_data_usgs_epqs",
+      "label": "USGS Elevation Point Query Service (EPQS)",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/world-geodata/global-geodata/elevation-dem-data.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-07-07T23:20:00Z",
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "global_geodata_elevation_dem_data_document",
+      "label": "Данные рельефа и высот (DEM & Elevation Data)",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/world-geodata/global-geodata/elevation-dem-data.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-07-07T23:20:00Z",
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "global_geodata_openstreetmap_osm",
+      "label": "OpenStreetMap (OSM)",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/world-geodata/global-geodata/openstreetmap.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-07-07T23:10:00Z",
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "global_geodata_openstreetmap_odbl",
+      "label": "Open Database License (ODbL) 1.0",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/world-geodata/global-geodata/openstreetmap.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-07-07T23:10:00Z",
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "global_geodata_openstreetmap_document",
+      "label": "OpenStreetMap (OSM)",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/world-geodata/global-geodata/openstreetmap.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-07-07T23:10:00Z",
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "north_america_geodata_usa_land_ownership_regrid",
+      "label": "Regrid Parcel Data API",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/world-geodata/north-america-geodata/usa-land-ownership.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-07-07T23:20:00Z",
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "north_america_geodata_usa_land_ownership_reportall",
+      "label": "ReportAll National Parcel Map API",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/world-geodata/north-america-geodata/usa-land-ownership.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-07-07T23:20:00Z",
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "north_america_geodata_usa_land_ownership_pad_us",
+      "label": "PAD-US (Protected Areas Database of the United States)",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/world-geodata/north-america-geodata/usa-land-ownership.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-07-07T23:20:00Z",
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "north_america_geodata_usa_land_ownership_document",
+      "label": "Данные границ земель и кадастра (Land Ownership & Parcel Data)",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/world-geodata/north-america-geodata/usa-land-ownership.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-07-07T23:20:00Z",
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "north_america_geodata_usa_mvum_roads_mvum",
+      "label": "USFS MVUM (Motor Vehicle Use Map)",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/world-geodata/north-america-geodata/usa-mvum-roads.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-07-07T23:20:00Z",
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "north_america_geodata_usa_mvum_roads_document",
+      "label": "Лесные дороги и ограничения (USFS MVUM GIS Data)",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/world-geodata/north-america-geodata/usa-mvum-roads.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-07-07T23:20:00Z",
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "global_geodata_global_weather_radar_document",
+      "label": "Global Weather Radar Data",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/world-geodata/global-geodata/global-weather-radar.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "global_geodata_light_pollution_data_document",
+      "label": "Light Pollution Data",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/world-geodata/global-geodata/light-pollution-data.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "global_geodata_offline_map_data_document",
+      "label": "Offline Map Data Sources",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/world-geodata/global-geodata/offline-map-data.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "global_geodata_open_meteo_document",
+      "label": "Open-Meteo API",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/world-geodata/global-geodata/open-meteo.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "global_geodata_other_weather_apis_document",
+      "label": "Other Weather APIs",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/world-geodata/global-geodata/other-weather-apis.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "global_geodata_satellite_imagery_document",
+      "label": "Satellite Imagery Data",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/world-geodata/global-geodata/satellite-imagery.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "global_geodata_tides_coastal_data_document",
+      "label": "Tides & Coastal Data",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/world-geodata/global-geodata/tides-coastal-data.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "middle_east_geodata_readme_document",
+      "label": "Middle East Geodata Reference",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/world-geodata/middle-east-geodata/README.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "middle_east_geodata_oman_geodata_document",
+      "label": "Oman Geodata",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/world-geodata/middle-east-geodata/oman-geodata.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "middle_east_geodata_uae_geodata_document",
+      "label": "UAE Geodata",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/world-geodata/middle-east-geodata/uae-geodata.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "new_zealand_geodata_readme_document",
+      "label": "New Zealand Geodata Reference",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/world-geodata/new-zealand-geodata/README.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "new_zealand_geodata_new_zealand_geodata_document",
+      "label": "New Zealand Geodata",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/world-geodata/new-zealand-geodata/new-zealand-geodata.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "north_america_geodata_readme_document",
+      "label": "North America Geodata Reference",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/world-geodata/north-america-geodata/README.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "north_america_geodata_canada_geodata_document",
+      "label": "Canada Geodata",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/world-geodata/north-america-geodata/canada-geodata.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "north_america_geodata_usa_avalanche_forecast_document",
+      "label": "USA Avalanche Forecasts",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/world-geodata/north-america-geodata/usa-avalanche-forecast.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "north_america_geodata_usa_blm_recreation_document",
+      "label": "USA BLM Recreation Data",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/world-geodata/north-america-geodata/usa-blm-recreation.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "north_america_geodata_usa_geodata_document",
+      "label": "USA Core Geodata",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/world-geodata/north-america-geodata/usa-geodata.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "north_america_geodata_usa_road_closures_document",
+      "label": "USA Road Closures",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/world-geodata/north-america-geodata/usa-road-closures.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "north_america_geodata_usa_snowpack_data_document",
+      "label": "USA Snowpack Data",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/world-geodata/north-america-geodata/usa-snowpack-data.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "north_america_geodata_usa_stream_gauge_document",
+      "label": "USA Stream Gauge Data",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/world-geodata/north-america-geodata/usa-stream-gauge.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "north_america_geodata_usa_weather_radar_document",
+      "label": "USA Weather Radar Data",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/world-geodata/north-america-geodata/usa-weather-radar.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    }
+  ],
+  "edges": [
+    {
+      "source": "north-america-geodata_usa_wildfire",
+      "target": "north-america-geodata_usa_wildfire_nifc_open_data",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "reference-library/external-reference/world-geodata/north-america-geodata/usa-wildfire.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "north-america-geodata_usa_wildfire_nifc_open_data",
+      "target": "north-america-geodata_usa_wildfire_irwin",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "reference-library/external-reference/world-geodata/north-america-geodata/usa-wildfire.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "se-asia-geodata_readme",
+      "target": "se-asia-geodata_indonesia_geodata",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "reference-library/external-reference/world-geodata/se-asia-geodata/README.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "se-asia-geodata_readme",
+      "target": "se-asia-geodata_malaysia_geodata",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "reference-library/external-reference/world-geodata/se-asia-geodata/README.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "se-asia-geodata_indonesia_geodata_one_map_policy",
+      "target": "se-asia-geodata_readme_one_map_policy",
+      "relation": "semantically_similar_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "reference-library/external-reference/world-geodata/se-asia-geodata/indonesia-geodata.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "se-asia-geodata_malaysia_geodata_mygdi",
+      "target": "se-asia-geodata_readme_mygdi",
+      "relation": "semantically_similar_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "reference-library/external-reference/world-geodata/se-asia-geodata/malaysia-geodata.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "south-america-geodata_readme",
+      "target": "south-america-geodata_chile_patagonia_geodata",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "reference-library/external-reference/world-geodata/south-america-geodata/README.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "south-america-geodata_readme",
+      "target": "south-america-geodata_argentina_geodata",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "reference-library/external-reference/world-geodata/south-america-geodata/README.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "south-america-geodata_readme",
+      "target": "south-america-geodata_bolivia_peru_altiplano",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "reference-library/external-reference/world-geodata/south-america-geodata/README.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "reference-library_index",
+      "target": "stack-documentation_index",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "reference-library/index.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "stack-documentation_index",
+      "target": "stack-documentation_gpsbox_core_modules",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "reference-library/stack-documentation/index.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "stack-documentation_gpsbox_core_modules_coordinates",
+      "target": "stack-documentation_gpsbox_core_modules_foundation",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "reference-library/stack-documentation/gpsbox-core-modules.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "specific-poi_propane-lpg-refills_doc",
+      "target": "specific-poi_propane-lpg-refills_autogas",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "reference-library/external-reference/specific-poi/propane-lpg-refills.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "specific-poi_rv-dump-stations_doc",
+      "target": "specific-poi_rv-dump-stations_osm",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "reference-library/external-reference/specific-poi/rv-dump-stations.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "market_overlanding-market-report_doc",
+      "target": "market_overlanding-market-report_tam",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "reference-library/external-reference/market/overlanding-market-report.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "product-strategy_technology-map_doc",
+      "target": "product-strategy_technology-map_p0",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "reference-library/external-reference/product-strategy/technology-map.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "ai-geo_adventure-scoring_doc",
+      "target": "ai-geo_adventure-scoring_score",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "reference-library/external-reference/ai-geo/adventure-scoring.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "ai-geo_offline-ai-routing_doc",
+      "target": "ai-geo_offline-ai-routing_edge_llm",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "reference-library/external-reference/ai-geo/offline-ai-routing.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "ai-geo_routing-engines_doc",
+      "target": "ai-geo_routing-engines_graphhopper",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "reference-library/external-reference/ai-geo/routing-engines.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "ai-geo_sun-moon-navigation_doc",
+      "target": "ai-geo_sun-moon-navigation_suncalc",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "reference-library/external-reference/ai-geo/sun-moon-navigation.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "ai-satellite-routing_map-with-ai-rapid_doc",
+      "target": "ai-satellite-routing_map-with-ai-rapid_meta",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "reference-library/external-reference/ai-satellite-routing/map-with-ai-rapid.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "cartography_mapbox_doc",
+      "target": "cartography_mapbox_maps_sdk",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "reference-library/external-reference/cartography/mapbox.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "cartography_maplibre_doc",
+      "target": "cartography_maplibre_native",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "reference-library/external-reference/cartography/maplibre.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "cartography_protomaps-offline-formats_doc",
+      "target": "cartography_protomaps-offline-formats_pmtiles",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "reference-library/external-reference/cartography/protomaps-offline-formats.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "offgrid-comms_meshtastic-lora_doc",
+      "target": "offgrid-comms_meshtastic-lora_meshtastic",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "reference-library/external-reference/offgrid-comms/meshtastic-lora.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "predictive-routing_predictive-routing-architecture_doc",
+      "target": "predictive-routing_predictive-routing-architecture_weather_eta",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "reference-library/external-reference/predictive-routing/predictive-routing-architecture.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "predictive-routing_predictive-routing-architecture_doc",
+      "target": "predictive-routing_predictive-routing-architecture_daylight_stops",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "reference-library/external-reference/predictive-routing/predictive-routing-architecture.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "cartography_maplibre_native",
+      "target": "cartography_mapbox_maps_sdk",
+      "relation": "semantically_similar_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "reference-library/external-reference/cartography/maplibre.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "ai-geo_adventure-scoring_score",
+      "target": "ai-geo_sun-moon-navigation_suncalc",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "reference-library/external-reference/ai-geo/adventure-scoring.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "predictive-routing_predictive-routing-architecture_daylight_stops",
+      "target": "ai-geo_sun-moon-navigation_suncalc",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "reference-library/external-reference/predictive-routing/predictive-routing-architecture.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "vehicle_telemetry_ble_tpms_sensors",
+      "target": "vehicle_telemetry_readme",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "reference-library/external-reference/technology-options/vehicle-telemetry/ble-tpms-sensors.md"
+    },
+    {
+      "source": "vehicle_telemetry_imu_pitch_roll",
+      "target": "vehicle_telemetry_readme",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "reference-library/external-reference/technology-options/vehicle-telemetry/imu-pitch-roll.md"
+    },
+    {
+      "source": "vehicle_telemetry_obd2_elm327_integration",
+      "target": "vehicle_telemetry_readme",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "reference-library/external-reference/technology-options/vehicle-telemetry/obd2-elm327-integration.md"
+    },
+    {
+      "source": "africa_geodata_central_africa_geodata",
+      "target": "africa_geodata_readme",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "reference-library/external-reference/world-geodata/africa-geodata/central-africa-geodata.md"
+    },
+    {
+      "source": "africa_geodata_east_africa_geodata",
+      "target": "africa_geodata_readme",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "reference-library/external-reference/world-geodata/africa-geodata/east-africa-geodata.md"
+    },
+    {
+      "source": "africa_geodata_north_africa_geodata",
+      "target": "africa_geodata_readme",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "reference-library/external-reference/world-geodata/africa-geodata/north-africa-geodata.md"
+    },
+    {
+      "source": "africa_geodata_southern_africa_geodata",
+      "target": "africa_geodata_readme",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "reference-library/external-reference/world-geodata/africa-geodata/southern-africa-geodata.md"
+    },
+    {
+      "source": "africa_geodata_west_africa_geodata",
+      "target": "africa_geodata_readme",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "reference-library/external-reference/world-geodata/africa-geodata/west-africa-geodata.md"
+    },
+    {
+      "source": "weather_readme",
+      "target": "weather_open_meteo",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "reference-library/external-reference/technology-options/weather/README.md"
+    },
+    {
+      "source": "africa_geodata_readme",
+      "target": "africa_geodata_esri_geoportal",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "reference-library/external-reference/world-geodata/africa-geodata/README.md"
+    },
+    {
+      "source": "africa_geodata_readme",
+      "target": "africa_geodata_hdx",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "reference-library/external-reference/world-geodata/africa-geodata/README.md"
+    },
+    {
+      "source": "routing_strategy_overlanding_routing_nuances",
+      "target": "routing_strategy_vet_fences",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "reference-library/external-reference/technology-options/routing-strategy/overlanding-routing-nuances.md"
+    },
+    {
+      "source": "vehicle_telemetry_imu_pitch_roll",
+      "target": "vehicle_telemetry_sensor_fusion",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "reference-library/external-reference/technology-options/vehicle-telemetry/imu-pitch-roll.md"
+    },
+    {
+      "source": "0-agent-operating-layer_index",
+      "target": "0-agent-operating-layer_research-governance_index",
+      "relationship": "REFERENCES",
+      "description": "Links to research governance.",
+      "confidence_score": 1.0
+    },
+    {
+      "source": "0-agent-operating-layer_research-governance_index",
+      "target": "0-agent-operating-layer_research-governance_research-policy",
+      "relationship": "REFERENCES",
+      "description": "Links to research policy rules.",
+      "confidence_score": 1.0
+    },
+    {
+      "source": "1-product-doctrine_index",
+      "target": "1-product-doctrine_foundations",
+      "relationship": "REFERENCES",
+      "description": "Links to core foundations document.",
+      "confidence_score": 1.0
+    },
+    {
+      "source": "2-product-scope-and-execution_capability-map",
+      "target": "1-product-doctrine_foundations",
+      "relationship": "DEPENDS_ON",
+      "description": "Capabilities map depends on the foundational doctrines.",
+      "confidence_score": 0.8
+    },
+    {
+      "source": "2-product-scope-and-execution_index",
+      "target": "2-product-scope-and-execution_capability-map",
+      "relationship": "REFERENCES",
+      "description": "Links to the capability map.",
+      "confidence_score": 1.0
+    },
+    {
+      "source": "2-product-scope-and-execution_index",
+      "target": "2-product-scope-and-execution_technical-hypotheses",
+      "relationship": "REFERENCES",
+      "description": "Links to technical hypotheses.",
+      "confidence_score": 1.0
+    },
+    {
+      "source": "2-product-scope-and-execution_index",
+      "target": "2-product-scope-and-execution_offline-search-and-coordinate-input-v2",
+      "relationship": "REFERENCES",
+      "description": "Links to the offline search contract.",
+      "confidence_score": 1.0
+    },
+    {
+      "source": "5-app-skeleton-and-architecture_architecture-contract",
+      "target": "2-product-scope-and-execution_capability-map",
+      "relationship": "DEPENDS_ON",
+      "description": "Architecture implements the required capabilities.",
+      "confidence_score": 1.0
+    },
+    {
+      "source": "5-app-skeleton-and-architecture_architecture-contract",
+      "target": "2-product-scope-and-execution_technical-hypotheses",
+      "relationship": "DEPENDS_ON",
+      "description": "Architecture incorporates verified technical hypotheses.",
+      "confidence_score": 1.0
+    },
+    {
+      "source": "5-app-skeleton-and-architecture_architecture-contract",
+      "target": "2-product-scope-and-execution_offline-search-and-coordinate-input-v2",
+      "relationship": "DEPENDS_ON",
+      "description": "Architecture relies on coordinate input contract.",
+      "confidence_score": 1.0
+    },
+    {
+      "source": "5-app-skeleton-and-architecture_architecture-contract",
+      "target": "Kotlin Multiplatform",
+      "relationship": "DEPENDS_ON",
+      "description": "Uses KMP for common logic.",
+      "confidence_score": 1.0
+    },
+    {
+      "source": "5-app-skeleton-and-architecture_index",
+      "target": "5-app-skeleton-and-architecture_architecture-contract",
+      "relationship": "REFERENCES",
+      "description": "Links to architecture contract.",
+      "confidence_score": 1.0
+    },
+    {
+      "source": "6-agent-execution_audit-evidence-2026-07-13",
+      "target": "5-app-skeleton-and-architecture_architecture-contract",
+      "relationship": "REFERENCES",
+      "description": "Audit evidence analyzes the architecture contract.",
+      "confidence_score": 1.0
+    },
+    {
+      "source": "6-agent-execution_execution-2026-07-13-architecture-audit-and-core-foundation",
+      "target": "5-app-skeleton-and-architecture_architecture-contract",
+      "relationship": "MODIFIES",
+      "description": "Execution package updates architecture contract.",
+      "confidence_score": 1.0
+    },
+    {
+      "source": "6-agent-execution_execution-2026-07-13-architecture-audit-and-core-foundation",
+      "target": "gpsbox_foundation",
+      "relationship": "IMPLEMENTS",
+      "description": "Execution package implements foundation module.",
+      "confidence_score": 1.0
+    },
+    {
+      "source": "6-agent-execution_execution-2026-07-13-architecture-audit-and-core-foundation",
+      "target": "gpsbox_coordinates",
+      "relationship": "IMPLEMENTS",
+      "description": "Execution package implements coordinates module.",
+      "confidence_score": 1.0
+    },
+    {
+      "source": "6-agent-execution_execution-2026-07-13-architecture-audit-and-core-foundation",
+      "target": "6-agent-execution_audit-evidence-2026-07-13",
+      "relationship": "REFERENCES",
+      "description": "Links to audit evidence.",
+      "confidence_score": 1.0
+    },
+    {
+      "source": "6-agent-execution_index",
+      "target": "6-agent-execution_execution-2026-07-13-architecture-audit-and-core-foundation",
+      "relationship": "REFERENCES",
+      "description": "Links to execution package.",
+      "confidence_score": 1.0
+    },
+    {
+      "source": "_AGENTS",
+      "target": "_index",
+      "relationship": "REFERENCES",
+      "description": "Agent Entry Map starts routing from index.md.",
+      "confidence_score": 1.0
+    },
+    {
+      "source": "_index",
+      "target": "0-agent-operating-layer_index",
+      "relationship": "REFERENCES",
+      "description": "Links to level 0.",
+      "confidence_score": 1.0
+    },
+    {
+      "source": "_index",
+      "target": "1-product-doctrine_index",
+      "relationship": "REFERENCES",
+      "description": "Links to level 1.",
+      "confidence_score": 1.0
+    },
+    {
+      "source": "_index",
+      "target": "2-product-scope-and-execution_index",
+      "relationship": "REFERENCES",
+      "description": "Links to level 2.",
+      "confidence_score": 1.0
+    },
+    {
+      "source": "_index",
+      "target": "3-ux-and-behavior_index",
+      "relationship": "REFERENCES",
+      "description": "Links to level 3.",
+      "confidence_score": 1.0
+    },
+    {
+      "source": "_index",
+      "target": "4-design-to-code-contract_index",
+      "relationship": "REFERENCES",
+      "description": "Links to level 4.",
+      "confidence_score": 1.0
+    },
+    {
+      "source": "_index",
+      "target": "5-app-skeleton-and-architecture_index",
+      "relationship": "REFERENCES",
+      "description": "Links to level 5.",
+      "confidence_score": 1.0
+    },
+    {
+      "source": "_index",
+      "target": "6-agent-execution_index",
+      "relationship": "REFERENCES",
+      "description": "Links to level 6.",
+      "confidence_score": 1.0
+    },
+    {
+      "source": "_index",
+      "target": "_log",
+      "relationship": "REFERENCES",
+      "description": "Links to log.",
+      "confidence_score": 1.0
+    },
+    {
+      "source": "technical_stacks_rainviewer_rainviewer",
+      "target": "technical_stacks_rainviewer_weather_radar_api",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "reference-library/external-reference/competitor-analysis/technical-stacks/rainviewer.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "camping_sites_ugc_campsite_architecture_1_tap_ai",
+      "target": "camping_sites_ugc_campsite_architecture_architecture",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "reference-library/external-reference/domain-data-catalog/camping-sites/ugc-campsite-architecture.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "camping_sites_ioverlander_park4night_limitations_limitations",
+      "target": "camping_sites_ugc_campsite_architecture_architecture",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "reference-library/external-reference/domain-data-catalog/camping-sites/ioverlander-park4night-limitations.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "border_logistics_crowdsourced_borders_ugc_borders",
+      "target": "camping_sites_ugc_campsite_architecture_architecture",
+      "relation": "semantically_similar_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "reference-library/external-reference/domain-data-catalog/border-logistics/crowdsourced-borders.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "border_logistics_carnet_de_passages_cpd",
+      "target": "border_logistics_readme_index",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "reference-library/external-reference/domain-data-catalog/border-logistics/carnet-de-passages.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "coordinates_coordinateinputparser_parse",
+      "target": "coordinates_coordinatetextnormalizer_normalize",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "gpsbox/coordinates/src/commonMain/kotlin/org/pangeagps/coordinates/CoordinateInputParser.kt",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "coordinates_coordinateinputparser_parse",
+      "target": "coordinates_geouriparser_parsetoken",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "gpsbox/coordinates/src/commonMain/kotlin/org/pangeagps/coordinates/CoordinateInputParser.kt",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "coordinates_coordinateinputparser_parse",
+      "target": "coordinates_coordinatecomponentscanner_parsecleanpair",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "gpsbox/coordinates/src/commonMain/kotlin/org/pangeagps/coordinates/CoordinateInputParser.kt",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "coordinates_canonicalcoordinateformatter_formatlatitude",
+      "target": "foundation_coordinate_isvalidlatitude",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "gpsbox/coordinates/src/commonMain/kotlin/org/pangeagps/coordinates/CanonicalCoordinateFormatter.kt",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "artifact_roles_agent_entry_map_role",
+      "target": "agents_agent_entry_map",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "0-agent-operating-layer/artifact-roles/agent-entry-map.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "gates_okf_conformance_check",
+      "target": "profile_okf_profile",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "0-agent-operating-layer/gates/okf-conformance-check.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "australia_geodata_australia_outback_geodata_digital_atlas",
+      "target": "australia_geodata_readme_asdi",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "reference-library/external-reference/world-geodata/australia-geodata/australia-outback-geodata.md"
+    },
+    {
+      "source": "australia_geodata_australia_outback_geodata_national_freight",
+      "target": "australia_geodata_readme_australia_geodata",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "reference-library/external-reference/world-geodata/australia-geodata/australia-outback-geodata.md"
+    },
+    {
+      "source": "central_america_geodata_central_america_geodata_ca4",
+      "target": "central_america_geodata_readme_mesoamerica",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "reference-library/external-reference/world-geodata/central-america-geodata/central-america-geodata.md"
+    },
+    {
+      "source": "central_america_geodata_mexico_geodata_inegi",
+      "target": "central_america_geodata_readme_mesoamerica",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "reference-library/external-reference/world-geodata/central-america-geodata/mexico-geodata.md"
+    },
+    {
+      "source": "central_america_geodata_panama_darien_gap_darien_gap",
+      "target": "central_america_geodata_readme_mesoamerica",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "reference-library/external-reference/world-geodata/central-america-geodata/panama-darien-gap.md"
+    },
+    {
+      "source": "central_asia_geodata_kazakhstan_geodata_egov",
+      "target": "central_asia_geodata_readme_central_asia",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "reference-library/external-reference/world-geodata/central-asia-geodata/kazakhstan-geodata.md"
+    },
+    {
+      "source": "central_asia_geodata_kyrgyzstan_geodata_tunduk",
+      "target": "central_asia_geodata_readme_central_asia",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "reference-library/external-reference/world-geodata/central-asia-geodata/kyrgyzstan-geodata.md"
+    },
+    {
+      "source": "central_asia_geodata_tajikistan_pamir_highway_pamir_highway",
+      "target": "central_asia_geodata_readme_central_asia",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "reference-library/external-reference/world-geodata/central-asia-geodata/tajikistan-pamir-highway.md"
+    },
+    {
+      "source": "europe_geodata_efas_flood_data_efas",
+      "target": "europe_geodata_readme_copernicus",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "reference-library/external-reference/world-geodata/europe-geodata/efas-flood-data.md"
+    },
+    {
+      "source": "europe_geodata_iceland_roads_vegagerdin",
+      "target": "europe_geodata_readme_datex_ii",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "reference-library/external-reference/world-geodata/europe-geodata/iceland-roads.md"
+    },
+    {
+      "source": "global_geodata_air_quality_data_epa_airnow",
+      "target": "global_geodata_readme_global_geodata",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "reference-library/external-reference/world-geodata/global-geodata/air-quality-data.md"
+    },
+    {
+      "source": "global_geodata_elevation_dem_data_document",
+      "target": "global_geodata_elevation_dem_data_mapzen",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "reference-library/external-reference/world-geodata/global-geodata/elevation-dem-data.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "global_geodata_elevation_dem_data_document",
+      "target": "global_geodata_elevation_dem_data_copernicus",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "reference-library/external-reference/world-geodata/global-geodata/elevation-dem-data.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "global_geodata_elevation_dem_data_document",
+      "target": "global_geodata_elevation_dem_data_usgs_epqs",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "reference-library/external-reference/world-geodata/global-geodata/elevation-dem-data.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "global_geodata_openstreetmap_document",
+      "target": "global_geodata_openstreetmap_osm",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "reference-library/external-reference/world-geodata/global-geodata/openstreetmap.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "global_geodata_openstreetmap_document",
+      "target": "global_geodata_openstreetmap_odbl",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "reference-library/external-reference/world-geodata/global-geodata/openstreetmap.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "north_america_geodata_usa_land_ownership_document",
+      "target": "north_america_geodata_usa_land_ownership_regrid",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "reference-library/external-reference/world-geodata/north-america-geodata/usa-land-ownership.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "north_america_geodata_usa_land_ownership_document",
+      "target": "north_america_geodata_usa_land_ownership_reportall",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "reference-library/external-reference/world-geodata/north-america-geodata/usa-land-ownership.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "north_america_geodata_usa_land_ownership_document",
+      "target": "north_america_geodata_usa_land_ownership_pad_us",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "reference-library/external-reference/world-geodata/north-america-geodata/usa-land-ownership.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "north_america_geodata_usa_mvum_roads_document",
+      "target": "north_america_geodata_usa_mvum_roads_mvum",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "reference-library/external-reference/world-geodata/north-america-geodata/usa-mvum-roads.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "global_geodata_elevation_dem_data_document",
+      "target": "north_america_geodata_usa_mvum_roads_document",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.65,
+      "source_file": "reference-library/external-reference/world-geodata/global-geodata/elevation-dem-data.md",
+      "source_location": null,
+      "weight": 1.0
+    }
+  ],
+  "hyperedges": [
+    {
+      "id": "se_asia_geodata_cluster",
+      "label": "SE Asia Geodata Documents",
+      "nodes": [
+        "se-asia-geodata_readme",
+        "se-asia-geodata_indonesia_geodata",
+        "se-asia-geodata_malaysia_geodata"
+      ],
+      "relation": "form",
+      "confidence": "EXTRACTED",
+      "confidence_score": 0.95,
+      "source_file": "reference-library/external-reference/world-geodata/se-asia-geodata/README.md"
+    },
+    {
+      "id": "south_america_geodata_cluster",
+      "label": "South America Geodata Documents",
+      "nodes": [
+        "south-america-geodata_readme",
+        "south-america-geodata_chile_patagonia_geodata",
+        "south-america-geodata_argentina_geodata",
+        "south-america-geodata_bolivia_peru_altiplano"
+      ],
+      "relation": "form",
+      "confidence": "EXTRACTED",
+      "confidence_score": 0.95,
+      "source_file": "reference-library/external-reference/world-geodata/south-america-geodata/README.md"
+    },
+    {
+      "id": "gpsbox_core_modules",
+      "label": "GPSBOX Core Components",
+      "nodes": [
+        "stack-documentation_gpsbox_core_modules_foundation",
+        "stack-documentation_gpsbox_core_modules_coordinates",
+        "stack-documentation_gpsbox_core_modules_coordinateinputparser"
+      ],
+      "relation": "participate_in",
+      "confidence": "EXTRACTED",
+      "confidence_score": 0.95,
+      "source_file": "reference-library/stack-documentation/gpsbox-core-modules.md"
+    },
+    {
+      "id": "ugc_domains",
+      "label": "User Generated Content Domains",
+      "nodes": [
+        "border_logistics_crowdsourced_borders_ugc_borders",
+        "camping_sites_ugc_campsite_architecture_architecture",
+        "specific_poi_mechanics_4x4_ugc_mechanics"
+      ],
+      "relation": "participate_in",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "reference-library/external-reference/domain-data-catalog/camping-sites/ugc-campsite-architecture.md"
+    },
+    {
+      "id": "coordinates_parsing_pipeline",
+      "label": "Coordinates Parsing Pipeline",
+      "nodes": [
+        "coordinates_coordinateinputparser",
+        "coordinates_coordinatecomponentscanner",
+        "coordinates_coordinatetextnormalizer",
+        "coordinates_geouriparser"
+      ],
+      "relation": "participate_in",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "gpsbox/coordinates/src/commonMain/kotlin/org/pangeagps/coordinates/CoordinateInputParser.kt"
+    }
+  ]
+}

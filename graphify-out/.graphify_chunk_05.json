@@ -1,0 +1,293 @@
+{
+  "nodes": [
+    {
+      "id": "routing_navigation_readme",
+      "label": "Routing Navigation",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/technology-options/routing-navigation/README.md"
+    },
+    {
+      "id": "routing_navigation_here_traffic_api",
+      "label": "HERE Traffic API",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/technology-options/routing-navigation/here-traffic-api.md"
+    },
+    {
+      "id": "routing_navigation_tomtom_traffic_api",
+      "label": "TomTom Traffic API",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/technology-options/routing-navigation/tomtom-traffic-api.md"
+    },
+    {
+      "id": "routing_strategy_readme",
+      "label": "Routing Strategy",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/technology-options/routing-strategy/README.md"
+    },
+    {
+      "id": "routing_strategy_overlanding_routing_nuances",
+      "label": "Overlanding Routing Nuances",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/technology-options/routing-strategy/overlanding-routing-nuances.md"
+    },
+    {
+      "id": "satellite_comms_readme",
+      "label": "Satellite Comms",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/technology-options/satellite-comms/README.md"
+    },
+    {
+      "id": "satellite_comms_android15_ios18_satellite",
+      "label": "Android 15 iOS 18 Satellite",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/technology-options/satellite-comms/android15-ios18-satellite.md"
+    },
+    {
+      "id": "satellite_comms_garmin_inreach_ipc",
+      "label": "Garmin inReach IPC",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/technology-options/satellite-comms/garmin-inreach-ipc.md"
+    },
+    {
+      "id": "satellite_comms_starlink_local_grpc",
+      "label": "Starlink Local GRPC",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/technology-options/satellite-comms/starlink-local-grpc.md"
+    },
+    {
+      "id": "source_evaluation_api_source_evaluation",
+      "label": "API Source Evaluation",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/technology-options/source-evaluation/api-source-evaluation.md"
+    },
+    {
+      "id": "vehicle_routing_dimensions_readme",
+      "label": "Vehicle Routing Dimensions",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/technology-options/vehicle-routing-dimensions/README.md"
+    },
+    {
+      "id": "vehicle_routing_dimensions_canopy_clearance",
+      "label": "Canopy Clearance",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/technology-options/vehicle-routing-dimensions/canopy-clearance.md"
+    },
+    {
+      "id": "vehicle_routing_dimensions_graphhopper_custom_models",
+      "label": "GraphHopper Custom Models",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/technology-options/vehicle-routing-dimensions/graphhopper-custom-models.md"
+    },
+    {
+      "id": "vehicle_routing_dimensions_osm_dimension_tags",
+      "label": "OSM Dimension Tags",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/technology-options/vehicle-routing-dimensions/osm-dimension-tags.md"
+    },
+    {
+      "id": "vehicle_telemetry_readme",
+      "label": "Vehicle Telemetry",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/technology-options/vehicle-telemetry/README.md"
+    },
+    {
+      "id": "vehicle_telemetry_ble_tpms_sensors",
+      "label": "BLE TPMS Sensors",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/technology-options/vehicle-telemetry/ble-tpms-sensors.md"
+    },
+    {
+      "id": "vehicle_telemetry_imu_pitch_roll",
+      "label": "IMU Pitch & Roll",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/technology-options/vehicle-telemetry/imu-pitch-roll.md"
+    },
+    {
+      "id": "vehicle_telemetry_obd2_elm327_integration",
+      "label": "OBD2 ELM327 Integration",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/technology-options/vehicle-telemetry/obd2-elm327-integration.md"
+    },
+    {
+      "id": "weather_readme",
+      "label": "Weather Overview",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/technology-options/weather/README.md"
+    },
+    {
+      "id": "africa_geodata_readme",
+      "label": "Africa Geodata",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/world-geodata/africa-geodata/README.md"
+    },
+    {
+      "id": "africa_geodata_central_africa_geodata",
+      "label": "Central Africa Geodata",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/world-geodata/africa-geodata/central-africa-geodata.md"
+    },
+    {
+      "id": "africa_geodata_east_africa_geodata",
+      "label": "East Africa Geodata",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/world-geodata/africa-geodata/east-africa-geodata.md"
+    },
+    {
+      "id": "africa_geodata_north_africa_geodata",
+      "label": "North Africa Geodata",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/world-geodata/africa-geodata/north-africa-geodata.md"
+    },
+    {
+      "id": "africa_geodata_southern_africa_geodata",
+      "label": "Southern Africa Geodata",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/world-geodata/africa-geodata/southern-africa-geodata.md"
+    },
+    {
+      "id": "africa_geodata_west_africa_geodata",
+      "label": "West Africa Geodata",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/world-geodata/africa-geodata/west-africa-geodata.md"
+    },
+    {
+      "id": "weather_open_meteo",
+      "label": "Open-Meteo",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/technology-options/weather/README.md"
+    },
+    {
+      "id": "africa_geodata_esri_geoportal",
+      "label": "Africa GeoPortal",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/world-geodata/africa-geodata/README.md"
+    },
+    {
+      "id": "africa_geodata_hdx",
+      "label": "Humanitarian Data Exchange",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/world-geodata/africa-geodata/README.md"
+    },
+    {
+      "id": "routing_strategy_vet_fences",
+      "label": "Veterinary Fences",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/technology-options/routing-strategy/overlanding-routing-nuances.md"
+    },
+    {
+      "id": "vehicle_telemetry_sensor_fusion",
+      "label": "Sensor Fusion",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/technology-options/vehicle-telemetry/imu-pitch-roll.md"
+    }
+  ],
+  "edges": [
+    {
+      "source": "vehicle_telemetry_ble_tpms_sensors",
+      "target": "vehicle_telemetry_readme",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "reference-library/external-reference/technology-options/vehicle-telemetry/ble-tpms-sensors.md"
+    },
+    {
+      "source": "vehicle_telemetry_imu_pitch_roll",
+      "target": "vehicle_telemetry_readme",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "reference-library/external-reference/technology-options/vehicle-telemetry/imu-pitch-roll.md"
+    },
+    {
+      "source": "vehicle_telemetry_obd2_elm327_integration",
+      "target": "vehicle_telemetry_readme",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "reference-library/external-reference/technology-options/vehicle-telemetry/obd2-elm327-integration.md"
+    },
+    {
+      "source": "africa_geodata_central_africa_geodata",
+      "target": "africa_geodata_readme",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "reference-library/external-reference/world-geodata/africa-geodata/central-africa-geodata.md"
+    },
+    {
+      "source": "africa_geodata_east_africa_geodata",
+      "target": "africa_geodata_readme",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "reference-library/external-reference/world-geodata/africa-geodata/east-africa-geodata.md"
+    },
+    {
+      "source": "africa_geodata_north_africa_geodata",
+      "target": "africa_geodata_readme",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "reference-library/external-reference/world-geodata/africa-geodata/north-africa-geodata.md"
+    },
+    {
+      "source": "africa_geodata_southern_africa_geodata",
+      "target": "africa_geodata_readme",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "reference-library/external-reference/world-geodata/africa-geodata/southern-africa-geodata.md"
+    },
+    {
+      "source": "africa_geodata_west_africa_geodata",
+      "target": "africa_geodata_readme",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "reference-library/external-reference/world-geodata/africa-geodata/west-africa-geodata.md"
+    },
+    {
+      "source": "weather_readme",
+      "target": "weather_open_meteo",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "reference-library/external-reference/technology-options/weather/README.md"
+    },
+    {
+      "source": "africa_geodata_readme",
+      "target": "africa_geodata_esri_geoportal",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "reference-library/external-reference/world-geodata/africa-geodata/README.md"
+    },
+    {
+      "source": "africa_geodata_readme",
+      "target": "africa_geodata_hdx",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "reference-library/external-reference/world-geodata/africa-geodata/README.md"
+    },
+    {
+      "source": "routing_strategy_overlanding_routing_nuances",
+      "target": "routing_strategy_vet_fences",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "reference-library/external-reference/technology-options/routing-strategy/overlanding-routing-nuances.md"
+    },
+    {
+      "source": "vehicle_telemetry_imu_pitch_roll",
+      "target": "vehicle_telemetry_sensor_fusion",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "reference-library/external-reference/technology-options/vehicle-telemetry/imu-pitch-roll.md"
+    }
+  ],
+  "hyperedges": [],
+  "input_tokens": 0,
+  "output_tokens": 0
+}

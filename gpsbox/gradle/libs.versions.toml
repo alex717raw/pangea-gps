@@ -1,0 +1,15 @@
+[versions]
+# Kotlin 2.4.0: current stable (kotlinlang.org/docs/releases.html, 2026-06-03);
+# supported Gradle range includes 9.5.0, compatible AGP range 8.5.2-9.1.0
+# (multiplatform-compatibility-guide).
+kotlin = "2.4.0"
+# Android Gradle Plugin / Android KMP library plugin (com.android.kotlin.multiplatform.library):
+# top of the range fully supported by Kotlin 2.4.0.
+agp = "9.1.0"
+
+[libraries]
+kotlin-test = { module = "org.jetbrains.kotlin:kotlin-test", version.ref = "kotlin" }
+
+[plugins]
+kotlinMultiplatform = { id = "org.jetbrains.kotlin.multiplatform", version.ref = "kotlin" }
+androidKotlinMultiplatformLibrary = { id = "com.android.kotlin.multiplatform.library", version.ref = "agp" }

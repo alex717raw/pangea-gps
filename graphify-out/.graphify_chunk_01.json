@@ -1,0 +1,297 @@
+{
+  "nodes": [
+    {
+      "id": "agents_agent_entry_map",
+      "label": "Agent Entry Map",
+      "file_type": "document",
+      "source_file": "AGENTS.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-07-11T00:00:00Z",
+      "author": "human_user",
+      "contributor": "project_team"
+    },
+    {
+      "id": "agents_stop_conditions",
+      "label": "Stop Conditions",
+      "file_type": "concept",
+      "source_file": "AGENTS.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-07-11T00:00:00Z",
+      "author": "human_user",
+      "contributor": "project_team"
+    },
+    {
+      "id": "index_repository_map",
+      "label": "Repository Map",
+      "file_type": "document",
+      "source_file": "index.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "log_owner_decision_register",
+      "label": "Owner Decision Register",
+      "file_type": "document",
+      "source_file": "log.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "profile_okf_profile",
+      "label": "OKF Profile",
+      "file_type": "document",
+      "source_file": "profile.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-07-11T00:00:00Z",
+      "author": "human_user",
+      "contributor": "project_team"
+    },
+    {
+      "id": "gpsbox_build_checkdependencyboundaries",
+      "label": "checkDependencyBoundaries",
+      "file_type": "code",
+      "source_file": "gpsbox/build.gradle.kts",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "gpsbox_build_checkforbiddenimports",
+      "label": "checkForbiddenImports",
+      "file_type": "code",
+      "source_file": "gpsbox/build.gradle.kts",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "coordinates_canonicalcoordinateformatter",
+      "label": "CanonicalCoordinateFormatter",
+      "file_type": "code",
+      "source_file": "gpsbox/coordinates/src/commonMain/kotlin/org/pangeagps/coordinates/CanonicalCoordinateFormatter.kt",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "rationale": "Deterministic formatter for canonical strings DD/DDM/DMS. Implements invariant rounding rules without OS locale dependency."
+    },
+    {
+      "id": "coordinates_canonicalcoordinateformatter_formatlatitude",
+      "label": "formatLatitude",
+      "file_type": "code",
+      "source_file": "gpsbox/coordinates/src/commonMain/kotlin/org/pangeagps/coordinates/CanonicalCoordinateFormatter.kt",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "coordinates_coordinateinputparser",
+      "label": "CoordinateInputParser",
+      "file_type": "code",
+      "source_file": "gpsbox/coordinates/src/commonMain/kotlin/org/pangeagps/coordinates/CoordinateInputParser.kt",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "rationale": "Deterministic coordinate parser. No silent choices or axis swapping. Reads DD, DDM, DMS, and geo: URIs."
+    },
+    {
+      "id": "coordinates_coordinateinputparser_parse",
+      "label": "parse",
+      "file_type": "code",
+      "source_file": "gpsbox/coordinates/src/commonMain/kotlin/org/pangeagps/coordinates/CoordinateInputParser.kt",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "coordinates_coordinatecomponentscanner_parsecleanpair",
+      "label": "parseCleanPair",
+      "file_type": "code",
+      "source_file": "gpsbox/coordinates/src/commonMain/kotlin/org/pangeagps/coordinates/CoordinateComponentScanner.kt",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "coordinates_coordinatetextnormalizer_normalize",
+      "label": "normalize",
+      "file_type": "code",
+      "source_file": "gpsbox/coordinates/src/commonMain/kotlin/org/pangeagps/coordinates/CoordinateTextNormalizer.kt",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "coordinates_geouriparser_parsetoken",
+      "label": "parseToken",
+      "file_type": "code",
+      "source_file": "gpsbox/coordinates/src/commonMain/kotlin/org/pangeagps/coordinates/GeoUriParser.kt",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "foundation_coordinate",
+      "label": "Coordinate",
+      "file_type": "code",
+      "source_file": "gpsbox/foundation/src/commonMain/kotlin/org/pangeagps/foundation/Coordinate.kt",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "rationale": "Canonical geographical coordinate in WGS 84. Latitude first."
+    },
+    {
+      "id": "foundation_coordinate_isvalidlatitude",
+      "label": "isValidLatitude",
+      "file_type": "code",
+      "source_file": "gpsbox/foundation/src/commonMain/kotlin/org/pangeagps/foundation/Coordinate.kt",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "foundation_units",
+      "label": "Units",
+      "file_type": "code",
+      "source_file": "gpsbox/foundation/src/commonMain/kotlin/org/pangeagps/foundation/Units.kt",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "rationale": "Canonical units: meters, meters per second, degrees. Implemented as classes instead of value-classes for Objective-C/Swift export."
+    },
+    {
+      "id": "artifact_roles_agent_entry_map_role",
+      "label": "Agent Entry Map Role",
+      "file_type": "document",
+      "source_file": "0-agent-operating-layer/artifact-roles/agent-entry-map.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-07-10T00:00:00Z",
+      "author": "human_user",
+      "contributor": "ai_mentor_skill"
+    },
+    {
+      "id": "gates_okf_conformance_check",
+      "label": "OKF Conformance Check",
+      "file_type": "document",
+      "source_file": "0-agent-operating-layer/gates/okf-conformance-check.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-07-10T00:00:00Z",
+      "author": "human_user",
+      "contributor": "ai_mentor_skill"
+    }
+  ],
+  "edges": [
+    {
+      "source": "coordinates_coordinateinputparser_parse",
+      "target": "coordinates_coordinatetextnormalizer_normalize",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "gpsbox/coordinates/src/commonMain/kotlin/org/pangeagps/coordinates/CoordinateInputParser.kt",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "coordinates_coordinateinputparser_parse",
+      "target": "coordinates_geouriparser_parsetoken",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "gpsbox/coordinates/src/commonMain/kotlin/org/pangeagps/coordinates/CoordinateInputParser.kt",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "coordinates_coordinateinputparser_parse",
+      "target": "coordinates_coordinatecomponentscanner_parsecleanpair",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "gpsbox/coordinates/src/commonMain/kotlin/org/pangeagps/coordinates/CoordinateInputParser.kt",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "coordinates_canonicalcoordinateformatter_formatlatitude",
+      "target": "foundation_coordinate_isvalidlatitude",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "gpsbox/coordinates/src/commonMain/kotlin/org/pangeagps/coordinates/CanonicalCoordinateFormatter.kt",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "artifact_roles_agent_entry_map_role",
+      "target": "agents_agent_entry_map",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "0-agent-operating-layer/artifact-roles/agent-entry-map.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "gates_okf_conformance_check",
+      "target": "profile_okf_profile",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "0-agent-operating-layer/gates/okf-conformance-check.md",
+      "source_location": null,
+      "weight": 1.0
+    }
+  ],
+  "hyperedges": [
+    {
+      "id": "coordinates_parsing_pipeline",
+      "label": "Coordinates Parsing Pipeline",
+      "nodes": [
+        "coordinates_coordinateinputparser",
+        "coordinates_coordinatecomponentscanner",
+        "coordinates_coordinatetextnormalizer",
+        "coordinates_geouriparser"
+      ],
+      "relation": "participate_in",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "gpsbox/coordinates/src/commonMain/kotlin/org/pangeagps/coordinates/CoordinateInputParser.kt"
+    }
+  ],
+  "input_tokens": 15000,
+  "output_tokens": 1200
+}

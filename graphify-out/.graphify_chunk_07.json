@@ -1,0 +1,483 @@
+{
+  "nodes": [
+    {
+      "id": "global_geodata_elevation_dem_data_mapzen",
+      "label": "Mapzen Terrain Tiles",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/world-geodata/global-geodata/elevation-dem-data.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-07-07T23:20:00Z",
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "global_geodata_elevation_dem_data_copernicus",
+      "label": "Copernicus DEM (GLO-30 / GLO-90)",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/world-geodata/global-geodata/elevation-dem-data.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-07-07T23:20:00Z",
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "global_geodata_elevation_dem_data_usgs_epqs",
+      "label": "USGS Elevation Point Query Service (EPQS)",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/world-geodata/global-geodata/elevation-dem-data.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-07-07T23:20:00Z",
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "global_geodata_elevation_dem_data_document",
+      "label": "Данные рельефа и высот (DEM & Elevation Data)",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/world-geodata/global-geodata/elevation-dem-data.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-07-07T23:20:00Z",
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "global_geodata_openstreetmap_osm",
+      "label": "OpenStreetMap (OSM)",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/world-geodata/global-geodata/openstreetmap.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-07-07T23:10:00Z",
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "global_geodata_openstreetmap_odbl",
+      "label": "Open Database License (ODbL) 1.0",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/world-geodata/global-geodata/openstreetmap.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-07-07T23:10:00Z",
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "global_geodata_openstreetmap_document",
+      "label": "OpenStreetMap (OSM)",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/world-geodata/global-geodata/openstreetmap.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-07-07T23:10:00Z",
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "north_america_geodata_usa_land_ownership_regrid",
+      "label": "Regrid Parcel Data API",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/world-geodata/north-america-geodata/usa-land-ownership.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-07-07T23:20:00Z",
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "north_america_geodata_usa_land_ownership_reportall",
+      "label": "ReportAll National Parcel Map API",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/world-geodata/north-america-geodata/usa-land-ownership.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-07-07T23:20:00Z",
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "north_america_geodata_usa_land_ownership_pad_us",
+      "label": "PAD-US (Protected Areas Database of the United States)",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/world-geodata/north-america-geodata/usa-land-ownership.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-07-07T23:20:00Z",
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "north_america_geodata_usa_land_ownership_document",
+      "label": "Данные границ земель и кадастра (Land Ownership & Parcel Data)",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/world-geodata/north-america-geodata/usa-land-ownership.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-07-07T23:20:00Z",
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "north_america_geodata_usa_mvum_roads_mvum",
+      "label": "USFS MVUM (Motor Vehicle Use Map)",
+      "file_type": "concept",
+      "source_file": "reference-library/external-reference/world-geodata/north-america-geodata/usa-mvum-roads.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-07-07T23:20:00Z",
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "north_america_geodata_usa_mvum_roads_document",
+      "label": "Лесные дороги и ограничения (USFS MVUM GIS Data)",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/world-geodata/north-america-geodata/usa-mvum-roads.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-07-07T23:20:00Z",
+      "author": "project_owner",
+      "contributor": "project_team"
+    },
+    {
+      "id": "global_geodata_global_weather_radar_document",
+      "label": "Global Weather Radar Data",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/world-geodata/global-geodata/global-weather-radar.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "global_geodata_light_pollution_data_document",
+      "label": "Light Pollution Data",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/world-geodata/global-geodata/light-pollution-data.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "global_geodata_offline_map_data_document",
+      "label": "Offline Map Data Sources",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/world-geodata/global-geodata/offline-map-data.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "global_geodata_open_meteo_document",
+      "label": "Open-Meteo API",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/world-geodata/global-geodata/open-meteo.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "global_geodata_other_weather_apis_document",
+      "label": "Other Weather APIs",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/world-geodata/global-geodata/other-weather-apis.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "global_geodata_satellite_imagery_document",
+      "label": "Satellite Imagery Data",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/world-geodata/global-geodata/satellite-imagery.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "global_geodata_tides_coastal_data_document",
+      "label": "Tides & Coastal Data",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/world-geodata/global-geodata/tides-coastal-data.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "middle_east_geodata_readme_document",
+      "label": "Middle East Geodata Reference",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/world-geodata/middle-east-geodata/README.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "middle_east_geodata_oman_geodata_document",
+      "label": "Oman Geodata",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/world-geodata/middle-east-geodata/oman-geodata.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "middle_east_geodata_uae_geodata_document",
+      "label": "UAE Geodata",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/world-geodata/middle-east-geodata/uae-geodata.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "new_zealand_geodata_readme_document",
+      "label": "New Zealand Geodata Reference",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/world-geodata/new-zealand-geodata/README.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "new_zealand_geodata_new_zealand_geodata_document",
+      "label": "New Zealand Geodata",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/world-geodata/new-zealand-geodata/new-zealand-geodata.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "north_america_geodata_readme_document",
+      "label": "North America Geodata Reference",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/world-geodata/north-america-geodata/README.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "north_america_geodata_canada_geodata_document",
+      "label": "Canada Geodata",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/world-geodata/north-america-geodata/canada-geodata.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "north_america_geodata_usa_avalanche_forecast_document",
+      "label": "USA Avalanche Forecasts",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/world-geodata/north-america-geodata/usa-avalanche-forecast.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "north_america_geodata_usa_blm_recreation_document",
+      "label": "USA BLM Recreation Data",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/world-geodata/north-america-geodata/usa-blm-recreation.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "north_america_geodata_usa_geodata_document",
+      "label": "USA Core Geodata",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/world-geodata/north-america-geodata/usa-geodata.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "north_america_geodata_usa_road_closures_document",
+      "label": "USA Road Closures",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/world-geodata/north-america-geodata/usa-road-closures.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "north_america_geodata_usa_snowpack_data_document",
+      "label": "USA Snowpack Data",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/world-geodata/north-america-geodata/usa-snowpack-data.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "north_america_geodata_usa_stream_gauge_document",
+      "label": "USA Stream Gauge Data",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/world-geodata/north-america-geodata/usa-stream-gauge.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "north_america_geodata_usa_weather_radar_document",
+      "label": "USA Weather Radar Data",
+      "file_type": "document",
+      "source_file": "reference-library/external-reference/world-geodata/north-america-geodata/usa-weather-radar.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    }
+  ],
+  "edges": [
+    {
+      "source": "global_geodata_elevation_dem_data_document",
+      "target": "global_geodata_elevation_dem_data_mapzen",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "reference-library/external-reference/world-geodata/global-geodata/elevation-dem-data.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "global_geodata_elevation_dem_data_document",
+      "target": "global_geodata_elevation_dem_data_copernicus",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "reference-library/external-reference/world-geodata/global-geodata/elevation-dem-data.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "global_geodata_elevation_dem_data_document",
+      "target": "global_geodata_elevation_dem_data_usgs_epqs",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "reference-library/external-reference/world-geodata/global-geodata/elevation-dem-data.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "global_geodata_openstreetmap_document",
+      "target": "global_geodata_openstreetmap_osm",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "reference-library/external-reference/world-geodata/global-geodata/openstreetmap.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "global_geodata_openstreetmap_document",
+      "target": "global_geodata_openstreetmap_odbl",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "reference-library/external-reference/world-geodata/global-geodata/openstreetmap.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "north_america_geodata_usa_land_ownership_document",
+      "target": "north_america_geodata_usa_land_ownership_regrid",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "reference-library/external-reference/world-geodata/north-america-geodata/usa-land-ownership.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "north_america_geodata_usa_land_ownership_document",
+      "target": "north_america_geodata_usa_land_ownership_reportall",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "reference-library/external-reference/world-geodata/north-america-geodata/usa-land-ownership.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "north_america_geodata_usa_land_ownership_document",
+      "target": "north_america_geodata_usa_land_ownership_pad_us",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "reference-library/external-reference/world-geodata/north-america-geodata/usa-land-ownership.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "north_america_geodata_usa_mvum_roads_document",
+      "target": "north_america_geodata_usa_mvum_roads_mvum",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "reference-library/external-reference/world-geodata/north-america-geodata/usa-mvum-roads.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "global_geodata_elevation_dem_data_document",
+      "target": "north_america_geodata_usa_mvum_roads_document",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.65,
+      "source_file": "reference-library/external-reference/world-geodata/global-geodata/elevation-dem-data.md",
+      "source_location": null,
+      "weight": 1.0
+    }
+  ],
+  "hyperedges": [],
+  "input_tokens": 0,
+  "output_tokens": 0
+}
